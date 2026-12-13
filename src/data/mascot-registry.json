@@ -1006,82 +1006,82 @@
     "marketing/marketing-aeo-foundations.md": {
       "name": "AEO Foundations Architect",
       "category": "Marketing",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "aeo-foundations-architect.svg",
+      "color": "#768FCE",
+      "accessory": "Structured answer index, schema blocks and foundation blueprint",
+      "status": "ready"
     },
     "marketing/marketing-agentic-search-optimizer.md": {
       "name": "Agentic Search Optimizer",
       "category": "Marketing",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "agentic-search-optimizer.svg",
+      "color": "#46AAA3",
+      "accessory": "Agent search lens, tool connection and completed action checklist",
+      "status": "ready"
     },
     "marketing/marketing-email-strategist.md": {
       "name": "Email Marketing Strategist",
       "category": "Marketing",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "email-marketing-strategist.svg",
+      "color": "#D4A76D",
+      "accessory": "Lifecycle email sequence, inbox and deliverability check",
+      "status": "ready"
     },
     "marketing/marketing-multi-platform-publisher.md": {
       "name": "Multi-Platform Publisher",
       "category": "Marketing",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "multi-platform-publisher.svg",
+      "color": "#C180A6",
+      "accessory": "Publishing hub, connected platform cards and send arrow",
+      "status": "ready"
     },
     "marketing/marketing-pr-communications-manager.md": {
       "name": "PR & Communications Manager",
       "category": "Marketing",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "pr-communications-manager.svg",
+      "color": "#C47479",
+      "accessory": "Press megaphone, media briefing and communication bulletin",
+      "status": "ready"
     },
     "product/product-sprint-prioritizer.md": {
       "name": "Sprint Prioritizer",
       "category": "Product",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "sprint-prioritizer.svg",
+      "color": "#7DAE76",
+      "accessory": "Sprint kanban board, prioritized cards and timer",
+      "status": "ready"
     },
     "product/product-trend-researcher.md": {
       "name": "Trend Researcher",
       "category": "Product",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "trend-researcher.svg",
+      "color": "#628BA9",
+      "accessory": "Market trend chart, research radar and binoculars",
+      "status": "ready"
     },
     "product/product-feedback-synthesizer.md": {
       "name": "Feedback Synthesizer",
       "category": "Product",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "feedback-synthesizer.svg",
+      "color": "#A591C2",
+      "accessory": "Feedback speech cards, insight funnel and clustered themes",
+      "status": "ready"
     },
     "product/product-dx-engineer.md": {
       "name": "DX Engineer",
       "category": "Product",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "dx-engineer.svg",
+      "color": "#4D97AE",
+      "accessory": "SDK terminal, quick-start guide and smooth onboarding path",
+      "status": "ready"
     },
     "product/product-behavioral-nudge-engine.md": {
       "name": "Behavioral Nudge Engine",
       "category": "Product",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "behavioral-nudge-engine.svg",
+      "color": "#E4B36C",
+      "accessory": "Gentle notification bell, progress path and opt-in choice",
+      "status": "ready"
     },
     "product/product-manager.md": {
       "name": "Product Manager",

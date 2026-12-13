@@ -1,70 +1,10 @@
 {
   "total": 284,
-  "completed": 130,
-  "remaining": 154,
+  "completed": 140,
+  "remaining": 144,
   "style": "Agenium Dots — lightweight vector mascots",
   "batchSize": 10,
   "pending": [
-    {
-      "batch": 14,
-      "id": "marketing/marketing-aeo-foundations.md",
-      "name": "AEO Foundations Architect",
-      "category": "Marketing"
-    },
-    {
-      "batch": 14,
-      "id": "marketing/marketing-agentic-search-optimizer.md",
-      "name": "Agentic Search Optimizer",
-      "category": "Marketing"
-    },
-    {
-      "batch": 14,
-      "id": "marketing/marketing-email-strategist.md",
-      "name": "Email Marketing Strategist",
-      "category": "Marketing"
-    },
-    {
-      "batch": 14,
-      "id": "marketing/marketing-multi-platform-publisher.md",
-      "name": "Multi-Platform Publisher",
-      "category": "Marketing"
-    },
-    {
-      "batch": 14,
-      "id": "marketing/marketing-pr-communications-manager.md",
-      "name": "PR & Communications Manager",
-      "category": "Marketing"
-    },
-    {
-      "batch": 14,
-      "id": "product/product-sprint-prioritizer.md",
-      "name": "Sprint Prioritizer",
-      "category": "Product"
-    },
-    {
-      "batch": 14,
-      "id": "product/product-trend-researcher.md",
-      "name": "Trend Researcher",
-      "category": "Product"
-    },
-    {
-      "batch": 14,
-      "id": "product/product-feedback-synthesizer.md",
-      "name": "Feedback Synthesizer",
-      "category": "Product"
-    },
-    {
-      "batch": 14,
-      "id": "product/product-dx-engineer.md",
-      "name": "DX Engineer",
-      "category": "Product"
-    },
-    {
-      "batch": 14,
-      "id": "product/product-behavioral-nudge-engine.md",
-      "name": "Behavioral Nudge Engine",
-      "category": "Product"
-    },
     {
       "batch": 15,
       "id": "project-management/project-management-studio-producer.md",
