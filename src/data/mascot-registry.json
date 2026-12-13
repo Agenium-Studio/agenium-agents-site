@@ -2166,82 +2166,82 @@
     "gis/gis-spatial-data-engineer.md": {
       "name": "Spatial Data Engineer",
       "category": "GIS",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "spatial-data-engineer.svg",
+      "color": "#6EADA8",
+      "accessory": "Geospatial ETL pipeline, coordinate grid and database",
+      "status": "ready"
     },
     "gis/gis-geoprocessing-specialist.md": {
       "name": "Geoprocessing Specialist",
       "category": "GIS",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "geoprocessing-specialist.svg",
+      "color": "#B3A0CE",
+      "accessory": "Python toolbox, automated processing model and workflow nodes",
+      "status": "ready"
     },
     "gis/gis-qa-engineer.md": {
       "name": "GIS QA Engineer",
       "category": "GIS",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "gis-qa-engineer.svg",
+      "color": "#8CAE89",
+      "accessory": "Topology validation, quality checklist and geographic shield",
+      "status": "ready"
     },
     "gis/gis-geoai-ml-engineer.md": {
       "name": "GeoAI/ML Engineer",
       "category": "GIS",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "geoai-ml-engineer.svg",
+      "color": "#80AFCB",
+      "accessory": "Satellite segmentation tiles, feature detection and neural network",
+      "status": "ready"
     },
     "gis/gis-bim-specialist.md": {
       "name": "BIM/GIS Specialist",
       "category": "GIS",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "bim-gis-specialist.svg",
+      "color": "#C5AA8E",
+      "accessory": "Building digital twin, indoor floor plan and layered structure",
+      "status": "ready"
     },
     "gis/gis-3d-scene-developer.md": {
       "name": "3D & Scene Developer",
       "category": "GIS",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "gis-3d-scene-developer.svg",
+      "color": "#9B9ACA",
+      "accessory": "3D terrain, scene tiles and point-cloud visualization",
+      "status": "ready"
     },
     "gis/gis-spatial-data-scientist.md": {
       "name": "Spatial Data Scientist",
       "category": "GIS",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "spatial-data-scientist.svg",
+      "color": "#D0A37C",
+      "accessory": "Spatial clustering, interpolation heatmap and data analysis lens",
+      "status": "ready"
     },
     "gis/gis-drone-reality-mapping.md": {
       "name": "Drone/Reality Mapping",
       "category": "GIS",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "drone-reality-mapping.svg",
+      "color": "#7CA5A7",
+      "accessory": "Survey drone, aerial orthomosaic and point-cloud mapping",
+      "status": "ready"
     },
     "gis/gis-web-gis-developer.md": {
       "name": "Web GIS Developer",
       "category": "GIS",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "web-gis-developer.svg",
+      "color": "#8398CC",
+      "accessory": "Interactive web map, browser controls and API connections",
+      "status": "ready"
     },
     "gis/gis-cartography-designer.md": {
       "name": "Cartography Designer",
       "category": "GIS",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "cartography-designer.svg",
+      "color": "#C6A1C1",
+      "accessory": "Cartographic color swatches, map legend and drafting compass",
+      "status": "ready"
     },
     "healthcare/healthcare-clinical-evidence-agent.md": {
       "name": "Clinical Evidence Agent",

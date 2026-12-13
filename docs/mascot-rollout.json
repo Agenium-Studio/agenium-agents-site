@@ -1,70 +1,10 @@
 {
   "total": 284,
-  "completed": 270,
-  "remaining": 14,
+  "completed": 280,
+  "remaining": 4,
   "style": "Agenium Dots — lightweight vector mascots",
   "batchSize": 10,
   "pending": [
-    {
-      "batch": 28,
-      "id": "gis/gis-spatial-data-engineer.md",
-      "name": "Spatial Data Engineer",
-      "category": "GIS"
-    },
-    {
-      "batch": 28,
-      "id": "gis/gis-geoprocessing-specialist.md",
-      "name": "Geoprocessing Specialist",
-      "category": "GIS"
-    },
-    {
-      "batch": 28,
-      "id": "gis/gis-qa-engineer.md",
-      "name": "GIS QA Engineer",
-      "category": "GIS"
-    },
-    {
-      "batch": 28,
-      "id": "gis/gis-geoai-ml-engineer.md",
-      "name": "GeoAI/ML Engineer",
-      "category": "GIS"
-    },
-    {
-      "batch": 28,
-      "id": "gis/gis-bim-specialist.md",
-      "name": "BIM/GIS Specialist",
-      "category": "GIS"
-    },
-    {
-      "batch": 28,
-      "id": "gis/gis-3d-scene-developer.md",
-      "name": "3D & Scene Developer",
-      "category": "GIS"
-    },
-    {
-      "batch": 28,
-      "id": "gis/gis-spatial-data-scientist.md",
-      "name": "Spatial Data Scientist",
-      "category": "GIS"
-    },
-    {
-      "batch": 28,
-      "id": "gis/gis-drone-reality-mapping.md",
-      "name": "Drone/Reality Mapping",
-      "category": "GIS"
-    },
-    {
-      "batch": 28,
-      "id": "gis/gis-web-gis-developer.md",
-      "name": "Web GIS Developer",
-      "category": "GIS"
-    },
-    {
-      "batch": 28,
-      "id": "gis/gis-cartography-designer.md",
-      "name": "Cartography Designer",
-      "category": "GIS"
-    },
     {
       "batch": 29,
       "id": "healthcare/healthcare-clinical-evidence-agent.md",

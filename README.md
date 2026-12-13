@@ -47,4 +47,4 @@ The old 3D WebP artwork has been removed from the current branch. The new system
 
 Create up to ten distinct 240×240 viewBox SVGs using the existing artwork as the design reference. Use paths and shapes only; do not embed raster data, scripts, external assets or fonts. Set a unique color and role-specific accessory for each ready registry entry. Update `docs/mascot-rollout.json` in canonical catalog order. Run `npm run check:mascots` and `npm run build` before publishing. CI includes the registry validation in the production build.
 
-Progress: **270 / 284 SVG mascots**, 14 pending. Old raster assets remain recoverable in Git history; no history rewrite is required.
+Progress: **280 / 284 SVG mascots**, 4 pending. Old raster assets remain recoverable in Git history; no history rewrite is required.
