@@ -1094,82 +1094,82 @@
     "project-management/project-management-studio-producer.md": {
       "name": "Studio Producer",
       "category": "Project Management",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "studio-producer.svg",
+      "color": "#B79A72",
+      "accessory": "Director clapperboard, studio portfolio and orchestration dashboard",
+      "status": "ready"
     },
     "project-management/project-management-project-shepherd.md": {
       "name": "Project Shepherd",
       "category": "Project Management",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "project-shepherd.svg",
+      "color": "#83AC96",
+      "accessory": "Shepherd staff, coordinated timeline and team milestones",
+      "status": "ready"
     },
     "project-management/project-management-studio-operations.md": {
       "name": "Studio Operations",
       "category": "Project Management",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "studio-operations.svg",
+      "color": "#6A9FA0",
+      "accessory": "Operations gear, process board and efficiency indicators",
+      "status": "ready"
     },
     "project-management/project-management-experiment-tracker.md": {
       "name": "Experiment Tracker",
       "category": "Project Management",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "experiment-tracker.svg",
+      "color": "#A38BC8",
+      "accessory": "A/B experiment flasks, hypothesis comparison and outcome chart",
+      "status": "ready"
     },
     "project-management/project-manager-senior.md": {
       "name": "Senior Project Manager",
       "category": "Project Management",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "senior-project-manager.svg",
+      "color": "#7E8AAE",
+      "accessory": "Manager tie, scoped project plan and task checklist",
+      "status": "ready"
     },
     "project-management/project-management-jira-workflow-steward.md": {
       "name": "Jira Workflow Steward",
       "category": "Project Management",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "jira-workflow-steward.svg",
+      "color": "#5891D2",
+      "accessory": "Linked issue board, branch graph and traceability links",
+      "status": "ready"
     },
     "project-management/project-management-meeting-notes-specialist.md": {
       "name": "Meeting Notes Specialist",
       "category": "Project Management",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "meeting-notes-specialist.svg",
+      "color": "#C58DAB",
+      "accessory": "Spiral notebook, discussion bubbles and action items",
+      "status": "ready"
     },
     "testing/testing-evidence-collector.md": {
       "name": "Evidence Collector",
       "category": "Testing",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "evidence-collector.svg",
+      "color": "#6999C0",
+      "accessory": "QA screenshot camera, evidence gallery and capture corners",
+      "status": "ready"
     },
     "testing/testing-reality-checker.md": {
       "name": "Reality Checker",
       "category": "Testing",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "reality-checker.svg",
+      "color": "#8AA67B",
+      "accessory": "Verification shield, evidence comparison and quality gate",
+      "status": "ready"
     },
     "testing/testing-test-results-analyzer.md": {
       "name": "Test Results Analyzer",
       "category": "Testing",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "test-results-analyzer.svg",
+      "color": "#D3A16B",
+      "accessory": "Pass/fail test dashboard, result donut and metrics chart",
+      "status": "ready"
     },
     "testing/testing-performance-benchmarker.md": {
       "name": "Performance Benchmarker",

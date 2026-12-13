@@ -1,70 +1,10 @@
 {
   "total": 284,
-  "completed": 140,
-  "remaining": 144,
+  "completed": 150,
+  "remaining": 134,
   "style": "Agenium Dots — lightweight vector mascots",
   "batchSize": 10,
   "pending": [
-    {
-      "batch": 15,
-      "id": "project-management/project-management-studio-producer.md",
-      "name": "Studio Producer",
-      "category": "Project Management"
-    },
-    {
-      "batch": 15,
-      "id": "project-management/project-management-project-shepherd.md",
-      "name": "Project Shepherd",
-      "category": "Project Management"
-    },
-    {
-      "batch": 15,
-      "id": "project-management/project-management-studio-operations.md",
-      "name": "Studio Operations",
-      "category": "Project Management"
-    },
-    {
-      "batch": 15,
-      "id": "project-management/project-management-experiment-tracker.md",
-      "name": "Experiment Tracker",
-      "category": "Project Management"
-    },
-    {
-      "batch": 15,
-      "id": "project-management/project-manager-senior.md",
-      "name": "Senior Project Manager",
-      "category": "Project Management"
-    },
-    {
-      "batch": 15,
-      "id": "project-management/project-management-jira-workflow-steward.md",
-      "name": "Jira Workflow Steward",
-      "category": "Project Management"
-    },
-    {
-      "batch": 15,
-      "id": "project-management/project-management-meeting-notes-specialist.md",
-      "name": "Meeting Notes Specialist",
-      "category": "Project Management"
-    },
-    {
-      "batch": 15,
-      "id": "testing/testing-evidence-collector.md",
-      "name": "Evidence Collector",
-      "category": "Testing"
-    },
-    {
-      "batch": 15,
-      "id": "testing/testing-reality-checker.md",
-      "name": "Reality Checker",
-      "category": "Testing"
-    },
-    {
-      "batch": 15,
-      "id": "testing/testing-test-results-analyzer.md",
-      "name": "Test Results Analyzer",
-      "category": "Testing"
-    },
     {
       "batch": 16,
       "id": "testing/testing-performance-benchmarker.md",
