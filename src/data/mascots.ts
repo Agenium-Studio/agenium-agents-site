@@ -1,55 +1,8 @@
-// Batches 01–05 — approved rounded robot artwork, keyed by canonical source path.
-// Keep this separate from the generated catalog so imports cannot erase artwork assignments.
-export const mascots: Readonly<Record<string,string>> = Object.freeze({
-  "support/support-legal-compliance-checker.md": "legal-compliance-checker.webp",
-  "finance/finance-financial-analyst.md": "financial-analyst.webp",
-  "security/security-architect.md": "security-architect.webp",
-  "engineering/engineering-frontend-developer.md": "frontend-developer.webp",
-  "engineering/engineering-ai-engineer.md": "ai-engineer.webp",
-  "design/design-ui-designer.md": "ui-designer.webp",
-  "product/product-manager.md": "product-manager.webp",
-  "sales/sales-deal-strategist.md": "deal-strategist.webp",
-  "marketing/marketing-growth-hacker.md": "growth-hacker.webp",
-  "support/support-support-responder.md": "support-responder.webp",
-  "engineering/engineering-backend-architect.md": "backend-architect.webp",
-  "engineering/engineering-mobile-app-builder.md": "mobile-app-builder.webp",
-  "engineering/engineering-devops-automator.md": "devops-automator.webp",
-  "engineering/engineering-network-engineer.md": "network-engineer.webp",
-  "engineering/engineering-data-engineer.md": "data-engineer.webp",
-  "engineering/engineering-platform-engineer.md": "platform-engineer.webp",
-  "engineering/engineering-database-optimizer.md": "database-optimizer.webp",
-  "engineering/engineering-software-architect.md": "software-architect.webp",
-  "engineering/engineering-sre.md": "sre.webp",
-  "engineering/engineering-api-platform-engineer.md": "api-platform-engineer.webp",
-  "engineering/engineering-rapid-prototyper.md": "rapid-prototyper.webp",
-  "engineering/engineering-senior-developer.md": "senior-developer.webp",
-  "engineering/engineering-filament-optimization-specialist.md": "filament-optimization-specialist.webp",
-  "engineering/engineering-autonomous-optimization-architect.md": "autonomous-optimization-architect.webp",
-  "engineering/engineering-embedded-firmware-engineer.md": "embedded-firmware-engineer.webp",
-  "engineering/engineering-incident-response-commander.md": "incident-response-commander.webp",
-  "engineering/engineering-solidity-smart-contract-engineer.md": "solidity-smart-contract-engineer.webp",
-  "engineering/engineering-codebase-onboarding-engineer.md": "codebase-onboarding-engineer.webp",
-  "engineering/engineering-technical-writer.md": "technical-writer.webp",
-  "engineering/engineering-wechat-mini-program-developer.md": "wechat-mini-program-developer.webp",
-  "engineering/engineering-code-reviewer.md": "code-reviewer.webp",
-  "engineering/engineering-git-workflow-master.md": "git-workflow-master.webp",
-  "engineering/engineering-ai-data-remediation-engineer.md": "ai-data-remediation-engineer.webp",
-  "engineering/engineering-feishu-integration-developer.md": "feishu-integration-developer.webp",
-  "engineering/engineering-cms-developer.md": "cms-developer.webp",
-  "engineering/engineering-email-intelligence-engineer.md": "email-intelligence-engineer.webp",
-  "engineering/engineering-voice-ai-integration-engineer.md": "voice-ai-integration-engineer.webp",
-  "engineering/engineering-it-service-manager.md": "it-service-manager.webp",
-  "engineering/engineering-minimal-change-engineer.md": "minimal-change-engineer.webp",
-  "engineering/engineering-orgscript-engineer.md": "orgscript-engineer.webp",
-  "engineering/engineering-prompt-engineer.md": "prompt-engineer.webp",
-  "engineering/engineering-multi-agent-systems-architect.md": "multi-agent-systems-architect.webp",
-  "engineering/engineering-drupal-shopping-cart.md": "drupal-shopping-cart.webp",
-  "engineering/engineering-wordpress-shopping-cart.md": "wordpress-shopping-cart.webp",
-  "engineering/engineering-payments-billing-engineer.md": "payments-billing-engineer.webp",
-  "engineering/engineering-i18n-engineer.md": "i18n-engineer.webp",
-  "engineering/engineering-drupal-performance.md": "drupal-performance.webp",
-  "engineering/engineering-wordpress-performance.md": "wordpress-performance.webp",
-  "engineering/engineering-section-508-specialist.md": "section-508-specialist.webp",
-  "engineering/engineering-uswds-developer.md": "uswds-developer.webp"
-})
-export function mascotFor(agentId:string){return mascots[agentId]}
+import registry from './mascot-registry.json'
+
+type MascotEntry = { name: string; category: string; asset: string | null; color: string | null; accessory: string | null; status: string }
+const entries: Readonly<Record<string, MascotEntry>> = registry.entries
+export function mascotFor(agentId: string): string | undefined {
+ const entry = entries[agentId]
+ return entry?.status === 'ready' ? entry.asset ?? undefined : undefined
+}

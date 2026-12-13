@@ -161,3 +161,9 @@ dialog{max-height:calc(100dvh - 32px);overflow:auto}
 .library-card:is(:hover,:focus-visible) .library-card-arrow{background:var(--accent);color:var(--on);transform:rotate(10deg)}
 @media(max-width:720px){.library-grid{gap:12px}.library-grid .library-card{border-radius:18px;padding:8px}.agent-mascot,.agent-mascot-large{height:auto}.library-card-body{padding:12px 6px 10px}.library-grid .library-card h3{font-size:18px}}
 @media(prefers-reduced-motion:reduce){.library-grid .library-card,.library-grid .library-card:is(:hover,:focus-visible),.library-card:hover .mascot-orbit,.library-card:is(:hover,:focus-visible) .library-card-arrow{transform:none}.agent-mascot img,.mascot-orbit,.library-card-arrow{transition:none!important}}
+
+/* Agenium Dots: transparent, lightweight vector artwork on theme-aware stages. */
+.agent-mascot-art{background:radial-gradient(ellipse at 50% 48%,var(--soft),transparent 75%),var(--paper)}
+.agent-mascot-art img{padding:12px;transform:none;transition:transform .3s cubic-bezier(.2,.8,.2,1),filter .3s}
+.library-card:hover .agent-mascot-art img{transform:translateY(-3px);filter:none}
+@media(prefers-reduced-motion:reduce){.library-card:hover .agent-mascot-art img{transform:none}.agent-mascot-art img{transition:none}}

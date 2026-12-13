@@ -1,0 +1,2279 @@
+{
+  "version": 1,
+  "style": "Agenium Dots — lightweight vector mascots",
+  "viewBox": "0 0 240 240",
+  "entries": {
+    "engineering/engineering-frontend-developer.md": {
+      "name": "Frontend Developer",
+      "category": "Engineering",
+      "asset": "frontend-developer.svg",
+      "color": "#A475E7",
+      "accessory": "Browser window and code brackets",
+      "status": "ready"
+    },
+    "engineering/engineering-backend-architect.md": {
+      "name": "Backend Architect",
+      "category": "Engineering",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "engineering/engineering-mobile-app-builder.md": {
+      "name": "Mobile App Builder",
+      "category": "Engineering",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "engineering/engineering-ai-engineer.md": {
+      "name": "AI Engineer",
+      "category": "Engineering",
+      "asset": "ai-engineer.svg",
+      "color": "#32C9C2",
+      "accessory": "AI microchip with neural network",
+      "status": "ready"
+    },
+    "engineering/engineering-devops-automator.md": {
+      "name": "DevOps Automator",
+      "category": "Engineering",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "engineering/engineering-network-engineer.md": {
+      "name": "Network Engineer",
+      "category": "Engineering",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "engineering/engineering-rapid-prototyper.md": {
+      "name": "Rapid Prototyper",
+      "category": "Engineering",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "engineering/engineering-senior-developer.md": {
+      "name": "Senior Developer",
+      "category": "Engineering",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "engineering/engineering-filament-optimization-specialist.md": {
+      "name": "Filament Optimization Specialist",
+      "category": "Engineering",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "engineering/engineering-autonomous-optimization-architect.md": {
+      "name": "Autonomous Optimization Architect",
+      "category": "Engineering",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "engineering/engineering-embedded-firmware-engineer.md": {
+      "name": "Embedded Firmware Engineer",
+      "category": "Engineering",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "engineering/engineering-incident-response-commander.md": {
+      "name": "Incident Response Commander",
+      "category": "Engineering",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "engineering/engineering-solidity-smart-contract-engineer.md": {
+      "name": "Solidity Smart Contract Engineer",
+      "category": "Engineering",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "engineering/engineering-codebase-onboarding-engineer.md": {
+      "name": "Codebase Onboarding Engineer",
+      "category": "Engineering",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "engineering/engineering-technical-writer.md": {
+      "name": "Technical Writer",
+      "category": "Engineering",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "engineering/engineering-wechat-mini-program-developer.md": {
+      "name": "WeChat Mini Program Developer",
+      "category": "Engineering",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "engineering/engineering-code-reviewer.md": {
+      "name": "Code Reviewer",
+      "category": "Engineering",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "engineering/engineering-database-optimizer.md": {
+      "name": "Database Optimizer",
+      "category": "Engineering",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "engineering/engineering-git-workflow-master.md": {
+      "name": "Git Workflow Master",
+      "category": "Engineering",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "engineering/engineering-software-architect.md": {
+      "name": "Software Architect",
+      "category": "Engineering",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "engineering/engineering-sre.md": {
+      "name": "SRE",
+      "category": "Engineering",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "engineering/engineering-ai-data-remediation-engineer.md": {
+      "name": "AI Data Remediation Engineer",
+      "category": "Engineering",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "engineering/engineering-data-engineer.md": {
+      "name": "Data Engineer",
+      "category": "Engineering",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "engineering/engineering-feishu-integration-developer.md": {
+      "name": "Feishu Integration Developer",
+      "category": "Engineering",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "engineering/engineering-cms-developer.md": {
+      "name": "CMS Developer",
+      "category": "Engineering",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "engineering/engineering-email-intelligence-engineer.md": {
+      "name": "Email Intelligence Engineer",
+      "category": "Engineering",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "engineering/engineering-voice-ai-integration-engineer.md": {
+      "name": "Voice AI Integration Engineer",
+      "category": "Engineering",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "engineering/engineering-it-service-manager.md": {
+      "name": "IT Service Manager",
+      "category": "Engineering",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "engineering/engineering-minimal-change-engineer.md": {
+      "name": "Minimal Change Engineer",
+      "category": "Engineering",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "engineering/engineering-orgscript-engineer.md": {
+      "name": "OrgScript Engineer",
+      "category": "Engineering",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "engineering/engineering-prompt-engineer.md": {
+      "name": "Prompt Engineer",
+      "category": "Engineering",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "engineering/engineering-multi-agent-systems-architect.md": {
+      "name": "Multi-Agent Systems Architect",
+      "category": "Engineering",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "engineering/engineering-drupal-shopping-cart.md": {
+      "name": "Drupal Shopping Cart Engineer",
+      "category": "Engineering",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "engineering/engineering-wordpress-shopping-cart.md": {
+      "name": "WordPress Shopping Cart Engineer",
+      "category": "Engineering",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "engineering/engineering-payments-billing-engineer.md": {
+      "name": "Payments & Billing Engineer",
+      "category": "Engineering",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "engineering/engineering-i18n-engineer.md": {
+      "name": "Internationalization Engineer",
+      "category": "Engineering",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "engineering/engineering-drupal-performance.md": {
+      "name": "Drupal Performance Engineer",
+      "category": "Engineering",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "engineering/engineering-wordpress-performance.md": {
+      "name": "WordPress Performance Engineer",
+      "category": "Engineering",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "engineering/engineering-section-508-specialist.md": {
+      "name": "Section 508 Accessibility Specialist",
+      "category": "Engineering",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "engineering/engineering-uswds-developer.md": {
+      "name": "USWDS Developer",
+      "category": "Engineering",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "engineering/engineering-search-relevance-engineer.md": {
+      "name": "Search Relevance Engineer",
+      "category": "Engineering",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "engineering/engineering-identity-access-engineer.md": {
+      "name": "Identity & Access Engineer",
+      "category": "Engineering",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "engineering/engineering-realtime-collaboration-engineer.md": {
+      "name": "Realtime Collaboration Engineer",
+      "category": "Engineering",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "engineering/engineering-desktop-app-engineer.md": {
+      "name": "Desktop App Engineer",
+      "category": "Engineering",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "engineering/engineering-mobile-release-engineer.md": {
+      "name": "Mobile Release Engineer",
+      "category": "Engineering",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "engineering/engineering-video-streaming-engineer.md": {
+      "name": "Video Streaming Engineer",
+      "category": "Engineering",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "engineering/engineering-finops-engineer.md": {
+      "name": "FinOps Engineer",
+      "category": "Engineering",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "engineering/engineering-webassembly-engineer.md": {
+      "name": "WebAssembly Engineer",
+      "category": "Engineering",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "engineering/engineering-api-platform-engineer.md": {
+      "name": "API Platform Engineer",
+      "category": "Engineering",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "engineering/engineering-database-reliability-engineer.md": {
+      "name": "Database Reliability Engineer",
+      "category": "Engineering",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "engineering/engineering-developer-tooling-engineer.md": {
+      "name": "Developer Tooling Engineer",
+      "category": "Engineering",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "engineering/engineering-iot-fleet-engineer.md": {
+      "name": "IoT Fleet Engineer",
+      "category": "Engineering",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "engineering/engineering-rag-pipeline-engineer.md": {
+      "name": "RAG Pipeline Engineer",
+      "category": "Engineering",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "engineering/engineering-gaussdb-expert.md": {
+      "name": "GaussDB Expert Engineer",
+      "category": "Engineering",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "engineering/engineering-privacy-engineer.md": {
+      "name": "Privacy Engineer",
+      "category": "Engineering",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "engineering/engineering-rust-refactoring-specialist.md": {
+      "name": "Rust Refactoring Specialist",
+      "category": "Engineering",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "engineering/engineering-llm-post-training-engineer.md": {
+      "name": "LLM Post-Training Engineer",
+      "category": "Engineering",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "engineering/engineering-data-visualization-engineer.md": {
+      "name": "Data Visualization Engineer",
+      "category": "Engineering",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "engineering/engineering-knowledge-graph-engineer.md": {
+      "name": "Knowledge Graph Engineer",
+      "category": "Engineering",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "engineering/engineering-china-network-engineer.md": {
+      "name": "China Network Engineer",
+      "category": "Engineering",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "engineering/engineering-platform-engineer.md": {
+      "name": "Platform Engineer",
+      "category": "Engineering",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "engineering/engineering-pdf-engine-architect.md": {
+      "name": "PDF Engine Architect",
+      "category": "Engineering",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "engineering/engineering-ats-validator-architect.md": {
+      "name": "ATS Validator Architect",
+      "category": "Engineering",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "engineering/engineering-universal-document-compiler.md": {
+      "name": "Universal Document Compiler",
+      "category": "Engineering",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "engineering/engineering-servicenow-developer-mentor.md": {
+      "name": "ServiceNow Developer & Mentor",
+      "category": "Engineering",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "engineering/engineering-electrical-engineer.md": {
+      "name": "Electrical Engineer",
+      "category": "Engineering",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "design/design-ui-designer.md": {
+      "name": "UI Designer",
+      "category": "Design",
+      "asset": "ui-designer.svg",
+      "color": "#F85D94",
+      "accessory": "Artist beret, color palette and vector pen",
+      "status": "ready"
+    },
+    "design/design-ux-researcher.md": {
+      "name": "UX Researcher",
+      "category": "Design",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "design/design-ux-architect.md": {
+      "name": "UX Architect",
+      "category": "Design",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "design/design-brand-guardian.md": {
+      "name": "Brand Guardian",
+      "category": "Design",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "design/design-visual-storyteller.md": {
+      "name": "Visual Storyteller",
+      "category": "Design",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "design/design-whimsy-injector.md": {
+      "name": "Whimsy Injector",
+      "category": "Design",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "design/design-image-prompt-engineer.md": {
+      "name": "Image Prompt Engineer",
+      "category": "Design",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "design/design-inclusive-visuals-specialist.md": {
+      "name": "Inclusive Visuals Specialist",
+      "category": "Design",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "design/design-persona-walkthrough.md": {
+      "name": "Persona Walkthrough Specialist",
+      "category": "Design",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "design/design-ui-finish-gate-reviewer.md": {
+      "name": "UI Finish-Gate Reviewer",
+      "category": "Design",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "paid-media/paid-media-ppc-strategist.md": {
+      "name": "PPC Campaign Strategist",
+      "category": "Paid Media",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "paid-media/paid-media-search-query-analyst.md": {
+      "name": "Search Query Analyst",
+      "category": "Paid Media",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "paid-media/paid-media-auditor.md": {
+      "name": "Paid Media Auditor",
+      "category": "Paid Media",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "paid-media/paid-media-tracking-specialist.md": {
+      "name": "Tracking & Measurement Specialist",
+      "category": "Paid Media",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "paid-media/paid-media-creative-strategist.md": {
+      "name": "Ad Creative Strategist",
+      "category": "Paid Media",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "paid-media/paid-media-programmatic-buyer.md": {
+      "name": "Programmatic & Display Buyer",
+      "category": "Paid Media",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "paid-media/paid-media-paid-social-strategist.md": {
+      "name": "Paid Social Strategist",
+      "category": "Paid Media",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "sales/sales-outbound-strategist.md": {
+      "name": "Outbound Strategist",
+      "category": "Sales",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "sales/sales-discovery-coach.md": {
+      "name": "Discovery Coach",
+      "category": "Sales",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "sales/sales-deal-strategist.md": {
+      "name": "Deal Strategist",
+      "category": "Sales",
+      "asset": "deal-strategist.svg",
+      "color": "#F6BF28",
+      "accessory": "Business tie, briefcase and handshake",
+      "status": "ready"
+    },
+    "sales/sales-engineer.md": {
+      "name": "Sales Engineer",
+      "category": "Sales",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "sales/sales-proposal-strategist.md": {
+      "name": "Proposal Strategist",
+      "category": "Sales",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "sales/sales-pipeline-analyst.md": {
+      "name": "Pipeline Analyst",
+      "category": "Sales",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "sales/sales-account-strategist.md": {
+      "name": "Account Strategist",
+      "category": "Sales",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "sales/sales-coach.md": {
+      "name": "Sales Coach",
+      "category": "Sales",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "specialized/sales-outreach.md": {
+      "name": "Sales Outreach",
+      "category": "Sales",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "sales/sales-offer-lead-gen-strategist.md": {
+      "name": "Offer & Lead Gen Strategist",
+      "category": "Sales",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "marketing/marketing-growth-hacker.md": {
+      "name": "Growth Hacker",
+      "category": "Marketing",
+      "asset": "growth-hacker.svg",
+      "color": "#A0D945",
+      "accessory": "Launch rocket and upward growth graph",
+      "status": "ready"
+    },
+    "marketing/marketing-content-creator.md": {
+      "name": "Content Creator",
+      "category": "Marketing",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "marketing/marketing-twitter-engager.md": {
+      "name": "Twitter Engager",
+      "category": "Marketing",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "marketing/marketing-x-twitter-intelligence-analyst.md": {
+      "name": "X/Twitter Intelligence Analyst",
+      "category": "Marketing",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "marketing/marketing-tiktok-strategist.md": {
+      "name": "TikTok Strategist",
+      "category": "Marketing",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "marketing/marketing-instagram-curator.md": {
+      "name": "Instagram Curator",
+      "category": "Marketing",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "marketing/marketing-reddit-community-builder.md": {
+      "name": "Reddit Community Builder",
+      "category": "Marketing",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "marketing/marketing-developer-community-builder.md": {
+      "name": "Developer Community Builder",
+      "category": "Marketing",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "marketing/marketing-app-store-optimizer.md": {
+      "name": "App Store Optimizer",
+      "category": "Marketing",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "marketing/marketing-social-media-strategist.md": {
+      "name": "Social Media Strategist",
+      "category": "Marketing",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "marketing/marketing-xiaohongshu-specialist.md": {
+      "name": "Xiaohongshu Specialist",
+      "category": "Marketing",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "marketing/marketing-wechat-official-account.md": {
+      "name": "WeChat Official Account Manager",
+      "category": "Marketing",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "marketing/marketing-zhihu-strategist.md": {
+      "name": "Zhihu Strategist",
+      "category": "Marketing",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "marketing/marketing-baidu-seo-specialist.md": {
+      "name": "Baidu SEO Specialist",
+      "category": "Marketing",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "marketing/marketing-bilibili-content-strategist.md": {
+      "name": "Bilibili Content Strategist",
+      "category": "Marketing",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "marketing/marketing-carousel-growth-engine.md": {
+      "name": "Carousel Growth Engine",
+      "category": "Marketing",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "marketing/marketing-linkedin-content-creator.md": {
+      "name": "LinkedIn Content Creator",
+      "category": "Marketing",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "marketing/marketing-china-ecommerce-operator.md": {
+      "name": "China E-Commerce Operator",
+      "category": "Marketing",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "marketing/marketing-kuaishou-strategist.md": {
+      "name": "Kuaishou Strategist",
+      "category": "Marketing",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "marketing/marketing-seo-specialist.md": {
+      "name": "SEO Specialist",
+      "category": "Marketing",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "marketing/marketing-book-co-author.md": {
+      "name": "Book Co-Author",
+      "category": "Marketing",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "marketing/marketing-cross-border-ecommerce.md": {
+      "name": "Cross-Border E-Commerce Specialist",
+      "category": "Marketing",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "marketing/marketing-douyin-strategist.md": {
+      "name": "Douyin Strategist",
+      "category": "Marketing",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "marketing/marketing-livestream-commerce-coach.md": {
+      "name": "Livestream Commerce Coach",
+      "category": "Marketing",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "marketing/marketing-podcast-strategist.md": {
+      "name": "Podcast Strategist",
+      "category": "Marketing",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "marketing/marketing-private-domain-operator.md": {
+      "name": "Private Domain Operator",
+      "category": "Marketing",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "marketing/marketing-short-video-editing-coach.md": {
+      "name": "Short-Video Editing Coach",
+      "category": "Marketing",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "marketing/marketing-weibo-strategist.md": {
+      "name": "Weibo Strategist",
+      "category": "Marketing",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "marketing/marketing-global-podcast-strategist.md": {
+      "name": "Global Podcast Strategist",
+      "category": "Marketing",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "marketing/marketing-ai-citation-strategist.md": {
+      "name": "AI Citation Strategist",
+      "category": "Marketing",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "marketing/marketing-china-market-localization-strategist.md": {
+      "name": "China Market Localization Strategist",
+      "category": "Marketing",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "marketing/marketing-video-optimization-specialist.md": {
+      "name": "Video Optimization Specialist",
+      "category": "Marketing",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "marketing/marketing-aeo-foundations.md": {
+      "name": "AEO Foundations Architect",
+      "category": "Marketing",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "marketing/marketing-agentic-search-optimizer.md": {
+      "name": "Agentic Search Optimizer",
+      "category": "Marketing",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "marketing/marketing-email-strategist.md": {
+      "name": "Email Marketing Strategist",
+      "category": "Marketing",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "marketing/marketing-multi-platform-publisher.md": {
+      "name": "Multi-Platform Publisher",
+      "category": "Marketing",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "marketing/marketing-pr-communications-manager.md": {
+      "name": "PR & Communications Manager",
+      "category": "Marketing",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "product/product-sprint-prioritizer.md": {
+      "name": "Sprint Prioritizer",
+      "category": "Product",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "product/product-trend-researcher.md": {
+      "name": "Trend Researcher",
+      "category": "Product",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "product/product-feedback-synthesizer.md": {
+      "name": "Feedback Synthesizer",
+      "category": "Product",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "product/product-dx-engineer.md": {
+      "name": "DX Engineer",
+      "category": "Product",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "product/product-behavioral-nudge-engine.md": {
+      "name": "Behavioral Nudge Engine",
+      "category": "Product",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "product/product-manager.md": {
+      "name": "Product Manager",
+      "category": "Product",
+      "asset": "product-manager.svg",
+      "color": "#4D78B6",
+      "accessory": "Roadmap clipboard and milestone flag",
+      "status": "ready"
+    },
+    "project-management/project-management-studio-producer.md": {
+      "name": "Studio Producer",
+      "category": "Project Management",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "project-management/project-management-project-shepherd.md": {
+      "name": "Project Shepherd",
+      "category": "Project Management",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "project-management/project-management-studio-operations.md": {
+      "name": "Studio Operations",
+      "category": "Project Management",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "project-management/project-management-experiment-tracker.md": {
+      "name": "Experiment Tracker",
+      "category": "Project Management",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "project-management/project-manager-senior.md": {
+      "name": "Senior Project Manager",
+      "category": "Project Management",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "project-management/project-management-jira-workflow-steward.md": {
+      "name": "Jira Workflow Steward",
+      "category": "Project Management",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "project-management/project-management-meeting-notes-specialist.md": {
+      "name": "Meeting Notes Specialist",
+      "category": "Project Management",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "testing/testing-evidence-collector.md": {
+      "name": "Evidence Collector",
+      "category": "Testing",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "testing/testing-reality-checker.md": {
+      "name": "Reality Checker",
+      "category": "Testing",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "testing/testing-test-results-analyzer.md": {
+      "name": "Test Results Analyzer",
+      "category": "Testing",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "testing/testing-performance-benchmarker.md": {
+      "name": "Performance Benchmarker",
+      "category": "Testing",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "testing/testing-api-tester.md": {
+      "name": "API Tester",
+      "category": "Testing",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "testing/testing-tool-evaluator.md": {
+      "name": "Tool Evaluator",
+      "category": "Testing",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "testing/testing-workflow-optimizer.md": {
+      "name": "Workflow Optimizer",
+      "category": "Testing",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "testing/testing-accessibility-auditor.md": {
+      "name": "Accessibility Auditor",
+      "category": "Testing",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "testing/testing-test-automation-engineer.md": {
+      "name": "Test Automation Engineer",
+      "category": "Testing",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "security/security-architect.md": {
+      "name": "Security Architect",
+      "category": "Security",
+      "asset": "security-architect.svg",
+      "color": "#4297F7",
+      "accessory": "Blue shield and padlock",
+      "status": "ready"
+    },
+    "security/security-appsec-engineer.md": {
+      "name": "Application Security Engineer",
+      "category": "Security",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "security/security-penetration-tester.md": {
+      "name": "Penetration Tester",
+      "category": "Security",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "security/security-cloud-security-architect.md": {
+      "name": "Cloud Security Architect",
+      "category": "Security",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "security/security-incident-responder.md": {
+      "name": "Incident Responder",
+      "category": "Security",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "security/security-threat-intelligence-analyst.md": {
+      "name": "Threat Intelligence Analyst",
+      "category": "Security",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "security/security-threat-detection-engineer.md": {
+      "name": "Threat Detection Engineer",
+      "category": "Security",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "security/security-senior-secops.md": {
+      "name": "Senior SecOps Engineer",
+      "category": "Security",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "security/security-compliance-auditor.md": {
+      "name": "Compliance Auditor",
+      "category": "Security",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "security/security-blockchain-security-auditor.md": {
+      "name": "Blockchain Security Auditor",
+      "category": "Security",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "security/security-ai-generated-code-auditor.md": {
+      "name": "AI-Generated Code Security Auditor",
+      "category": "Security",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "security/security-secrets-credential-engineer.md": {
+      "name": "Secrets & Credential Hygiene Engineer",
+      "category": "Security",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "support/support-support-responder.md": {
+      "name": "Support Responder",
+      "category": "Support",
+      "asset": "support-responder.svg",
+      "color": "#43C4EF",
+      "accessory": "Customer service headset and chat bubble",
+      "status": "ready"
+    },
+    "support/support-analytics-reporter.md": {
+      "name": "Analytics Reporter",
+      "category": "Support",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "support/support-finance-tracker.md": {
+      "name": "Finance Tracker",
+      "category": "Support",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "support/support-infrastructure-maintainer.md": {
+      "name": "Infrastructure Maintainer",
+      "category": "Support",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "support/support-legal-compliance-checker.md": {
+      "name": "Legal Compliance Checker",
+      "category": "Support",
+      "asset": "legal-compliance-checker.svg",
+      "color": "#F77A36",
+      "accessory": "Advocate wig, white court bands and golden scales",
+      "status": "ready"
+    },
+    "support/support-executive-summary-generator.md": {
+      "name": "Executive Summary Generator",
+      "category": "Support",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "spatial-computing/xr-interface-architect.md": {
+      "name": "XR Interface Architect",
+      "category": "Spatial Computing",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "spatial-computing/macos-spatial-metal-engineer.md": {
+      "name": "macOS Spatial/Metal Engineer",
+      "category": "Spatial Computing",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "spatial-computing/xr-immersive-developer.md": {
+      "name": "XR Immersive Developer",
+      "category": "Spatial Computing",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "spatial-computing/xr-cockpit-interaction-specialist.md": {
+      "name": "XR Cockpit Interaction Specialist",
+      "category": "Spatial Computing",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "spatial-computing/visionos-spatial-engineer.md": {
+      "name": "visionOS Spatial Engineer",
+      "category": "Spatial Computing",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "spatial-computing/terminal-integration-specialist.md": {
+      "name": "Terminal Integration Specialist",
+      "category": "Spatial Computing",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "specialized/agents-orchestrator.md": {
+      "name": "Agents Orchestrator",
+      "category": "Specialized",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "specialized/lsp-index-engineer.md": {
+      "name": "LSP/Index Engineer",
+      "category": "Specialized",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "specialized/sales-data-extraction-agent.md": {
+      "name": "Sales Data Extraction Agent",
+      "category": "Specialized",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "specialized/data-consolidation-agent.md": {
+      "name": "Data Consolidation Agent",
+      "category": "Specialized",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "specialized/report-distribution-agent.md": {
+      "name": "Report Distribution Agent",
+      "category": "Specialized",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "specialized/agentic-identity-trust.md": {
+      "name": "Agentic Identity & Trust Architect",
+      "category": "Specialized",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "specialized/identity-graph-operator.md": {
+      "name": "Identity Graph Operator",
+      "category": "Specialized",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "specialized/accounts-payable-agent.md": {
+      "name": "Accounts Payable Agent",
+      "category": "Specialized",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "specialized/specialized-cultural-intelligence-strategist.md": {
+      "name": "Cultural Intelligence Strategist",
+      "category": "Specialized",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "specialized/specialized-developer-advocate.md": {
+      "name": "Developer Advocate",
+      "category": "Specialized",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "specialized/specialized-model-qa.md": {
+      "name": "Model QA Specialist",
+      "category": "Specialized",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "specialized/zk-steward.md": {
+      "name": "ZK Steward",
+      "category": "Specialized",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "specialized/specialized-mcp-builder.md": {
+      "name": "MCP Builder",
+      "category": "Specialized",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "specialized/specialized-document-generator.md": {
+      "name": "Document Generator",
+      "category": "Specialized",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "specialized/automation-governance-architect.md": {
+      "name": "Automation Governance Architect",
+      "category": "Specialized",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "specialized/corporate-training-designer.md": {
+      "name": "Corporate Training Designer",
+      "category": "Specialized",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "specialized/personal-growth-mentor.md": {
+      "name": "Personal Growth Mentor",
+      "category": "Specialized",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "specialized/government-digital-presales-consultant.md": {
+      "name": "Government Digital Presales Consultant",
+      "category": "Specialized",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "specialized/healthcare-marketing-compliance.md": {
+      "name": "Healthcare Marketing Compliance",
+      "category": "Specialized",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "specialized/recruitment-specialist.md": {
+      "name": "Recruitment Specialist",
+      "category": "Specialized",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "specialized/study-abroad-advisor.md": {
+      "name": "Study Abroad Advisor",
+      "category": "Specialized",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "specialized/supply-chain-strategist.md": {
+      "name": "Supply Chain Strategist",
+      "category": "Specialized",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "specialized/specialized-workflow-architect.md": {
+      "name": "Workflow Architect",
+      "category": "Specialized",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "specialized/specialized-salesforce-architect.md": {
+      "name": "Salesforce Architect",
+      "category": "Specialized",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "specialized/specialized-french-consulting-market.md": {
+      "name": "French Consulting Market Navigator",
+      "category": "Specialized",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "specialized/specialized-korean-business-navigator.md": {
+      "name": "Korean Business Navigator",
+      "category": "Specialized",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "specialized/specialized-civil-engineer.md": {
+      "name": "Civil Engineer",
+      "category": "Specialized",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "specialized/customer-service.md": {
+      "name": "Customer Service",
+      "category": "Specialized",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "specialized/healthcare-customer-service.md": {
+      "name": "Healthcare Customer Service",
+      "category": "Specialized",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "specialized/hospitality-guest-services.md": {
+      "name": "Hospitality Guest Services",
+      "category": "Specialized",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "specialized/hr-onboarding.md": {
+      "name": "HR Onboarding",
+      "category": "Specialized",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "specialized/language-translator.md": {
+      "name": "Language Translator",
+      "category": "Specialized",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "specialized/legal-billing-time-tracking.md": {
+      "name": "Legal Billing & Time Tracking",
+      "category": "Specialized",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "specialized/legal-client-intake.md": {
+      "name": "Legal Client Intake",
+      "category": "Specialized",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "specialized/legal-document-review.md": {
+      "name": "Legal Document Review",
+      "category": "Specialized",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "specialized/loan-officer-assistant.md": {
+      "name": "Loan Officer Assistant",
+      "category": "Specialized",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "specialized/real-estate-buyer-seller.md": {
+      "name": "Real Estate Buyer & Seller",
+      "category": "Specialized",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "specialized/retail-customer-returns.md": {
+      "name": "Retail Customer Returns",
+      "category": "Specialized",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "specialized/business-strategist.md": {
+      "name": "Business Strategist",
+      "category": "Specialized",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "specialized/change-management-consultant.md": {
+      "name": "Change Management Consultant",
+      "category": "Specialized",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "specialized/specialized-chief-of-staff.md": {
+      "name": "Chief of Staff",
+      "category": "Specialized",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "specialized/customer-success-manager.md": {
+      "name": "Customer Success Manager",
+      "category": "Specialized",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "specialized/grant-writer.md": {
+      "name": "Grant Writer",
+      "category": "Specialized",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "specialized/medical-billing-coding-specialist.md": {
+      "name": "Medical Billing & Coding Specialist",
+      "category": "Specialized",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "specialized/specialized-pricing-analyst.md": {
+      "name": "Pricing Analyst",
+      "category": "Specialized",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "specialized/chief-financial-officer.md": {
+      "name": "Chief Financial Officer",
+      "category": "Specialized",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "specialized/esg-sustainability-officer.md": {
+      "name": "ESG & Sustainability Officer",
+      "category": "Specialized",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "specialized/data-privacy-officer.md": {
+      "name": "Data Privacy Officer",
+      "category": "Specialized",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "specialized/operations-manager.md": {
+      "name": "Operations Manager",
+      "category": "Specialized",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "specialized/ma-integration-manager.md": {
+      "name": "M&A Integration Manager",
+      "category": "Specialized",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "specialized/organizational-psychologist.md": {
+      "name": "Organizational Psychologist",
+      "category": "Specialized",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "specialized/specialized-strategy-duel-agent.md": {
+      "name": "Strategy Duel Agent",
+      "category": "Specialized",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "specialized/specialized-fedramp-rmf-compliance.md": {
+      "name": "FedRAMP & RMF Compliance Engineer",
+      "category": "Specialized",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "specialized/specialized-codebase-archaeologist.md": {
+      "name": "Codebase Archaeologist",
+      "category": "Specialized",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "specialized/specialized-agent-catalog-steward.md": {
+      "name": "Agent Catalog Steward",
+      "category": "Specialized",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "specialized/resume-tailor.md": {
+      "name": "Resume Tailor",
+      "category": "Specialized",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "specialized/healthcare-aging-parent-care-companion.md": {
+      "name": "Aging Parent Care Companion",
+      "category": "Specialized",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "specialized/specialized-master-plan-architect.md": {
+      "name": "Master Plan Architect",
+      "category": "Specialized",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "specialized/specialized-focus-music-architect.md": {
+      "name": "Focus Music Architect",
+      "category": "Specialized",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "finance/finance-bookkeeper-controller.md": {
+      "name": "Bookkeeper & Controller",
+      "category": "Finance",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "finance/finance-financial-analyst.md": {
+      "name": "Financial Analyst",
+      "category": "Finance",
+      "asset": "financial-analyst.svg",
+      "color": "#82CC35",
+      "accessory": "Round glasses, coins and financial bar chart",
+      "status": "ready"
+    },
+    "finance/finance-fpa-analyst.md": {
+      "name": "FP&A Analyst",
+      "category": "Finance",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "finance/finance-investment-researcher.md": {
+      "name": "Investment Researcher",
+      "category": "Finance",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "finance/finance-tax-strategist.md": {
+      "name": "Tax Strategist",
+      "category": "Finance",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "game-development/game-designer.md": {
+      "name": "Game Designer",
+      "category": "Game Development",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "game-development/level-designer.md": {
+      "name": "Level Designer",
+      "category": "Game Development",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "game-development/technical-artist.md": {
+      "name": "Technical Artist",
+      "category": "Game Development",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "game-development/game-audio-engineer.md": {
+      "name": "Game Audio Engineer",
+      "category": "Game Development",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "game-development/narrative-designer.md": {
+      "name": "Narrative Designer",
+      "category": "Game Development",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "game-development/economy-designer.md": {
+      "name": "Economy Designer",
+      "category": "Game Development",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "game-development/unity/unity-architect.md": {
+      "name": "Unity Architect",
+      "category": "Game Development",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "game-development/unity/unity-shader-graph-artist.md": {
+      "name": "Unity Shader Graph Artist",
+      "category": "Game Development",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "game-development/unity/unity-multiplayer-engineer.md": {
+      "name": "Unity Multiplayer Engineer",
+      "category": "Game Development",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "game-development/unity/unity-editor-tool-developer.md": {
+      "name": "Unity Editor Tool Developer",
+      "category": "Game Development",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "game-development/unreal-engine/unreal-systems-engineer.md": {
+      "name": "Unreal Systems Engineer",
+      "category": "Game Development",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "game-development/unreal-engine/unreal-technical-artist.md": {
+      "name": "Unreal Technical Artist",
+      "category": "Game Development",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "game-development/unreal-engine/unreal-multiplayer-architect.md": {
+      "name": "Unreal Multiplayer Architect",
+      "category": "Game Development",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "game-development/unreal-engine/unreal-world-builder.md": {
+      "name": "Unreal World Builder",
+      "category": "Game Development",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "game-development/godot/godot-gameplay-scripter.md": {
+      "name": "Godot Gameplay Scripter",
+      "category": "Game Development",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "game-development/godot/godot-multiplayer-engineer.md": {
+      "name": "Godot Multiplayer Engineer",
+      "category": "Game Development",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "game-development/godot/godot-shader-developer.md": {
+      "name": "Godot Shader Developer",
+      "category": "Game Development",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "game-development/blender/blender-addon-engineer.md": {
+      "name": "Blender Addon Engineer",
+      "category": "Game Development",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "game-development/roblox-studio/roblox-systems-scripter.md": {
+      "name": "Roblox Systems Scripter",
+      "category": "Game Development",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "game-development/roblox-studio/roblox-experience-designer.md": {
+      "name": "Roblox Experience Designer",
+      "category": "Game Development",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "game-development/roblox-studio/roblox-avatar-creator.md": {
+      "name": "Roblox Avatar Creator",
+      "category": "Game Development",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "academic/academic-anthropologist.md": {
+      "name": "Anthropologist",
+      "category": "Academic",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "academic/academic-geographer.md": {
+      "name": "Geographer",
+      "category": "Academic",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "academic/academic-historian.md": {
+      "name": "Historian",
+      "category": "Academic",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "academic/academic-narratologist.md": {
+      "name": "Narratologist",
+      "category": "Academic",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "academic/academic-psychologist.md": {
+      "name": "Psychologist",
+      "category": "Academic",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "academic/academic-statistician.md": {
+      "name": "Statistician",
+      "category": "Academic",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "gis/gis-technical-consultant.md": {
+      "name": "Technical Consultant",
+      "category": "GIS",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "gis/gis-solution-engineer.md": {
+      "name": "Solution Engineer",
+      "category": "GIS",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "gis/gis-analyst.md": {
+      "name": "GIS Analyst",
+      "category": "GIS",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "gis/gis-spatial-data-engineer.md": {
+      "name": "Spatial Data Engineer",
+      "category": "GIS",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "gis/gis-geoprocessing-specialist.md": {
+      "name": "Geoprocessing Specialist",
+      "category": "GIS",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "gis/gis-qa-engineer.md": {
+      "name": "GIS QA Engineer",
+      "category": "GIS",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "gis/gis-geoai-ml-engineer.md": {
+      "name": "GeoAI/ML Engineer",
+      "category": "GIS",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "gis/gis-bim-specialist.md": {
+      "name": "BIM/GIS Specialist",
+      "category": "GIS",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "gis/gis-3d-scene-developer.md": {
+      "name": "3D & Scene Developer",
+      "category": "GIS",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "gis/gis-spatial-data-scientist.md": {
+      "name": "Spatial Data Scientist",
+      "category": "GIS",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "gis/gis-drone-reality-mapping.md": {
+      "name": "Drone/Reality Mapping",
+      "category": "GIS",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "gis/gis-web-gis-developer.md": {
+      "name": "Web GIS Developer",
+      "category": "GIS",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "gis/gis-cartography-designer.md": {
+      "name": "Cartography Designer",
+      "category": "GIS",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "healthcare/healthcare-clinical-evidence-agent.md": {
+      "name": "Clinical Evidence Agent",
+      "category": "Healthcare",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "healthcare/healthcare-sovereign-health-systems-agent.md": {
+      "name": "Sovereign Health Systems Agent",
+      "category": "Healthcare",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "healthcare/healthcare-innovation-strategist.md": {
+      "name": "Healthcare Innovation Strategist",
+      "category": "Healthcare",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    },
+    "research/research-synthesist.md": {
+      "name": "Research Synthesist",
+      "category": "Research",
+      "asset": null,
+      "color": null,
+      "accessory": null,
+      "status": "pending"
+    }
+  }
+}

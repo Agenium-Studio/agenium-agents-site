@@ -6,8 +6,9 @@
   "scripts": {
     "dev": "vite",
     "check": "tsc --noEmit",
-    "build": "tsc --noEmit && vite build",
-    "preview": "vite preview"
+    "build": "npm run check:mascots && tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "check:mascots": "node scripts/check-mascots.mjs"
   },
   "dependencies": {
     "react": "19.1.1",

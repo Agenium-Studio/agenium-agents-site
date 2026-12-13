@@ -1,18 +1,246 @@
 {
   "total": 284,
-  "completed": 50,
-  "remaining": 234,
-  "style": "Variant 2 — playful rounded robots; role-specific accessories, distinct accents, no text embedded in the web asset",
+  "completed": 10,
+  "remaining": 274,
+  "style": "Agenium Dots — lightweight vector mascots",
   "batchSize": 10,
   "pending": [
     {
-      "batch": 6,
+      "batch": 2,
+      "id": "engineering/engineering-backend-architect.md",
+      "name": "Backend Architect",
+      "category": "Engineering"
+    },
+    {
+      "batch": 2,
+      "id": "engineering/engineering-mobile-app-builder.md",
+      "name": "Mobile App Builder",
+      "category": "Engineering"
+    },
+    {
+      "batch": 2,
+      "id": "engineering/engineering-devops-automator.md",
+      "name": "DevOps Automator",
+      "category": "Engineering"
+    },
+    {
+      "batch": 2,
+      "id": "engineering/engineering-network-engineer.md",
+      "name": "Network Engineer",
+      "category": "Engineering"
+    },
+    {
+      "batch": 2,
+      "id": "engineering/engineering-rapid-prototyper.md",
+      "name": "Rapid Prototyper",
+      "category": "Engineering"
+    },
+    {
+      "batch": 2,
+      "id": "engineering/engineering-senior-developer.md",
+      "name": "Senior Developer",
+      "category": "Engineering"
+    },
+    {
+      "batch": 2,
+      "id": "engineering/engineering-filament-optimization-specialist.md",
+      "name": "Filament Optimization Specialist",
+      "category": "Engineering"
+    },
+    {
+      "batch": 2,
+      "id": "engineering/engineering-autonomous-optimization-architect.md",
+      "name": "Autonomous Optimization Architect",
+      "category": "Engineering"
+    },
+    {
+      "batch": 2,
+      "id": "engineering/engineering-embedded-firmware-engineer.md",
+      "name": "Embedded Firmware Engineer",
+      "category": "Engineering"
+    },
+    {
+      "batch": 2,
+      "id": "engineering/engineering-incident-response-commander.md",
+      "name": "Incident Response Commander",
+      "category": "Engineering"
+    },
+    {
+      "batch": 3,
+      "id": "engineering/engineering-solidity-smart-contract-engineer.md",
+      "name": "Solidity Smart Contract Engineer",
+      "category": "Engineering"
+    },
+    {
+      "batch": 3,
+      "id": "engineering/engineering-codebase-onboarding-engineer.md",
+      "name": "Codebase Onboarding Engineer",
+      "category": "Engineering"
+    },
+    {
+      "batch": 3,
+      "id": "engineering/engineering-technical-writer.md",
+      "name": "Technical Writer",
+      "category": "Engineering"
+    },
+    {
+      "batch": 3,
+      "id": "engineering/engineering-wechat-mini-program-developer.md",
+      "name": "WeChat Mini Program Developer",
+      "category": "Engineering"
+    },
+    {
+      "batch": 3,
+      "id": "engineering/engineering-code-reviewer.md",
+      "name": "Code Reviewer",
+      "category": "Engineering"
+    },
+    {
+      "batch": 3,
+      "id": "engineering/engineering-database-optimizer.md",
+      "name": "Database Optimizer",
+      "category": "Engineering"
+    },
+    {
+      "batch": 3,
+      "id": "engineering/engineering-git-workflow-master.md",
+      "name": "Git Workflow Master",
+      "category": "Engineering"
+    },
+    {
+      "batch": 3,
+      "id": "engineering/engineering-software-architect.md",
+      "name": "Software Architect",
+      "category": "Engineering"
+    },
+    {
+      "batch": 3,
+      "id": "engineering/engineering-sre.md",
+      "name": "SRE",
+      "category": "Engineering"
+    },
+    {
+      "batch": 3,
+      "id": "engineering/engineering-ai-data-remediation-engineer.md",
+      "name": "AI Data Remediation Engineer",
+      "category": "Engineering"
+    },
+    {
+      "batch": 4,
+      "id": "engineering/engineering-data-engineer.md",
+      "name": "Data Engineer",
+      "category": "Engineering"
+    },
+    {
+      "batch": 4,
+      "id": "engineering/engineering-feishu-integration-developer.md",
+      "name": "Feishu Integration Developer",
+      "category": "Engineering"
+    },
+    {
+      "batch": 4,
+      "id": "engineering/engineering-cms-developer.md",
+      "name": "CMS Developer",
+      "category": "Engineering"
+    },
+    {
+      "batch": 4,
+      "id": "engineering/engineering-email-intelligence-engineer.md",
+      "name": "Email Intelligence Engineer",
+      "category": "Engineering"
+    },
+    {
+      "batch": 4,
+      "id": "engineering/engineering-voice-ai-integration-engineer.md",
+      "name": "Voice AI Integration Engineer",
+      "category": "Engineering"
+    },
+    {
+      "batch": 4,
+      "id": "engineering/engineering-it-service-manager.md",
+      "name": "IT Service Manager",
+      "category": "Engineering"
+    },
+    {
+      "batch": 4,
+      "id": "engineering/engineering-minimal-change-engineer.md",
+      "name": "Minimal Change Engineer",
+      "category": "Engineering"
+    },
+    {
+      "batch": 4,
+      "id": "engineering/engineering-orgscript-engineer.md",
+      "name": "OrgScript Engineer",
+      "category": "Engineering"
+    },
+    {
+      "batch": 4,
+      "id": "engineering/engineering-prompt-engineer.md",
+      "name": "Prompt Engineer",
+      "category": "Engineering"
+    },
+    {
+      "batch": 4,
+      "id": "engineering/engineering-multi-agent-systems-architect.md",
+      "name": "Multi-Agent Systems Architect",
+      "category": "Engineering"
+    },
+    {
+      "batch": 5,
+      "id": "engineering/engineering-drupal-shopping-cart.md",
+      "name": "Drupal Shopping Cart Engineer",
+      "category": "Engineering"
+    },
+    {
+      "batch": 5,
+      "id": "engineering/engineering-wordpress-shopping-cart.md",
+      "name": "WordPress Shopping Cart Engineer",
+      "category": "Engineering"
+    },
+    {
+      "batch": 5,
+      "id": "engineering/engineering-payments-billing-engineer.md",
+      "name": "Payments & Billing Engineer",
+      "category": "Engineering"
+    },
+    {
+      "batch": 5,
+      "id": "engineering/engineering-i18n-engineer.md",
+      "name": "Internationalization Engineer",
+      "category": "Engineering"
+    },
+    {
+      "batch": 5,
+      "id": "engineering/engineering-drupal-performance.md",
+      "name": "Drupal Performance Engineer",
+      "category": "Engineering"
+    },
+    {
+      "batch": 5,
+      "id": "engineering/engineering-wordpress-performance.md",
+      "name": "WordPress Performance Engineer",
+      "category": "Engineering"
+    },
+    {
+      "batch": 5,
+      "id": "engineering/engineering-section-508-specialist.md",
+      "name": "Section 508 Accessibility Specialist",
+      "category": "Engineering"
+    },
+    {
+      "batch": 5,
+      "id": "engineering/engineering-uswds-developer.md",
+      "name": "USWDS Developer",
+      "category": "Engineering"
+    },
+    {
+      "batch": 5,
       "id": "engineering/engineering-search-relevance-engineer.md",
       "name": "Search Relevance Engineer",
       "category": "Engineering"
     },
     {
-      "batch": 6,
+      "batch": 5,
       "id": "engineering/engineering-identity-access-engineer.md",
       "name": "Identity & Access Engineer",
       "category": "Engineering"
@@ -55,6 +283,12 @@
     },
     {
       "batch": 6,
+      "id": "engineering/engineering-api-platform-engineer.md",
+      "name": "API Platform Engineer",
+      "category": "Engineering"
+    },
+    {
+      "batch": 6,
       "id": "engineering/engineering-database-reliability-engineer.md",
       "name": "Database Reliability Engineer",
       "category": "Engineering"
@@ -66,7 +300,7 @@
       "category": "Engineering"
     },
     {
-      "batch": 7,
+      "batch": 6,
       "id": "engineering/engineering-iot-fleet-engineer.md",
       "name": "IoT Fleet Engineer",
       "category": "Engineering"
@@ -117,6 +351,12 @@
       "batch": 7,
       "id": "engineering/engineering-china-network-engineer.md",
       "name": "China Network Engineer",
+      "category": "Engineering"
+    },
+    {
+      "batch": 7,
+      "id": "engineering/engineering-platform-engineer.md",
+      "name": "Platform Engineer",
       "category": "Engineering"
     },
     {

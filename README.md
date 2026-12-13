@@ -39,17 +39,12 @@ The website includes the complete **284-profile, 18-division** discovery index f
 
 To update the snapshot, run `node scripts/sync-catalog.mjs /path/to/authorized/agenium-agents-checkout` from the website root. Review the resulting metadata and license changes before committing: this is an explicit export of the Browse the library table only. No private tokens or instruction file bodies are read by the browser or bundled with the site.
 
-## Specialist mascots
+## Specialist mascots — Agenium Dots
 
-Batch 01 uses ten original, approved Variant 2-style illustrations cropped from the generated concept sheet into 320×300 WebP assets. The mapping in `src/data/mascots.ts` uses canonical source IDs, separate from the generated catalog; no roles are added or renamed. Cards and profile dialogs display matching artwork, with a Mascots filter for browsing illustrated profiles. Unillustrated profiles retain their existing icons. Artwork is served locally under `public/mascots/` and uses the Vite base URL. Future batches should add unique assets and entries to the manifest.
+The old 3D WebP artwork has been removed from the current branch. The new system uses original, transparent, self-contained SVG vector illustrations with a consistent rounded character silhouette, unique body colors and role-specific accessories. All 284 canonical specialists are indexed in `src/data/mascot-registry.json`, with ready or pending status. Only ready entries have a local SVG asset in `public/mascots/`. React uses `src/data/mascots.ts` to resolve images; pending profiles retain existing placeholders.
 
-Batch 02 adds ten Engineering mascots, bringing coverage to 20/284. See `docs/mascot-rollout.json` for the remaining queue. Each new batch should validate unique canonical IDs, add 320×300 WebP assets, update the mapping and regenerate the queue, run the build and verify deployment. Do not substitute unrelated role artwork or create duplicate profiles.
+### Adding a batch
 
-Batch 03 adds ten unique Engineering mascots (Rapid Prototyper through WeChat Mini Program Developer), bringing coverage to 30/284. The complete text-free artwork uses full silhouettes and optimized WebP assets. The rollout tracker lists the remaining 254 profiles.
+Create up to ten distinct 240×240 viewBox SVGs using the existing artwork as the design reference. Use paths and shapes only; do not embed raster data, scripts, external assets or fonts. Set a unique color and role-specific accessory for each ready registry entry. Update `docs/mascot-rollout.json` in canonical catalog order. Run `npm run check:mascots` and `npm run build` before publishing. CI includes the registry validation in the production build.
 
-
-## Mascot rollout progress
-
-- Completed: 50 / 284 specialists (batches 01–05).
-- Remaining: 234 specialists.
-- Tracking: [mascot rollout](docs/mascot-rollout.json).
+Progress: **10 / 284 SVG mascots**, 274 pending. Old raster assets remain recoverable in Git history; no history rewrite is required.
