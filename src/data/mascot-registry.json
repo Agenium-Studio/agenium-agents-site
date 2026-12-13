@@ -502,34 +502,34 @@
     "engineering/engineering-ats-validator-architect.md": {
       "name": "ATS Validator Architect",
       "category": "Engineering",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "ats-validator-architect.svg",
+      "color": "#5885A6",
+      "accessory": "Resume document, scanner and parseability checklist",
+      "status": "ready"
     },
     "engineering/engineering-universal-document-compiler.md": {
       "name": "Universal Document Compiler",
       "category": "Engineering",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "universal-document-compiler.svg",
+      "color": "#8E91C7",
+      "accessory": "Structured document tree, compiler arrows and paginated output",
+      "status": "ready"
     },
     "engineering/engineering-servicenow-developer-mentor.md": {
       "name": "ServiceNow Developer & Mentor",
       "category": "Engineering",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "servicenow-developer-mentor.svg",
+      "color": "#55A97B",
+      "accessory": "Service workflow, business-rule code and mentor graduation cap",
+      "status": "ready"
     },
     "engineering/engineering-electrical-engineer.md": {
       "name": "Electrical Engineer",
       "category": "Engineering",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "electrical-engineer.svg",
+      "color": "#E3B849",
+      "accessory": "Safety helmet, multimeter, power cable and lightning symbol",
+      "status": "ready"
     },
     "design/design-ui-designer.md": {
       "name": "UI Designer",
@@ -542,50 +542,50 @@
     "design/design-ux-researcher.md": {
       "name": "UX Researcher",
       "category": "Design",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "ux-researcher.svg",
+      "color": "#CA8D9F",
+      "accessory": "Interview speech bubbles, observation notes and research magnifier",
+      "status": "ready"
     },
     "design/design-ux-architect.md": {
       "name": "UX Architect",
       "category": "Design",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "ux-architect.svg",
+      "color": "#6699B6",
+      "accessory": "Responsive wireframe, layout grid and component blueprint",
+      "status": "ready"
     },
     "design/design-brand-guardian.md": {
       "name": "Brand Guardian",
       "category": "Design",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "brand-guardian.svg",
+      "color": "#A67EAD",
+      "accessory": "Brand identity shield, palette swatches and consistency check",
+      "status": "ready"
     },
     "design/design-visual-storyteller.md": {
       "name": "Visual Storyteller",
       "category": "Design",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "visual-storyteller.svg",
+      "color": "#D18060",
+      "accessory": "Storyboard frames, camera lens and narrative sequence",
+      "status": "ready"
     },
     "design/design-whimsy-injector.md": {
       "name": "Whimsy Injector",
       "category": "Design",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "whimsy-injector.svg",
+      "color": "#E19BBD",
+      "accessory": "Playful party hat, confetti and surprise star",
+      "status": "ready"
     },
     "design/design-image-prompt-engineer.md": {
       "name": "Image Prompt Engineer",
       "category": "Design",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "image-prompt-engineer.svg",
+      "color": "#8B80BA",
+      "accessory": "Image composition frame, camera aperture and prompt sparkle",
+      "status": "ready"
     },
     "design/design-inclusive-visuals-specialist.md": {
       "name": "Inclusive Visuals Specialist",

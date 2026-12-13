@@ -1,70 +1,10 @@
 {
   "total": 284,
-  "completed": 70,
-  "remaining": 214,
+  "completed": 80,
+  "remaining": 204,
   "style": "Agenium Dots — lightweight vector mascots",
   "batchSize": 10,
   "pending": [
-    {
-      "batch": 8,
-      "id": "engineering/engineering-ats-validator-architect.md",
-      "name": "ATS Validator Architect",
-      "category": "Engineering"
-    },
-    {
-      "batch": 8,
-      "id": "engineering/engineering-universal-document-compiler.md",
-      "name": "Universal Document Compiler",
-      "category": "Engineering"
-    },
-    {
-      "batch": 8,
-      "id": "engineering/engineering-servicenow-developer-mentor.md",
-      "name": "ServiceNow Developer & Mentor",
-      "category": "Engineering"
-    },
-    {
-      "batch": 8,
-      "id": "engineering/engineering-electrical-engineer.md",
-      "name": "Electrical Engineer",
-      "category": "Engineering"
-    },
-    {
-      "batch": 8,
-      "id": "design/design-ux-researcher.md",
-      "name": "UX Researcher",
-      "category": "Design"
-    },
-    {
-      "batch": 8,
-      "id": "design/design-ux-architect.md",
-      "name": "UX Architect",
-      "category": "Design"
-    },
-    {
-      "batch": 8,
-      "id": "design/design-brand-guardian.md",
-      "name": "Brand Guardian",
-      "category": "Design"
-    },
-    {
-      "batch": 8,
-      "id": "design/design-visual-storyteller.md",
-      "name": "Visual Storyteller",
-      "category": "Design"
-    },
-    {
-      "batch": 8,
-      "id": "design/design-whimsy-injector.md",
-      "name": "Whimsy Injector",
-      "category": "Design"
-    },
-    {
-      "batch": 8,
-      "id": "design/design-image-prompt-engineer.md",
-      "name": "Image Prompt Engineer",
-      "category": "Design"
-    },
     {
       "batch": 9,
       "id": "design/design-inclusive-visuals-specialist.md",
