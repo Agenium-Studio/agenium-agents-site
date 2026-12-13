@@ -2,10 +2,8 @@ export const palettes = [
   {
     "id": "sweet",
     "name": "Sweet",
-    "note": "Pink, blush, peach, cyan, periwinkle & sage",
-    "swatches": [
-      "#FEFDFE", "#FE61A8", "#F1D6E9", "#F79270", "#54DDF6", "#7E91E6", "#A6B17C"
-    ]
+    "note": "Electric violet, magenta, blue & candy cyan",
+    "swatches": ["#6833E7", "#B82AB2", "#4952FE", "#22CAF4", "#E92967", "#F99D15"]
   },
   {
     "id": "graphite",
