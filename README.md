@@ -1,5 +1,14 @@
 # Agenium Studio website
 
+<p align="center">
+  <a href="https://github.com/Agenium-Studio">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="public/brand/agenium-studio-logo-dark.svg">
+      <img src="public/brand/agenium-studio-logo-light.svg" alt="Agenium Studio" width="360">
+    </picture>
+  </a>
+</p>
+
 
 ## Agenium Studio ecosystem
 
