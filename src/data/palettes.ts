@@ -1,12 +1,11 @@
 export const palettes = [
   {
-    "id": "aurora",
-    "name": "Aurora",
-    "note": "Lavender, indigo & iridescent glow",
+    "id": "sweet",
+    "name": "Sweet",
+    "note": "Ocean blue, orchid, cyan & golden orange",
     "swatches": [
-      "#6146d9",
-      "#d9d4ff",
-      "#8366ed"
+      "#225C92", "#18C0EE", "#C44DAD", "#F99D15",
+      "#C84522", "#1D2D35", "#B5B3C2", "#EEEEEF"
     ]
   },
   {
