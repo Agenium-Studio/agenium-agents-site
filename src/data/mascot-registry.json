@@ -1438,82 +1438,82 @@
     "specialized/data-consolidation-agent.md": {
       "name": "Data Consolidation Agent",
       "category": "Specialized",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "data-consolidation-agent.svg",
+      "color": "#76B1A9",
+      "accessory": "Converging data sources, merged ledger and aggregate dashboard",
+      "status": "ready"
     },
     "specialized/report-distribution-agent.md": {
       "name": "Report Distribution Agent",
       "category": "Specialized",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "report-distribution-agent.svg",
+      "color": "#DFAD79",
+      "accessory": "Scheduled report envelope, distribution branches and delivery checks",
+      "status": "ready"
     },
     "specialized/agentic-identity-trust.md": {
       "name": "Agentic Identity & Trust Architect",
       "category": "Specialized",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "agentic-identity-trust-architect.svg",
+      "color": "#7292B9",
+      "accessory": "Agent identity credential, authentication shield and trust verification",
+      "status": "ready"
     },
     "specialized/identity-graph-operator.md": {
       "name": "Identity Graph Operator",
       "category": "Specialized",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "identity-graph-operator.svg",
+      "color": "#B49ACC",
+      "accessory": "Identity resolution graph, matched profiles and connected identity nodes",
+      "status": "ready"
     },
     "specialized/accounts-payable-agent.md": {
       "name": "Accounts Payable Agent",
       "category": "Specialized",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "accounts-payable-agent.svg",
+      "color": "#9BAE69",
+      "accessory": "Vendor invoice, approved payment and accounts reconciliation",
+      "status": "ready"
     },
     "specialized/specialized-cultural-intelligence-strategist.md": {
       "name": "Cultural Intelligence Strategist",
       "category": "Specialized",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "cultural-intelligence-strategist.svg",
+      "color": "#D28FA0",
+      "accessory": "Cultural research cards, global conversation and inclusive globe",
+      "status": "ready"
     },
     "specialized/specialized-developer-advocate.md": {
       "name": "Developer Advocate",
       "category": "Specialized",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "developer-advocate.svg",
+      "color": "#6599CF",
+      "accessory": "Developer outreach microphone, code tutorial and community conversation",
+      "status": "ready"
     },
     "specialized/specialized-model-qa.md": {
       "name": "Model QA Specialist",
       "category": "Specialized",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "model-qa-specialist.svg",
+      "color": "#83A8AE",
+      "accessory": "Model evaluation metrics, feature importance bars and neural inspection lens",
+      "status": "ready"
     },
     "specialized/zk-steward.md": {
       "name": "ZK Steward",
       "category": "Specialized",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "zk-steward.svg",
+      "color": "#C1A583",
+      "accessory": "Zettelkasten note box, linked knowledge cards and index tabs",
+      "status": "ready"
     },
     "specialized/specialized-mcp-builder.md": {
       "name": "MCP Builder",
       "category": "Specialized",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "mcp-builder.svg",
+      "color": "#A183CD",
+      "accessory": "Model Context Protocol server hub, tool connectors and interoperable plug",
+      "status": "ready"
     },
     "specialized/specialized-document-generator.md": {
       "name": "Document Generator",

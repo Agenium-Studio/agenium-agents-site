@@ -1,70 +1,10 @@
 {
   "total": 284,
-  "completed": 180,
-  "remaining": 104,
+  "completed": 190,
+  "remaining": 94,
   "style": "Agenium Dots — lightweight vector mascots",
   "batchSize": 10,
   "pending": [
-    {
-      "batch": 19,
-      "id": "specialized/data-consolidation-agent.md",
-      "name": "Data Consolidation Agent",
-      "category": "Specialized"
-    },
-    {
-      "batch": 19,
-      "id": "specialized/report-distribution-agent.md",
-      "name": "Report Distribution Agent",
-      "category": "Specialized"
-    },
-    {
-      "batch": 19,
-      "id": "specialized/agentic-identity-trust.md",
-      "name": "Agentic Identity & Trust Architect",
-      "category": "Specialized"
-    },
-    {
-      "batch": 19,
-      "id": "specialized/identity-graph-operator.md",
-      "name": "Identity Graph Operator",
-      "category": "Specialized"
-    },
-    {
-      "batch": 19,
-      "id": "specialized/accounts-payable-agent.md",
-      "name": "Accounts Payable Agent",
-      "category": "Specialized"
-    },
-    {
-      "batch": 19,
-      "id": "specialized/specialized-cultural-intelligence-strategist.md",
-      "name": "Cultural Intelligence Strategist",
-      "category": "Specialized"
-    },
-    {
-      "batch": 19,
-      "id": "specialized/specialized-developer-advocate.md",
-      "name": "Developer Advocate",
-      "category": "Specialized"
-    },
-    {
-      "batch": 19,
-      "id": "specialized/specialized-model-qa.md",
-      "name": "Model QA Specialist",
-      "category": "Specialized"
-    },
-    {
-      "batch": 19,
-      "id": "specialized/zk-steward.md",
-      "name": "ZK Steward",
-      "category": "Specialized"
-    },
-    {
-      "batch": 19,
-      "id": "specialized/specialized-mcp-builder.md",
-      "name": "MCP Builder",
-      "category": "Specialized"
-    },
     {
       "batch": 20,
       "id": "specialized/specialized-document-generator.md",
