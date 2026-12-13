@@ -1,12 +1,13 @@
 import { useState } from 'react'
 import type { Theme } from '../hooks/useTheme'
+import { ThemeToggle } from './ThemeToggle'
 
 export function Header({theme,onThemeChange}:{theme:Theme;onThemeChange:(theme:Theme)=>void}) {
   const [menuOpen,setMenuOpen]=useState(false)
   return (<header className="header"><div className="wrap nav">
 <a className="brand" href="#top" aria-label="Agenium Studio home"><span className="mark"><svg viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="M5 25 16 5 27 25M10 17h12" stroke="currentColor" strokeWidth="2.8" strokeLinecap="round" strokeLinejoin="round"/></svg></span>Agenium Studio</a>
 <nav className={menuOpen ? "navlinks open" : "navlinks"} id="navlinks" aria-label="Main navigation" onClick={() => setMenuOpen(false)}><a href="#platform">Platform</a><a href="#agents">Agents</a><a href="#workflow">How it works</a><a href="#faq">FAQ</a></nav>
-<div className="navright"><select className="theme" id="theme" value={theme} onChange={event => onThemeChange(event.target.value as Theme)} aria-label="Color theme"><option value="system">System</option><option value="light">Light</option><option value="dark">Dark</option></select><a className="button primary small" href="#agents">Explore agents ↗</a><button type="button" className="menu" id="menu" onClick={() => setMenuOpen(open => !open)} aria-label="Toggle navigation" aria-expanded={menuOpen} aria-controls="navlinks">☰</button></div>
+<div className="navright"><ThemeToggle theme={theme} onChange={onThemeChange}/><a className="button primary small" href="#agents">Explore agents ↗</a><button type="button" className="menu" id="menu" onClick={() => setMenuOpen(open => !open)} aria-label="Toggle navigation" aria-expanded={menuOpen} aria-controls="navlinks">☰</button></div>
 </div></header>)
 }
 
