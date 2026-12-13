@@ -57,7 +57,7 @@ const faqs = [
   },
   {
     "q": "Where can I download the desktop app?",
-    "a": "Independent public releases are not yet available. Authorized collaborators can access temporary candidate builds; see Downloads and the desktop documentation."
+    "a": "See Downloads for verified public previews when published, or temporary private candidate builds for authorized collaborators. The desktop guide explains source builds and preview limitations."
   },
   {
     "q": "Is the project open source?",
