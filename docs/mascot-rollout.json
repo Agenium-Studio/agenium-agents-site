@@ -1,70 +1,10 @@
 {
   "total": 284,
-  "completed": 60,
-  "remaining": 224,
+  "completed": 70,
+  "remaining": 214,
   "style": "Agenium Dots — lightweight vector mascots",
   "batchSize": 10,
   "pending": [
-    {
-      "batch": 7,
-      "id": "engineering/engineering-rag-pipeline-engineer.md",
-      "name": "RAG Pipeline Engineer",
-      "category": "Engineering"
-    },
-    {
-      "batch": 7,
-      "id": "engineering/engineering-gaussdb-expert.md",
-      "name": "GaussDB Expert Engineer",
-      "category": "Engineering"
-    },
-    {
-      "batch": 7,
-      "id": "engineering/engineering-privacy-engineer.md",
-      "name": "Privacy Engineer",
-      "category": "Engineering"
-    },
-    {
-      "batch": 7,
-      "id": "engineering/engineering-rust-refactoring-specialist.md",
-      "name": "Rust Refactoring Specialist",
-      "category": "Engineering"
-    },
-    {
-      "batch": 7,
-      "id": "engineering/engineering-llm-post-training-engineer.md",
-      "name": "LLM Post-Training Engineer",
-      "category": "Engineering"
-    },
-    {
-      "batch": 7,
-      "id": "engineering/engineering-data-visualization-engineer.md",
-      "name": "Data Visualization Engineer",
-      "category": "Engineering"
-    },
-    {
-      "batch": 7,
-      "id": "engineering/engineering-knowledge-graph-engineer.md",
-      "name": "Knowledge Graph Engineer",
-      "category": "Engineering"
-    },
-    {
-      "batch": 7,
-      "id": "engineering/engineering-china-network-engineer.md",
-      "name": "China Network Engineer",
-      "category": "Engineering"
-    },
-    {
-      "batch": 7,
-      "id": "engineering/engineering-platform-engineer.md",
-      "name": "Platform Engineer",
-      "category": "Engineering"
-    },
-    {
-      "batch": 7,
-      "id": "engineering/engineering-pdf-engine-architect.md",
-      "name": "PDF Engine Architect",
-      "category": "Engineering"
-    },
     {
       "batch": 8,
       "id": "engineering/engineering-ats-validator-architect.md",
