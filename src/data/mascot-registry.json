@@ -590,82 +590,82 @@
     "design/design-inclusive-visuals-specialist.md": {
       "name": "Inclusive Visuals Specialist",
       "category": "Design",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "inclusive-visuals-specialist.svg",
+      "color": "#BD8D63",
+      "accessory": "Diverse portrait cards, representation heart and inclusive visual frame",
+      "status": "ready"
     },
     "design/design-persona-walkthrough.md": {
       "name": "Persona Walkthrough Specialist",
       "category": "Design",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "persona-walkthrough.svg",
+      "color": "#729BB8",
+      "accessory": "Persona ID card, journey checkpoints and cognitive walkthrough footprints",
+      "status": "ready"
     },
     "design/design-ui-finish-gate-reviewer.md": {
       "name": "UI Finish-Gate Reviewer",
       "category": "Design",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "ui-finish-gate-reviewer.svg",
+      "color": "#A777B7",
+      "accessory": "Polished interface inspection, alignment ruler and approval seal",
+      "status": "ready"
     },
     "paid-media/paid-media-ppc-strategist.md": {
       "name": "PPC Campaign Strategist",
       "category": "Paid Media",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "ppc-strategist.svg",
+      "color": "#E6A25B",
+      "accessory": "Campaign bidding console, target and click pointer",
+      "status": "ready"
     },
     "paid-media/paid-media-search-query-analyst.md": {
       "name": "Search Query Analyst",
       "category": "Paid Media",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "search-query-analyst.svg",
+      "color": "#629CB0",
+      "accessory": "Search term list, intent filter and negative keyword markers",
+      "status": "ready"
     },
     "paid-media/paid-media-auditor.md": {
       "name": "Paid Media Auditor",
       "category": "Paid Media",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "paid-media-auditor.svg",
+      "color": "#859B66",
+      "accessory": "Account audit clipboard, magnifier and scorecard",
+      "status": "ready"
     },
     "paid-media/paid-media-tracking-specialist.md": {
       "name": "Tracking & Measurement Specialist",
       "category": "Paid Media",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "tracking-specialist.svg",
+      "color": "#53AFA7",
+      "accessory": "Conversion event tag, measurement dashboard and tracking path",
+      "status": "ready"
     },
     "paid-media/paid-media-creative-strategist.md": {
       "name": "Ad Creative Strategist",
       "category": "Paid Media",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "creative-strategist.svg",
+      "color": "#D77E9A",
+      "accessory": "Ad creative layout, headline card, image and idea bulb",
+      "status": "ready"
     },
     "paid-media/paid-media-programmatic-buyer.md": {
       "name": "Programmatic & Display Buyer",
       "category": "Paid Media",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "programmatic-buyer.svg",
+      "color": "#777FB7",
+      "accessory": "Ad exchange network, audience segments and display inventory",
+      "status": "ready"
     },
     "paid-media/paid-media-paid-social-strategist.md": {
       "name": "Paid Social Strategist",
       "category": "Paid Media",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "paid-social-strategist.svg",
+      "color": "#6CB899",
+      "accessory": "Social feed smartphone, cross-channel bubbles and engagement heart",
+      "status": "ready"
     },
     "sales/sales-outbound-strategist.md": {
       "name": "Outbound Strategist",

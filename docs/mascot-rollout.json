@@ -1,70 +1,10 @@
 {
   "total": 284,
-  "completed": 80,
-  "remaining": 204,
+  "completed": 90,
+  "remaining": 194,
   "style": "Agenium Dots — lightweight vector mascots",
   "batchSize": 10,
   "pending": [
-    {
-      "batch": 9,
-      "id": "design/design-inclusive-visuals-specialist.md",
-      "name": "Inclusive Visuals Specialist",
-      "category": "Design"
-    },
-    {
-      "batch": 9,
-      "id": "design/design-persona-walkthrough.md",
-      "name": "Persona Walkthrough Specialist",
-      "category": "Design"
-    },
-    {
-      "batch": 9,
-      "id": "design/design-ui-finish-gate-reviewer.md",
-      "name": "UI Finish-Gate Reviewer",
-      "category": "Design"
-    },
-    {
-      "batch": 9,
-      "id": "paid-media/paid-media-ppc-strategist.md",
-      "name": "PPC Campaign Strategist",
-      "category": "Paid Media"
-    },
-    {
-      "batch": 9,
-      "id": "paid-media/paid-media-search-query-analyst.md",
-      "name": "Search Query Analyst",
-      "category": "Paid Media"
-    },
-    {
-      "batch": 9,
-      "id": "paid-media/paid-media-auditor.md",
-      "name": "Paid Media Auditor",
-      "category": "Paid Media"
-    },
-    {
-      "batch": 9,
-      "id": "paid-media/paid-media-tracking-specialist.md",
-      "name": "Tracking & Measurement Specialist",
-      "category": "Paid Media"
-    },
-    {
-      "batch": 9,
-      "id": "paid-media/paid-media-creative-strategist.md",
-      "name": "Ad Creative Strategist",
-      "category": "Paid Media"
-    },
-    {
-      "batch": 9,
-      "id": "paid-media/paid-media-programmatic-buyer.md",
-      "name": "Programmatic & Display Buyer",
-      "category": "Paid Media"
-    },
-    {
-      "batch": 9,
-      "id": "paid-media/paid-media-paid-social-strategist.md",
-      "name": "Paid Social Strategist",
-      "category": "Paid Media"
-    },
     {
       "batch": 10,
       "id": "sales/sales-outbound-strategist.md",
