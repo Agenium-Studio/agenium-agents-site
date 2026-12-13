@@ -1,70 +1,10 @@
 {
   "total": 284,
-  "completed": 120,
-  "remaining": 164,
+  "completed": 130,
+  "remaining": 154,
   "style": "Agenium Dots — lightweight vector mascots",
   "batchSize": 10,
   "pending": [
-    {
-      "batch": 13,
-      "id": "marketing/marketing-douyin-strategist.md",
-      "name": "Douyin Strategist",
-      "category": "Marketing"
-    },
-    {
-      "batch": 13,
-      "id": "marketing/marketing-livestream-commerce-coach.md",
-      "name": "Livestream Commerce Coach",
-      "category": "Marketing"
-    },
-    {
-      "batch": 13,
-      "id": "marketing/marketing-podcast-strategist.md",
-      "name": "Podcast Strategist",
-      "category": "Marketing"
-    },
-    {
-      "batch": 13,
-      "id": "marketing/marketing-private-domain-operator.md",
-      "name": "Private Domain Operator",
-      "category": "Marketing"
-    },
-    {
-      "batch": 13,
-      "id": "marketing/marketing-short-video-editing-coach.md",
-      "name": "Short-Video Editing Coach",
-      "category": "Marketing"
-    },
-    {
-      "batch": 13,
-      "id": "marketing/marketing-weibo-strategist.md",
-      "name": "Weibo Strategist",
-      "category": "Marketing"
-    },
-    {
-      "batch": 13,
-      "id": "marketing/marketing-global-podcast-strategist.md",
-      "name": "Global Podcast Strategist",
-      "category": "Marketing"
-    },
-    {
-      "batch": 13,
-      "id": "marketing/marketing-ai-citation-strategist.md",
-      "name": "AI Citation Strategist",
-      "category": "Marketing"
-    },
-    {
-      "batch": 13,
-      "id": "marketing/marketing-china-market-localization-strategist.md",
-      "name": "China Market Localization Strategist",
-      "category": "Marketing"
-    },
-    {
-      "batch": 13,
-      "id": "marketing/marketing-video-optimization-specialist.md",
-      "name": "Video Optimization Specialist",
-      "category": "Marketing"
-    },
     {
       "batch": 14,
       "id": "marketing/marketing-aeo-foundations.md",

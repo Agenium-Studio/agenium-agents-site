@@ -926,82 +926,82 @@
     "marketing/marketing-douyin-strategist.md": {
       "name": "Douyin Strategist",
       "category": "Marketing",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "douyin-strategist.svg",
+      "color": "#8971B9",
+      "accessory": "Short-video smartphone, music note and performance sparks",
+      "status": "ready"
     },
     "marketing/marketing-livestream-commerce-coach.md": {
       "name": "Livestream Commerce Coach",
       "category": "Marketing",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "livestream-commerce-coach.svg",
+      "color": "#E9A67D",
+      "accessory": "Live shopping broadcast, ring light and product basket",
+      "status": "ready"
     },
     "marketing/marketing-podcast-strategist.md": {
       "name": "Podcast Strategist",
       "category": "Marketing",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "podcast-strategist.svg",
+      "color": "#BD83B2",
+      "accessory": "Broadcast microphone, audio waveform and episode plan",
+      "status": "ready"
     },
     "marketing/marketing-private-domain-operator.md": {
       "name": "Private Domain Operator",
       "category": "Marketing",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "private-domain-operator.svg",
+      "color": "#76B99F",
+      "accessory": "Private community hub, member groups and secure chat",
+      "status": "ready"
     },
     "marketing/marketing-short-video-editing-coach.md": {
       "name": "Short-Video Editing Coach",
       "category": "Marketing",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "short-video-editing-coach.svg",
+      "color": "#7893C2",
+      "accessory": "Editing timeline, film clapper and precision scissors",
+      "status": "ready"
     },
     "marketing/marketing-weibo-strategist.md": {
       "name": "Weibo Strategist",
       "category": "Marketing",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "weibo-strategist.svg",
+      "color": "#D89672",
+      "accessory": "Trending-topic feed, social broadcast waves and audience signals",
+      "status": "ready"
     },
     "marketing/marketing-global-podcast-strategist.md": {
       "name": "Global Podcast Strategist",
       "category": "Marketing",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "global-podcast-strategist.svg",
+      "color": "#659EAF",
+      "accessory": "Global distribution globe, headphones and multi-market podcast analytics",
+      "status": "ready"
     },
     "marketing/marketing-ai-citation-strategist.md": {
       "name": "AI Citation Strategist",
       "category": "Marketing",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "ai-citation-strategist.svg",
+      "color": "#A78CCA",
+      "accessory": "AI answer card, linked source citations and verification sparkle",
+      "status": "ready"
     },
     "marketing/marketing-china-market-localization-strategist.md": {
       "name": "China Market Localization Strategist",
       "category": "Marketing",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "china-market-localization-strategist.svg",
+      "color": "#C9878D",
+      "accessory": "Localized campaign cards, translation symbol and regional market pin",
+      "status": "ready"
     },
     "marketing/marketing-video-optimization-specialist.md": {
       "name": "Video Optimization Specialist",
       "category": "Marketing",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "video-optimization-specialist.svg",
+      "color": "#90A96A",
+      "accessory": "Video thumbnail, chapter timeline and optimization chart",
+      "status": "ready"
     },
     "marketing/marketing-aeo-foundations.md": {
       "name": "AEO Foundations Architect",
