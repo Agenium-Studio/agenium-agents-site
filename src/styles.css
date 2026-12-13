@@ -243,5 +243,8 @@ dialog{max-height:calc(100dvh - 32px);overflow:auto}
 :root[data-palette=sweet] dialog::backdrop{background:#20152Daa}
 @media(max-width:720px){
   :root[data-palette=sweet] .hero{border-radius:0 0 24px 24px}
-  :root[data-palette=sweet] .navlinks.open{background:var(--sweet-header);color:white}
 }
+
+:root[data-palette=sweet] .navlinks.open{background:var(--sweet-header);color:white}
+:root[data-palette=sweet] :is(.header,.hero,.closing) :is(a,button):focus-visible{outline-color:white}
+:root[data-palette=sweet] :is(.hero-visual,.theme-panel) :is(a,button):focus-visible{outline-color:var(--accent)}
