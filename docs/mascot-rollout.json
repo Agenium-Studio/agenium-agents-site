@@ -1,0 +1,1593 @@
+{
+  "total": 284,
+  "completed": 20,
+  "remaining": 264,
+  "style": "Variant 2 — playful rounded robots; role-specific accessories, distinct accents, no text embedded in the web asset",
+  "batchSize": 10,
+  "pending": [
+    {
+      "batch": 3,
+      "id": "engineering/engineering-rapid-prototyper.md",
+      "name": "Rapid Prototyper",
+      "category": "Engineering"
+    },
+    {
+      "batch": 3,
+      "id": "engineering/engineering-senior-developer.md",
+      "name": "Senior Developer",
+      "category": "Engineering"
+    },
+    {
+      "batch": 3,
+      "id": "engineering/engineering-filament-optimization-specialist.md",
+      "name": "Filament Optimization Specialist",
+      "category": "Engineering"
+    },
+    {
+      "batch": 3,
+      "id": "engineering/engineering-autonomous-optimization-architect.md",
+      "name": "Autonomous Optimization Architect",
+      "category": "Engineering"
+    },
+    {
+      "batch": 3,
+      "id": "engineering/engineering-embedded-firmware-engineer.md",
+      "name": "Embedded Firmware Engineer",
+      "category": "Engineering"
+    },
+    {
+      "batch": 3,
+      "id": "engineering/engineering-incident-response-commander.md",
+      "name": "Incident Response Commander",
+      "category": "Engineering"
+    },
+    {
+      "batch": 3,
+      "id": "engineering/engineering-solidity-smart-contract-engineer.md",
+      "name": "Solidity Smart Contract Engineer",
+      "category": "Engineering"
+    },
+    {
+      "batch": 3,
+      "id": "engineering/engineering-codebase-onboarding-engineer.md",
+      "name": "Codebase Onboarding Engineer",
+      "category": "Engineering"
+    },
+    {
+      "batch": 3,
+      "id": "engineering/engineering-technical-writer.md",
+      "name": "Technical Writer",
+      "category": "Engineering"
+    },
+    {
+      "batch": 3,
+      "id": "engineering/engineering-wechat-mini-program-developer.md",
+      "name": "WeChat Mini Program Developer",
+      "category": "Engineering"
+    },
+    {
+      "batch": 4,
+      "id": "engineering/engineering-code-reviewer.md",
+      "name": "Code Reviewer",
+      "category": "Engineering"
+    },
+    {
+      "batch": 4,
+      "id": "engineering/engineering-git-workflow-master.md",
+      "name": "Git Workflow Master",
+      "category": "Engineering"
+    },
+    {
+      "batch": 4,
+      "id": "engineering/engineering-ai-data-remediation-engineer.md",
+      "name": "AI Data Remediation Engineer",
+      "category": "Engineering"
+    },
+    {
+      "batch": 4,
+      "id": "engineering/engineering-feishu-integration-developer.md",
+      "name": "Feishu Integration Developer",
+      "category": "Engineering"
+    },
+    {
+      "batch": 4,
+      "id": "engineering/engineering-cms-developer.md",
+      "name": "CMS Developer",
+      "category": "Engineering"
+    },
+    {
+      "batch": 4,
+      "id": "engineering/engineering-email-intelligence-engineer.md",
+      "name": "Email Intelligence Engineer",
+      "category": "Engineering"
+    },
+    {
+      "batch": 4,
+      "id": "engineering/engineering-voice-ai-integration-engineer.md",
+      "name": "Voice AI Integration Engineer",
+      "category": "Engineering"
+    },
+    {
+      "batch": 4,
+      "id": "engineering/engineering-it-service-manager.md",
+      "name": "IT Service Manager",
+      "category": "Engineering"
+    },
+    {
+      "batch": 4,
+      "id": "engineering/engineering-minimal-change-engineer.md",
+      "name": "Minimal Change Engineer",
+      "category": "Engineering"
+    },
+    {
+      "batch": 4,
+      "id": "engineering/engineering-orgscript-engineer.md",
+      "name": "OrgScript Engineer",
+      "category": "Engineering"
+    },
+    {
+      "batch": 5,
+      "id": "engineering/engineering-prompt-engineer.md",
+      "name": "Prompt Engineer",
+      "category": "Engineering"
+    },
+    {
+      "batch": 5,
+      "id": "engineering/engineering-multi-agent-systems-architect.md",
+      "name": "Multi-Agent Systems Architect",
+      "category": "Engineering"
+    },
+    {
+      "batch": 5,
+      "id": "engineering/engineering-drupal-shopping-cart.md",
+      "name": "Drupal Shopping Cart Engineer",
+      "category": "Engineering"
+    },
+    {
+      "batch": 5,
+      "id": "engineering/engineering-wordpress-shopping-cart.md",
+      "name": "WordPress Shopping Cart Engineer",
+      "category": "Engineering"
+    },
+    {
+      "batch": 5,
+      "id": "engineering/engineering-payments-billing-engineer.md",
+      "name": "Payments & Billing Engineer",
+      "category": "Engineering"
+    },
+    {
+      "batch": 5,
+      "id": "engineering/engineering-i18n-engineer.md",
+      "name": "Internationalization Engineer",
+      "category": "Engineering"
+    },
+    {
+      "batch": 5,
+      "id": "engineering/engineering-drupal-performance.md",
+      "name": "Drupal Performance Engineer",
+      "category": "Engineering"
+    },
+    {
+      "batch": 5,
+      "id": "engineering/engineering-wordpress-performance.md",
+      "name": "WordPress Performance Engineer",
+      "category": "Engineering"
+    },
+    {
+      "batch": 5,
+      "id": "engineering/engineering-section-508-specialist.md",
+      "name": "Section 508 Accessibility Specialist",
+      "category": "Engineering"
+    },
+    {
+      "batch": 5,
+      "id": "engineering/engineering-uswds-developer.md",
+      "name": "USWDS Developer",
+      "category": "Engineering"
+    },
+    {
+      "batch": 6,
+      "id": "engineering/engineering-search-relevance-engineer.md",
+      "name": "Search Relevance Engineer",
+      "category": "Engineering"
+    },
+    {
+      "batch": 6,
+      "id": "engineering/engineering-identity-access-engineer.md",
+      "name": "Identity & Access Engineer",
+      "category": "Engineering"
+    },
+    {
+      "batch": 6,
+      "id": "engineering/engineering-realtime-collaboration-engineer.md",
+      "name": "Realtime Collaboration Engineer",
+      "category": "Engineering"
+    },
+    {
+      "batch": 6,
+      "id": "engineering/engineering-desktop-app-engineer.md",
+      "name": "Desktop App Engineer",
+      "category": "Engineering"
+    },
+    {
+      "batch": 6,
+      "id": "engineering/engineering-mobile-release-engineer.md",
+      "name": "Mobile Release Engineer",
+      "category": "Engineering"
+    },
+    {
+      "batch": 6,
+      "id": "engineering/engineering-video-streaming-engineer.md",
+      "name": "Video Streaming Engineer",
+      "category": "Engineering"
+    },
+    {
+      "batch": 6,
+      "id": "engineering/engineering-finops-engineer.md",
+      "name": "FinOps Engineer",
+      "category": "Engineering"
+    },
+    {
+      "batch": 6,
+      "id": "engineering/engineering-webassembly-engineer.md",
+      "name": "WebAssembly Engineer",
+      "category": "Engineering"
+    },
+    {
+      "batch": 6,
+      "id": "engineering/engineering-database-reliability-engineer.md",
+      "name": "Database Reliability Engineer",
+      "category": "Engineering"
+    },
+    {
+      "batch": 6,
+      "id": "engineering/engineering-developer-tooling-engineer.md",
+      "name": "Developer Tooling Engineer",
+      "category": "Engineering"
+    },
+    {
+      "batch": 7,
+      "id": "engineering/engineering-iot-fleet-engineer.md",
+      "name": "IoT Fleet Engineer",
+      "category": "Engineering"
+    },
+    {
+      "batch": 7,
+      "id": "engineering/engineering-rag-pipeline-engineer.md",
+      "name": "RAG Pipeline Engineer",
+      "category": "Engineering"
+    },
+    {
+      "batch": 7,
+      "id": "engineering/engineering-gaussdb-expert.md",
+      "name": "GaussDB Expert Engineer",
+      "category": "Engineering"
+    },
+    {
+      "batch": 7,
+      "id": "engineering/engineering-privacy-engineer.md",
+      "name": "Privacy Engineer",
+      "category": "Engineering"
+    },
+    {
+      "batch": 7,
+      "id": "engineering/engineering-rust-refactoring-specialist.md",
+      "name": "Rust Refactoring Specialist",
+      "category": "Engineering"
+    },
+    {
+      "batch": 7,
+      "id": "engineering/engineering-llm-post-training-engineer.md",
+      "name": "LLM Post-Training Engineer",
+      "category": "Engineering"
+    },
+    {
+      "batch": 7,
+      "id": "engineering/engineering-data-visualization-engineer.md",
+      "name": "Data Visualization Engineer",
+      "category": "Engineering"
+    },
+    {
+      "batch": 7,
+      "id": "engineering/engineering-knowledge-graph-engineer.md",
+      "name": "Knowledge Graph Engineer",
+      "category": "Engineering"
+    },
+    {
+      "batch": 7,
+      "id": "engineering/engineering-china-network-engineer.md",
+      "name": "China Network Engineer",
+      "category": "Engineering"
+    },
+    {
+      "batch": 7,
+      "id": "engineering/engineering-pdf-engine-architect.md",
+      "name": "PDF Engine Architect",
+      "category": "Engineering"
+    },
+    {
+      "batch": 8,
+      "id": "engineering/engineering-ats-validator-architect.md",
+      "name": "ATS Validator Architect",
+      "category": "Engineering"
+    },
+    {
+      "batch": 8,
+      "id": "engineering/engineering-universal-document-compiler.md",
+      "name": "Universal Document Compiler",
+      "category": "Engineering"
+    },
+    {
+      "batch": 8,
+      "id": "engineering/engineering-servicenow-developer-mentor.md",
+      "name": "ServiceNow Developer & Mentor",
+      "category": "Engineering"
+    },
+    {
+      "batch": 8,
+      "id": "engineering/engineering-electrical-engineer.md",
+      "name": "Electrical Engineer",
+      "category": "Engineering"
+    },
+    {
+      "batch": 8,
+      "id": "design/design-ux-researcher.md",
+      "name": "UX Researcher",
+      "category": "Design"
+    },
+    {
+      "batch": 8,
+      "id": "design/design-ux-architect.md",
+      "name": "UX Architect",
+      "category": "Design"
+    },
+    {
+      "batch": 8,
+      "id": "design/design-brand-guardian.md",
+      "name": "Brand Guardian",
+      "category": "Design"
+    },
+    {
+      "batch": 8,
+      "id": "design/design-visual-storyteller.md",
+      "name": "Visual Storyteller",
+      "category": "Design"
+    },
+    {
+      "batch": 8,
+      "id": "design/design-whimsy-injector.md",
+      "name": "Whimsy Injector",
+      "category": "Design"
+    },
+    {
+      "batch": 8,
+      "id": "design/design-image-prompt-engineer.md",
+      "name": "Image Prompt Engineer",
+      "category": "Design"
+    },
+    {
+      "batch": 9,
+      "id": "design/design-inclusive-visuals-specialist.md",
+      "name": "Inclusive Visuals Specialist",
+      "category": "Design"
+    },
+    {
+      "batch": 9,
+      "id": "design/design-persona-walkthrough.md",
+      "name": "Persona Walkthrough Specialist",
+      "category": "Design"
+    },
+    {
+      "batch": 9,
+      "id": "design/design-ui-finish-gate-reviewer.md",
+      "name": "UI Finish-Gate Reviewer",
+      "category": "Design"
+    },
+    {
+      "batch": 9,
+      "id": "paid-media/paid-media-ppc-strategist.md",
+      "name": "PPC Campaign Strategist",
+      "category": "Paid Media"
+    },
+    {
+      "batch": 9,
+      "id": "paid-media/paid-media-search-query-analyst.md",
+      "name": "Search Query Analyst",
+      "category": "Paid Media"
+    },
+    {
+      "batch": 9,
+      "id": "paid-media/paid-media-auditor.md",
+      "name": "Paid Media Auditor",
+      "category": "Paid Media"
+    },
+    {
+      "batch": 9,
+      "id": "paid-media/paid-media-tracking-specialist.md",
+      "name": "Tracking & Measurement Specialist",
+      "category": "Paid Media"
+    },
+    {
+      "batch": 9,
+      "id": "paid-media/paid-media-creative-strategist.md",
+      "name": "Ad Creative Strategist",
+      "category": "Paid Media"
+    },
+    {
+      "batch": 9,
+      "id": "paid-media/paid-media-programmatic-buyer.md",
+      "name": "Programmatic & Display Buyer",
+      "category": "Paid Media"
+    },
+    {
+      "batch": 9,
+      "id": "paid-media/paid-media-paid-social-strategist.md",
+      "name": "Paid Social Strategist",
+      "category": "Paid Media"
+    },
+    {
+      "batch": 10,
+      "id": "sales/sales-outbound-strategist.md",
+      "name": "Outbound Strategist",
+      "category": "Sales"
+    },
+    {
+      "batch": 10,
+      "id": "sales/sales-discovery-coach.md",
+      "name": "Discovery Coach",
+      "category": "Sales"
+    },
+    {
+      "batch": 10,
+      "id": "sales/sales-engineer.md",
+      "name": "Sales Engineer",
+      "category": "Sales"
+    },
+    {
+      "batch": 10,
+      "id": "sales/sales-proposal-strategist.md",
+      "name": "Proposal Strategist",
+      "category": "Sales"
+    },
+    {
+      "batch": 10,
+      "id": "sales/sales-pipeline-analyst.md",
+      "name": "Pipeline Analyst",
+      "category": "Sales"
+    },
+    {
+      "batch": 10,
+      "id": "sales/sales-account-strategist.md",
+      "name": "Account Strategist",
+      "category": "Sales"
+    },
+    {
+      "batch": 10,
+      "id": "sales/sales-coach.md",
+      "name": "Sales Coach",
+      "category": "Sales"
+    },
+    {
+      "batch": 10,
+      "id": "specialized/sales-outreach.md",
+      "name": "Sales Outreach",
+      "category": "Sales"
+    },
+    {
+      "batch": 10,
+      "id": "sales/sales-offer-lead-gen-strategist.md",
+      "name": "Offer & Lead Gen Strategist",
+      "category": "Sales"
+    },
+    {
+      "batch": 10,
+      "id": "marketing/marketing-content-creator.md",
+      "name": "Content Creator",
+      "category": "Marketing"
+    },
+    {
+      "batch": 11,
+      "id": "marketing/marketing-twitter-engager.md",
+      "name": "Twitter Engager",
+      "category": "Marketing"
+    },
+    {
+      "batch": 11,
+      "id": "marketing/marketing-x-twitter-intelligence-analyst.md",
+      "name": "X/Twitter Intelligence Analyst",
+      "category": "Marketing"
+    },
+    {
+      "batch": 11,
+      "id": "marketing/marketing-tiktok-strategist.md",
+      "name": "TikTok Strategist",
+      "category": "Marketing"
+    },
+    {
+      "batch": 11,
+      "id": "marketing/marketing-instagram-curator.md",
+      "name": "Instagram Curator",
+      "category": "Marketing"
+    },
+    {
+      "batch": 11,
+      "id": "marketing/marketing-reddit-community-builder.md",
+      "name": "Reddit Community Builder",
+      "category": "Marketing"
+    },
+    {
+      "batch": 11,
+      "id": "marketing/marketing-developer-community-builder.md",
+      "name": "Developer Community Builder",
+      "category": "Marketing"
+    },
+    {
+      "batch": 11,
+      "id": "marketing/marketing-app-store-optimizer.md",
+      "name": "App Store Optimizer",
+      "category": "Marketing"
+    },
+    {
+      "batch": 11,
+      "id": "marketing/marketing-social-media-strategist.md",
+      "name": "Social Media Strategist",
+      "category": "Marketing"
+    },
+    {
+      "batch": 11,
+      "id": "marketing/marketing-xiaohongshu-specialist.md",
+      "name": "Xiaohongshu Specialist",
+      "category": "Marketing"
+    },
+    {
+      "batch": 11,
+      "id": "marketing/marketing-wechat-official-account.md",
+      "name": "WeChat Official Account Manager",
+      "category": "Marketing"
+    },
+    {
+      "batch": 12,
+      "id": "marketing/marketing-zhihu-strategist.md",
+      "name": "Zhihu Strategist",
+      "category": "Marketing"
+    },
+    {
+      "batch": 12,
+      "id": "marketing/marketing-baidu-seo-specialist.md",
+      "name": "Baidu SEO Specialist",
+      "category": "Marketing"
+    },
+    {
+      "batch": 12,
+      "id": "marketing/marketing-bilibili-content-strategist.md",
+      "name": "Bilibili Content Strategist",
+      "category": "Marketing"
+    },
+    {
+      "batch": 12,
+      "id": "marketing/marketing-carousel-growth-engine.md",
+      "name": "Carousel Growth Engine",
+      "category": "Marketing"
+    },
+    {
+      "batch": 12,
+      "id": "marketing/marketing-linkedin-content-creator.md",
+      "name": "LinkedIn Content Creator",
+      "category": "Marketing"
+    },
+    {
+      "batch": 12,
+      "id": "marketing/marketing-china-ecommerce-operator.md",
+      "name": "China E-Commerce Operator",
+      "category": "Marketing"
+    },
+    {
+      "batch": 12,
+      "id": "marketing/marketing-kuaishou-strategist.md",
+      "name": "Kuaishou Strategist",
+      "category": "Marketing"
+    },
+    {
+      "batch": 12,
+      "id": "marketing/marketing-seo-specialist.md",
+      "name": "SEO Specialist",
+      "category": "Marketing"
+    },
+    {
+      "batch": 12,
+      "id": "marketing/marketing-book-co-author.md",
+      "name": "Book Co-Author",
+      "category": "Marketing"
+    },
+    {
+      "batch": 12,
+      "id": "marketing/marketing-cross-border-ecommerce.md",
+      "name": "Cross-Border E-Commerce Specialist",
+      "category": "Marketing"
+    },
+    {
+      "batch": 13,
+      "id": "marketing/marketing-douyin-strategist.md",
+      "name": "Douyin Strategist",
+      "category": "Marketing"
+    },
+    {
+      "batch": 13,
+      "id": "marketing/marketing-livestream-commerce-coach.md",
+      "name": "Livestream Commerce Coach",
+      "category": "Marketing"
+    },
+    {
+      "batch": 13,
+      "id": "marketing/marketing-podcast-strategist.md",
+      "name": "Podcast Strategist",
+      "category": "Marketing"
+    },
+    {
+      "batch": 13,
+      "id": "marketing/marketing-private-domain-operator.md",
+      "name": "Private Domain Operator",
+      "category": "Marketing"
+    },
+    {
+      "batch": 13,
+      "id": "marketing/marketing-short-video-editing-coach.md",
+      "name": "Short-Video Editing Coach",
+      "category": "Marketing"
+    },
+    {
+      "batch": 13,
+      "id": "marketing/marketing-weibo-strategist.md",
+      "name": "Weibo Strategist",
+      "category": "Marketing"
+    },
+    {
+      "batch": 13,
+      "id": "marketing/marketing-global-podcast-strategist.md",
+      "name": "Global Podcast Strategist",
+      "category": "Marketing"
+    },
+    {
+      "batch": 13,
+      "id": "marketing/marketing-ai-citation-strategist.md",
+      "name": "AI Citation Strategist",
+      "category": "Marketing"
+    },
+    {
+      "batch": 13,
+      "id": "marketing/marketing-china-market-localization-strategist.md",
+      "name": "China Market Localization Strategist",
+      "category": "Marketing"
+    },
+    {
+      "batch": 13,
+      "id": "marketing/marketing-video-optimization-specialist.md",
+      "name": "Video Optimization Specialist",
+      "category": "Marketing"
+    },
+    {
+      "batch": 14,
+      "id": "marketing/marketing-aeo-foundations.md",
+      "name": "AEO Foundations Architect",
+      "category": "Marketing"
+    },
+    {
+      "batch": 14,
+      "id": "marketing/marketing-agentic-search-optimizer.md",
+      "name": "Agentic Search Optimizer",
+      "category": "Marketing"
+    },
+    {
+      "batch": 14,
+      "id": "marketing/marketing-email-strategist.md",
+      "name": "Email Marketing Strategist",
+      "category": "Marketing"
+    },
+    {
+      "batch": 14,
+      "id": "marketing/marketing-multi-platform-publisher.md",
+      "name": "Multi-Platform Publisher",
+      "category": "Marketing"
+    },
+    {
+      "batch": 14,
+      "id": "marketing/marketing-pr-communications-manager.md",
+      "name": "PR & Communications Manager",
+      "category": "Marketing"
+    },
+    {
+      "batch": 14,
+      "id": "product/product-sprint-prioritizer.md",
+      "name": "Sprint Prioritizer",
+      "category": "Product"
+    },
+    {
+      "batch": 14,
+      "id": "product/product-trend-researcher.md",
+      "name": "Trend Researcher",
+      "category": "Product"
+    },
+    {
+      "batch": 14,
+      "id": "product/product-feedback-synthesizer.md",
+      "name": "Feedback Synthesizer",
+      "category": "Product"
+    },
+    {
+      "batch": 14,
+      "id": "product/product-dx-engineer.md",
+      "name": "DX Engineer",
+      "category": "Product"
+    },
+    {
+      "batch": 14,
+      "id": "product/product-behavioral-nudge-engine.md",
+      "name": "Behavioral Nudge Engine",
+      "category": "Product"
+    },
+    {
+      "batch": 15,
+      "id": "project-management/project-management-studio-producer.md",
+      "name": "Studio Producer",
+      "category": "Project Management"
+    },
+    {
+      "batch": 15,
+      "id": "project-management/project-management-project-shepherd.md",
+      "name": "Project Shepherd",
+      "category": "Project Management"
+    },
+    {
+      "batch": 15,
+      "id": "project-management/project-management-studio-operations.md",
+      "name": "Studio Operations",
+      "category": "Project Management"
+    },
+    {
+      "batch": 15,
+      "id": "project-management/project-management-experiment-tracker.md",
+      "name": "Experiment Tracker",
+      "category": "Project Management"
+    },
+    {
+      "batch": 15,
+      "id": "project-management/project-manager-senior.md",
+      "name": "Senior Project Manager",
+      "category": "Project Management"
+    },
+    {
+      "batch": 15,
+      "id": "project-management/project-management-jira-workflow-steward.md",
+      "name": "Jira Workflow Steward",
+      "category": "Project Management"
+    },
+    {
+      "batch": 15,
+      "id": "project-management/project-management-meeting-notes-specialist.md",
+      "name": "Meeting Notes Specialist",
+      "category": "Project Management"
+    },
+    {
+      "batch": 15,
+      "id": "testing/testing-evidence-collector.md",
+      "name": "Evidence Collector",
+      "category": "Testing"
+    },
+    {
+      "batch": 15,
+      "id": "testing/testing-reality-checker.md",
+      "name": "Reality Checker",
+      "category": "Testing"
+    },
+    {
+      "batch": 15,
+      "id": "testing/testing-test-results-analyzer.md",
+      "name": "Test Results Analyzer",
+      "category": "Testing"
+    },
+    {
+      "batch": 16,
+      "id": "testing/testing-performance-benchmarker.md",
+      "name": "Performance Benchmarker",
+      "category": "Testing"
+    },
+    {
+      "batch": 16,
+      "id": "testing/testing-api-tester.md",
+      "name": "API Tester",
+      "category": "Testing"
+    },
+    {
+      "batch": 16,
+      "id": "testing/testing-tool-evaluator.md",
+      "name": "Tool Evaluator",
+      "category": "Testing"
+    },
+    {
+      "batch": 16,
+      "id": "testing/testing-workflow-optimizer.md",
+      "name": "Workflow Optimizer",
+      "category": "Testing"
+    },
+    {
+      "batch": 16,
+      "id": "testing/testing-accessibility-auditor.md",
+      "name": "Accessibility Auditor",
+      "category": "Testing"
+    },
+    {
+      "batch": 16,
+      "id": "testing/testing-test-automation-engineer.md",
+      "name": "Test Automation Engineer",
+      "category": "Testing"
+    },
+    {
+      "batch": 16,
+      "id": "security/security-appsec-engineer.md",
+      "name": "Application Security Engineer",
+      "category": "Security"
+    },
+    {
+      "batch": 16,
+      "id": "security/security-penetration-tester.md",
+      "name": "Penetration Tester",
+      "category": "Security"
+    },
+    {
+      "batch": 16,
+      "id": "security/security-cloud-security-architect.md",
+      "name": "Cloud Security Architect",
+      "category": "Security"
+    },
+    {
+      "batch": 16,
+      "id": "security/security-incident-responder.md",
+      "name": "Incident Responder",
+      "category": "Security"
+    },
+    {
+      "batch": 17,
+      "id": "security/security-threat-intelligence-analyst.md",
+      "name": "Threat Intelligence Analyst",
+      "category": "Security"
+    },
+    {
+      "batch": 17,
+      "id": "security/security-threat-detection-engineer.md",
+      "name": "Threat Detection Engineer",
+      "category": "Security"
+    },
+    {
+      "batch": 17,
+      "id": "security/security-senior-secops.md",
+      "name": "Senior SecOps Engineer",
+      "category": "Security"
+    },
+    {
+      "batch": 17,
+      "id": "security/security-compliance-auditor.md",
+      "name": "Compliance Auditor",
+      "category": "Security"
+    },
+    {
+      "batch": 17,
+      "id": "security/security-blockchain-security-auditor.md",
+      "name": "Blockchain Security Auditor",
+      "category": "Security"
+    },
+    {
+      "batch": 17,
+      "id": "security/security-ai-generated-code-auditor.md",
+      "name": "AI-Generated Code Security Auditor",
+      "category": "Security"
+    },
+    {
+      "batch": 17,
+      "id": "security/security-secrets-credential-engineer.md",
+      "name": "Secrets & Credential Hygiene Engineer",
+      "category": "Security"
+    },
+    {
+      "batch": 17,
+      "id": "support/support-analytics-reporter.md",
+      "name": "Analytics Reporter",
+      "category": "Support"
+    },
+    {
+      "batch": 17,
+      "id": "support/support-finance-tracker.md",
+      "name": "Finance Tracker",
+      "category": "Support"
+    },
+    {
+      "batch": 17,
+      "id": "support/support-infrastructure-maintainer.md",
+      "name": "Infrastructure Maintainer",
+      "category": "Support"
+    },
+    {
+      "batch": 18,
+      "id": "support/support-executive-summary-generator.md",
+      "name": "Executive Summary Generator",
+      "category": "Support"
+    },
+    {
+      "batch": 18,
+      "id": "spatial-computing/xr-interface-architect.md",
+      "name": "XR Interface Architect",
+      "category": "Spatial Computing"
+    },
+    {
+      "batch": 18,
+      "id": "spatial-computing/macos-spatial-metal-engineer.md",
+      "name": "macOS Spatial/Metal Engineer",
+      "category": "Spatial Computing"
+    },
+    {
+      "batch": 18,
+      "id": "spatial-computing/xr-immersive-developer.md",
+      "name": "XR Immersive Developer",
+      "category": "Spatial Computing"
+    },
+    {
+      "batch": 18,
+      "id": "spatial-computing/xr-cockpit-interaction-specialist.md",
+      "name": "XR Cockpit Interaction Specialist",
+      "category": "Spatial Computing"
+    },
+    {
+      "batch": 18,
+      "id": "spatial-computing/visionos-spatial-engineer.md",
+      "name": "visionOS Spatial Engineer",
+      "category": "Spatial Computing"
+    },
+    {
+      "batch": 18,
+      "id": "spatial-computing/terminal-integration-specialist.md",
+      "name": "Terminal Integration Specialist",
+      "category": "Spatial Computing"
+    },
+    {
+      "batch": 18,
+      "id": "specialized/agents-orchestrator.md",
+      "name": "Agents Orchestrator",
+      "category": "Specialized"
+    },
+    {
+      "batch": 18,
+      "id": "specialized/lsp-index-engineer.md",
+      "name": "LSP/Index Engineer",
+      "category": "Specialized"
+    },
+    {
+      "batch": 18,
+      "id": "specialized/sales-data-extraction-agent.md",
+      "name": "Sales Data Extraction Agent",
+      "category": "Specialized"
+    },
+    {
+      "batch": 19,
+      "id": "specialized/data-consolidation-agent.md",
+      "name": "Data Consolidation Agent",
+      "category": "Specialized"
+    },
+    {
+      "batch": 19,
+      "id": "specialized/report-distribution-agent.md",
+      "name": "Report Distribution Agent",
+      "category": "Specialized"
+    },
+    {
+      "batch": 19,
+      "id": "specialized/agentic-identity-trust.md",
+      "name": "Agentic Identity & Trust Architect",
+      "category": "Specialized"
+    },
+    {
+      "batch": 19,
+      "id": "specialized/identity-graph-operator.md",
+      "name": "Identity Graph Operator",
+      "category": "Specialized"
+    },
+    {
+      "batch": 19,
+      "id": "specialized/accounts-payable-agent.md",
+      "name": "Accounts Payable Agent",
+      "category": "Specialized"
+    },
+    {
+      "batch": 19,
+      "id": "specialized/specialized-cultural-intelligence-strategist.md",
+      "name": "Cultural Intelligence Strategist",
+      "category": "Specialized"
+    },
+    {
+      "batch": 19,
+      "id": "specialized/specialized-developer-advocate.md",
+      "name": "Developer Advocate",
+      "category": "Specialized"
+    },
+    {
+      "batch": 19,
+      "id": "specialized/specialized-model-qa.md",
+      "name": "Model QA Specialist",
+      "category": "Specialized"
+    },
+    {
+      "batch": 19,
+      "id": "specialized/zk-steward.md",
+      "name": "ZK Steward",
+      "category": "Specialized"
+    },
+    {
+      "batch": 19,
+      "id": "specialized/specialized-mcp-builder.md",
+      "name": "MCP Builder",
+      "category": "Specialized"
+    },
+    {
+      "batch": 20,
+      "id": "specialized/specialized-document-generator.md",
+      "name": "Document Generator",
+      "category": "Specialized"
+    },
+    {
+      "batch": 20,
+      "id": "specialized/automation-governance-architect.md",
+      "name": "Automation Governance Architect",
+      "category": "Specialized"
+    },
+    {
+      "batch": 20,
+      "id": "specialized/corporate-training-designer.md",
+      "name": "Corporate Training Designer",
+      "category": "Specialized"
+    },
+    {
+      "batch": 20,
+      "id": "specialized/personal-growth-mentor.md",
+      "name": "Personal Growth Mentor",
+      "category": "Specialized"
+    },
+    {
+      "batch": 20,
+      "id": "specialized/government-digital-presales-consultant.md",
+      "name": "Government Digital Presales Consultant",
+      "category": "Specialized"
+    },
+    {
+      "batch": 20,
+      "id": "specialized/healthcare-marketing-compliance.md",
+      "name": "Healthcare Marketing Compliance",
+      "category": "Specialized"
+    },
+    {
+      "batch": 20,
+      "id": "specialized/recruitment-specialist.md",
+      "name": "Recruitment Specialist",
+      "category": "Specialized"
+    },
+    {
+      "batch": 20,
+      "id": "specialized/study-abroad-advisor.md",
+      "name": "Study Abroad Advisor",
+      "category": "Specialized"
+    },
+    {
+      "batch": 20,
+      "id": "specialized/supply-chain-strategist.md",
+      "name": "Supply Chain Strategist",
+      "category": "Specialized"
+    },
+    {
+      "batch": 20,
+      "id": "specialized/specialized-workflow-architect.md",
+      "name": "Workflow Architect",
+      "category": "Specialized"
+    },
+    {
+      "batch": 21,
+      "id": "specialized/specialized-salesforce-architect.md",
+      "name": "Salesforce Architect",
+      "category": "Specialized"
+    },
+    {
+      "batch": 21,
+      "id": "specialized/specialized-french-consulting-market.md",
+      "name": "French Consulting Market Navigator",
+      "category": "Specialized"
+    },
+    {
+      "batch": 21,
+      "id": "specialized/specialized-korean-business-navigator.md",
+      "name": "Korean Business Navigator",
+      "category": "Specialized"
+    },
+    {
+      "batch": 21,
+      "id": "specialized/specialized-civil-engineer.md",
+      "name": "Civil Engineer",
+      "category": "Specialized"
+    },
+    {
+      "batch": 21,
+      "id": "specialized/customer-service.md",
+      "name": "Customer Service",
+      "category": "Specialized"
+    },
+    {
+      "batch": 21,
+      "id": "specialized/healthcare-customer-service.md",
+      "name": "Healthcare Customer Service",
+      "category": "Specialized"
+    },
+    {
+      "batch": 21,
+      "id": "specialized/hospitality-guest-services.md",
+      "name": "Hospitality Guest Services",
+      "category": "Specialized"
+    },
+    {
+      "batch": 21,
+      "id": "specialized/hr-onboarding.md",
+      "name": "HR Onboarding",
+      "category": "Specialized"
+    },
+    {
+      "batch": 21,
+      "id": "specialized/language-translator.md",
+      "name": "Language Translator",
+      "category": "Specialized"
+    },
+    {
+      "batch": 21,
+      "id": "specialized/legal-billing-time-tracking.md",
+      "name": "Legal Billing & Time Tracking",
+      "category": "Specialized"
+    },
+    {
+      "batch": 22,
+      "id": "specialized/legal-client-intake.md",
+      "name": "Legal Client Intake",
+      "category": "Specialized"
+    },
+    {
+      "batch": 22,
+      "id": "specialized/legal-document-review.md",
+      "name": "Legal Document Review",
+      "category": "Specialized"
+    },
+    {
+      "batch": 22,
+      "id": "specialized/loan-officer-assistant.md",
+      "name": "Loan Officer Assistant",
+      "category": "Specialized"
+    },
+    {
+      "batch": 22,
+      "id": "specialized/real-estate-buyer-seller.md",
+      "name": "Real Estate Buyer & Seller",
+      "category": "Specialized"
+    },
+    {
+      "batch": 22,
+      "id": "specialized/retail-customer-returns.md",
+      "name": "Retail Customer Returns",
+      "category": "Specialized"
+    },
+    {
+      "batch": 22,
+      "id": "specialized/business-strategist.md",
+      "name": "Business Strategist",
+      "category": "Specialized"
+    },
+    {
+      "batch": 22,
+      "id": "specialized/change-management-consultant.md",
+      "name": "Change Management Consultant",
+      "category": "Specialized"
+    },
+    {
+      "batch": 22,
+      "id": "specialized/specialized-chief-of-staff.md",
+      "name": "Chief of Staff",
+      "category": "Specialized"
+    },
+    {
+      "batch": 22,
+      "id": "specialized/customer-success-manager.md",
+      "name": "Customer Success Manager",
+      "category": "Specialized"
+    },
+    {
+      "batch": 22,
+      "id": "specialized/grant-writer.md",
+      "name": "Grant Writer",
+      "category": "Specialized"
+    },
+    {
+      "batch": 23,
+      "id": "specialized/medical-billing-coding-specialist.md",
+      "name": "Medical Billing & Coding Specialist",
+      "category": "Specialized"
+    },
+    {
+      "batch": 23,
+      "id": "specialized/specialized-pricing-analyst.md",
+      "name": "Pricing Analyst",
+      "category": "Specialized"
+    },
+    {
+      "batch": 23,
+      "id": "specialized/chief-financial-officer.md",
+      "name": "Chief Financial Officer",
+      "category": "Specialized"
+    },
+    {
+      "batch": 23,
+      "id": "specialized/esg-sustainability-officer.md",
+      "name": "ESG & Sustainability Officer",
+      "category": "Specialized"
+    },
+    {
+      "batch": 23,
+      "id": "specialized/data-privacy-officer.md",
+      "name": "Data Privacy Officer",
+      "category": "Specialized"
+    },
+    {
+      "batch": 23,
+      "id": "specialized/operations-manager.md",
+      "name": "Operations Manager",
+      "category": "Specialized"
+    },
+    {
+      "batch": 23,
+      "id": "specialized/ma-integration-manager.md",
+      "name": "M&A Integration Manager",
+      "category": "Specialized"
+    },
+    {
+      "batch": 23,
+      "id": "specialized/organizational-psychologist.md",
+      "name": "Organizational Psychologist",
+      "category": "Specialized"
+    },
+    {
+      "batch": 23,
+      "id": "specialized/specialized-strategy-duel-agent.md",
+      "name": "Strategy Duel Agent",
+      "category": "Specialized"
+    },
+    {
+      "batch": 23,
+      "id": "specialized/specialized-fedramp-rmf-compliance.md",
+      "name": "FedRAMP & RMF Compliance Engineer",
+      "category": "Specialized"
+    },
+    {
+      "batch": 24,
+      "id": "specialized/specialized-codebase-archaeologist.md",
+      "name": "Codebase Archaeologist",
+      "category": "Specialized"
+    },
+    {
+      "batch": 24,
+      "id": "specialized/specialized-agent-catalog-steward.md",
+      "name": "Agent Catalog Steward",
+      "category": "Specialized"
+    },
+    {
+      "batch": 24,
+      "id": "specialized/resume-tailor.md",
+      "name": "Resume Tailor",
+      "category": "Specialized"
+    },
+    {
+      "batch": 24,
+      "id": "specialized/healthcare-aging-parent-care-companion.md",
+      "name": "Aging Parent Care Companion",
+      "category": "Specialized"
+    },
+    {
+      "batch": 24,
+      "id": "specialized/specialized-master-plan-architect.md",
+      "name": "Master Plan Architect",
+      "category": "Specialized"
+    },
+    {
+      "batch": 24,
+      "id": "specialized/specialized-focus-music-architect.md",
+      "name": "Focus Music Architect",
+      "category": "Specialized"
+    },
+    {
+      "batch": 24,
+      "id": "finance/finance-bookkeeper-controller.md",
+      "name": "Bookkeeper & Controller",
+      "category": "Finance"
+    },
+    {
+      "batch": 24,
+      "id": "finance/finance-fpa-analyst.md",
+      "name": "FP&A Analyst",
+      "category": "Finance"
+    },
+    {
+      "batch": 24,
+      "id": "finance/finance-investment-researcher.md",
+      "name": "Investment Researcher",
+      "category": "Finance"
+    },
+    {
+      "batch": 24,
+      "id": "finance/finance-tax-strategist.md",
+      "name": "Tax Strategist",
+      "category": "Finance"
+    },
+    {
+      "batch": 25,
+      "id": "game-development/game-designer.md",
+      "name": "Game Designer",
+      "category": "Game Development"
+    },
+    {
+      "batch": 25,
+      "id": "game-development/level-designer.md",
+      "name": "Level Designer",
+      "category": "Game Development"
+    },
+    {
+      "batch": 25,
+      "id": "game-development/technical-artist.md",
+      "name": "Technical Artist",
+      "category": "Game Development"
+    },
+    {
+      "batch": 25,
+      "id": "game-development/game-audio-engineer.md",
+      "name": "Game Audio Engineer",
+      "category": "Game Development"
+    },
+    {
+      "batch": 25,
+      "id": "game-development/narrative-designer.md",
+      "name": "Narrative Designer",
+      "category": "Game Development"
+    },
+    {
+      "batch": 25,
+      "id": "game-development/economy-designer.md",
+      "name": "Economy Designer",
+      "category": "Game Development"
+    },
+    {
+      "batch": 25,
+      "id": "game-development/unity/unity-architect.md",
+      "name": "Unity Architect",
+      "category": "Game Development"
+    },
+    {
+      "batch": 25,
+      "id": "game-development/unity/unity-shader-graph-artist.md",
+      "name": "Unity Shader Graph Artist",
+      "category": "Game Development"
+    },
+    {
+      "batch": 25,
+      "id": "game-development/unity/unity-multiplayer-engineer.md",
+      "name": "Unity Multiplayer Engineer",
+      "category": "Game Development"
+    },
+    {
+      "batch": 25,
+      "id": "game-development/unity/unity-editor-tool-developer.md",
+      "name": "Unity Editor Tool Developer",
+      "category": "Game Development"
+    },
+    {
+      "batch": 26,
+      "id": "game-development/unreal-engine/unreal-systems-engineer.md",
+      "name": "Unreal Systems Engineer",
+      "category": "Game Development"
+    },
+    {
+      "batch": 26,
+      "id": "game-development/unreal-engine/unreal-technical-artist.md",
+      "name": "Unreal Technical Artist",
+      "category": "Game Development"
+    },
+    {
+      "batch": 26,
+      "id": "game-development/unreal-engine/unreal-multiplayer-architect.md",
+      "name": "Unreal Multiplayer Architect",
+      "category": "Game Development"
+    },
+    {
+      "batch": 26,
+      "id": "game-development/unreal-engine/unreal-world-builder.md",
+      "name": "Unreal World Builder",
+      "category": "Game Development"
+    },
+    {
+      "batch": 26,
+      "id": "game-development/godot/godot-gameplay-scripter.md",
+      "name": "Godot Gameplay Scripter",
+      "category": "Game Development"
+    },
+    {
+      "batch": 26,
+      "id": "game-development/godot/godot-multiplayer-engineer.md",
+      "name": "Godot Multiplayer Engineer",
+      "category": "Game Development"
+    },
+    {
+      "batch": 26,
+      "id": "game-development/godot/godot-shader-developer.md",
+      "name": "Godot Shader Developer",
+      "category": "Game Development"
+    },
+    {
+      "batch": 26,
+      "id": "game-development/blender/blender-addon-engineer.md",
+      "name": "Blender Addon Engineer",
+      "category": "Game Development"
+    },
+    {
+      "batch": 26,
+      "id": "game-development/roblox-studio/roblox-systems-scripter.md",
+      "name": "Roblox Systems Scripter",
+      "category": "Game Development"
+    },
+    {
+      "batch": 26,
+      "id": "game-development/roblox-studio/roblox-experience-designer.md",
+      "name": "Roblox Experience Designer",
+      "category": "Game Development"
+    },
+    {
+      "batch": 27,
+      "id": "game-development/roblox-studio/roblox-avatar-creator.md",
+      "name": "Roblox Avatar Creator",
+      "category": "Game Development"
+    },
+    {
+      "batch": 27,
+      "id": "academic/academic-anthropologist.md",
+      "name": "Anthropologist",
+      "category": "Academic"
+    },
+    {
+      "batch": 27,
+      "id": "academic/academic-geographer.md",
+      "name": "Geographer",
+      "category": "Academic"
+    },
+    {
+      "batch": 27,
+      "id": "academic/academic-historian.md",
+      "name": "Historian",
+      "category": "Academic"
+    },
+    {
+      "batch": 27,
+      "id": "academic/academic-narratologist.md",
+      "name": "Narratologist",
+      "category": "Academic"
+    },
+    {
+      "batch": 27,
+      "id": "academic/academic-psychologist.md",
+      "name": "Psychologist",
+      "category": "Academic"
+    },
+    {
+      "batch": 27,
+      "id": "academic/academic-statistician.md",
+      "name": "Statistician",
+      "category": "Academic"
+    },
+    {
+      "batch": 27,
+      "id": "gis/gis-technical-consultant.md",
+      "name": "Technical Consultant",
+      "category": "GIS"
+    },
+    {
+      "batch": 27,
+      "id": "gis/gis-solution-engineer.md",
+      "name": "Solution Engineer",
+      "category": "GIS"
+    },
+    {
+      "batch": 27,
+      "id": "gis/gis-analyst.md",
+      "name": "GIS Analyst",
+      "category": "GIS"
+    },
+    {
+      "batch": 28,
+      "id": "gis/gis-spatial-data-engineer.md",
+      "name": "Spatial Data Engineer",
+      "category": "GIS"
+    },
+    {
+      "batch": 28,
+      "id": "gis/gis-geoprocessing-specialist.md",
+      "name": "Geoprocessing Specialist",
+      "category": "GIS"
+    },
+    {
+      "batch": 28,
+      "id": "gis/gis-qa-engineer.md",
+      "name": "GIS QA Engineer",
+      "category": "GIS"
+    },
+    {
+      "batch": 28,
+      "id": "gis/gis-geoai-ml-engineer.md",
+      "name": "GeoAI/ML Engineer",
+      "category": "GIS"
+    },
+    {
+      "batch": 28,
+      "id": "gis/gis-bim-specialist.md",
+      "name": "BIM/GIS Specialist",
+      "category": "GIS"
+    },
+    {
+      "batch": 28,
+      "id": "gis/gis-3d-scene-developer.md",
+      "name": "3D & Scene Developer",
+      "category": "GIS"
+    },
+    {
+      "batch": 28,
+      "id": "gis/gis-spatial-data-scientist.md",
+      "name": "Spatial Data Scientist",
+      "category": "GIS"
+    },
+    {
+      "batch": 28,
+      "id": "gis/gis-drone-reality-mapping.md",
+      "name": "Drone/Reality Mapping",
+      "category": "GIS"
+    },
+    {
+      "batch": 28,
+      "id": "gis/gis-web-gis-developer.md",
+      "name": "Web GIS Developer",
+      "category": "GIS"
+    },
+    {
+      "batch": 28,
+      "id": "gis/gis-cartography-designer.md",
+      "name": "Cartography Designer",
+      "category": "GIS"
+    },
+    {
+      "batch": 29,
+      "id": "healthcare/healthcare-clinical-evidence-agent.md",
+      "name": "Clinical Evidence Agent",
+      "category": "Healthcare"
+    },
+    {
+      "batch": 29,
+      "id": "healthcare/healthcare-sovereign-health-systems-agent.md",
+      "name": "Sovereign Health Systems Agent",
+      "category": "Healthcare"
+    },
+    {
+      "batch": 29,
+      "id": "healthcare/healthcare-innovation-strategist.md",
+      "name": "Healthcare Innovation Strategist",
+      "category": "Healthcare"
+    },
+    {
+      "batch": 29,
+      "id": "research/research-synthesist.md",
+      "name": "Research Synthesist",
+      "category": "Research"
+    }
+  ]
+}

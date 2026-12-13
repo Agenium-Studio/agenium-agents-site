@@ -42,3 +42,5 @@ To update the snapshot, run `node scripts/sync-catalog.mjs /path/to/authorized/a
 ## Specialist mascots
 
 Batch 01 uses ten original, approved Variant 2-style illustrations cropped from the generated concept sheet into 320×300 WebP assets. The mapping in `src/data/mascots.ts` uses canonical source IDs, separate from the generated catalog; no roles are added or renamed. Cards and profile dialogs display matching artwork, with a Mascots filter for browsing illustrated profiles. Unillustrated profiles retain their existing icons. Artwork is served locally under `public/mascots/` and uses the Vite base URL. Future batches should add unique assets and entries to the manifest.
+
+Batch 02 adds ten Engineering mascots, bringing coverage to 20/284. See `docs/mascot-rollout.json` for the remaining queue. Each new batch should validate unique canonical IDs, add 320×300 WebP assets, update the mapping and regenerate the queue, run the build and verify deployment. Do not substitute unrelated role artwork or create duplicate profiles.
