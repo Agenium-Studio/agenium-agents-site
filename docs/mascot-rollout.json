@@ -1,70 +1,10 @@
 {
   "total": 284,
-  "completed": 230,
-  "remaining": 54,
+  "completed": 240,
+  "remaining": 44,
   "style": "Agenium Dots — lightweight vector mascots",
   "batchSize": 10,
   "pending": [
-    {
-      "batch": 24,
-      "id": "specialized/specialized-codebase-archaeologist.md",
-      "name": "Codebase Archaeologist",
-      "category": "Specialized"
-    },
-    {
-      "batch": 24,
-      "id": "specialized/specialized-agent-catalog-steward.md",
-      "name": "Agent Catalog Steward",
-      "category": "Specialized"
-    },
-    {
-      "batch": 24,
-      "id": "specialized/resume-tailor.md",
-      "name": "Resume Tailor",
-      "category": "Specialized"
-    },
-    {
-      "batch": 24,
-      "id": "specialized/healthcare-aging-parent-care-companion.md",
-      "name": "Aging Parent Care Companion",
-      "category": "Specialized"
-    },
-    {
-      "batch": 24,
-      "id": "specialized/specialized-master-plan-architect.md",
-      "name": "Master Plan Architect",
-      "category": "Specialized"
-    },
-    {
-      "batch": 24,
-      "id": "specialized/specialized-focus-music-architect.md",
-      "name": "Focus Music Architect",
-      "category": "Specialized"
-    },
-    {
-      "batch": 24,
-      "id": "finance/finance-bookkeeper-controller.md",
-      "name": "Bookkeeper & Controller",
-      "category": "Finance"
-    },
-    {
-      "batch": 24,
-      "id": "finance/finance-fpa-analyst.md",
-      "name": "FP&A Analyst",
-      "category": "Finance"
-    },
-    {
-      "batch": 24,
-      "id": "finance/finance-investment-researcher.md",
-      "name": "Investment Researcher",
-      "category": "Finance"
-    },
-    {
-      "batch": 24,
-      "id": "finance/finance-tax-strategist.md",
-      "name": "Tax Strategist",
-      "category": "Finance"
-    },
     {
       "batch": 25,
       "id": "game-development/game-designer.md",

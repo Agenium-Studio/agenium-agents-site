@@ -1838,58 +1838,58 @@
     "specialized/specialized-codebase-archaeologist.md": {
       "name": "Codebase Archaeologist",
       "category": "Specialized",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "codebase-archaeologist.svg",
+      "color": "#B6A17F",
+      "accessory": "Layered code history, archaeology brush and inspection lens",
+      "status": "ready"
     },
     "specialized/specialized-agent-catalog-steward.md": {
       "name": "Agent Catalog Steward",
       "category": "Specialized",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "agent-catalog-steward.svg",
+      "color": "#88A9BD",
+      "accessory": "Agent profile cards, catalog index and provenance seal",
+      "status": "ready"
     },
     "specialized/resume-tailor.md": {
       "name": "Resume Tailor",
       "category": "Specialized",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "resume-tailor.svg",
+      "color": "#C29DC1",
+      "accessory": "Tailored resume, editing pencil and fit checklist",
+      "status": "ready"
     },
     "specialized/healthcare-aging-parent-care-companion.md": {
       "name": "Aging Parent Care Companion",
       "category": "Specialized",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "aging-parent-care-companion.svg",
+      "color": "#D6A4A9",
+      "accessory": "Care schedule, supportive hands and wellbeing heart",
+      "status": "ready"
     },
     "specialized/specialized-master-plan-architect.md": {
       "name": "Master Plan Architect",
       "category": "Specialized",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "master-plan-architect.svg",
+      "color": "#7FA3C1",
+      "accessory": "Architectural site plan, drafting compass and blueprint",
+      "status": "ready"
     },
     "specialized/specialized-focus-music-architect.md": {
       "name": "Focus Music Architect",
       "category": "Specialized",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "focus-music-architect.svg",
+      "color": "#AB99CB",
+      "accessory": "Focus headphones, ambient waveform and instrumental music notes",
+      "status": "ready"
     },
     "finance/finance-bookkeeper-controller.md": {
       "name": "Bookkeeper & Controller",
       "category": "Finance",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "bookkeeper-controller.svg",
+      "color": "#8BAF91",
+      "accessory": "Reconciled accounting ledgers, balanced totals and controller stamp",
+      "status": "ready"
     },
     "finance/finance-financial-analyst.md": {
       "name": "Financial Analyst",
@@ -1902,26 +1902,26 @@
     "finance/finance-fpa-analyst.md": {
       "name": "FP&A Analyst",
       "category": "Finance",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "fpa-analyst.svg",
+      "color": "#72A0C7",
+      "accessory": "Rolling forecast, budget variance bars and planning chart",
+      "status": "ready"
     },
     "finance/finance-investment-researcher.md": {
       "name": "Investment Researcher",
       "category": "Finance",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "investment-researcher.svg",
+      "color": "#A5B57D",
+      "accessory": "Portfolio allocation chart, valuation report and research magnifier",
+      "status": "ready"
     },
     "finance/finance-tax-strategist.md": {
       "name": "Tax Strategist",
       "category": "Finance",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "tax-strategist.svg",
+      "color": "#C3A974",
+      "accessory": "Tax filing forms, jurisdiction map and calculation seal",
+      "status": "ready"
     },
     "game-development/game-designer.md": {
       "name": "Game Designer",
