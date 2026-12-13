@@ -1358,82 +1358,82 @@
     "support/support-executive-summary-generator.md": {
       "name": "Executive Summary Generator",
       "category": "Support",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "executive-summary-generator.svg",
+      "color": "#8D91AF",
+      "accessory": "Executive briefing, concise KPI cards and presentation pointer",
+      "status": "ready"
     },
     "spatial-computing/xr-interface-architect.md": {
       "name": "XR Interface Architect",
       "category": "Spatial Computing",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "xr-interface-architect.svg",
+      "color": "#56AFC8",
+      "accessory": "Spatial wireframe panels, XR visor and three-axis interface grid",
+      "status": "ready"
     },
     "spatial-computing/macos-spatial-metal-engineer.md": {
       "name": "macOS Spatial/Metal Engineer",
       "category": "Spatial Computing",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "macos-spatial-metal-engineer.svg",
+      "color": "#8295BC",
+      "accessory": "Metal GPU chip, 3D rendering cube and desktop performance graph",
+      "status": "ready"
     },
     "spatial-computing/xr-immersive-developer.md": {
       "name": "XR Immersive Developer",
       "category": "Spatial Computing",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "xr-immersive-developer.svg",
+      "color": "#A08AD4",
+      "accessory": "WebXR browser scene, immersive headset and virtual landscape",
+      "status": "ready"
     },
     "spatial-computing/xr-cockpit-interaction-specialist.md": {
       "name": "XR Cockpit Interaction Specialist",
       "category": "Spatial Computing",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "xr-cockpit-interaction-specialist.svg",
+      "color": "#C59B76",
+      "accessory": "Immersive cockpit dashboard, navigation dial and control joystick",
+      "status": "ready"
     },
     "spatial-computing/visionos-spatial-engineer.md": {
       "name": "visionOS Spatial Engineer",
       "category": "Spatial Computing",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "visionos-spatial-engineer.svg",
+      "color": "#99B6CC",
+      "accessory": "Panoramic spatial visor, floating app windows and hand interaction",
+      "status": "ready"
     },
     "spatial-computing/terminal-integration-specialist.md": {
       "name": "Terminal Integration Specialist",
       "category": "Spatial Computing",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "terminal-integration-specialist.svg",
+      "color": "#668F83",
+      "accessory": "Terminal window, command prompt and integration connector",
+      "status": "ready"
     },
     "specialized/agents-orchestrator.md": {
       "name": "Agents Orchestrator",
       "category": "Specialized",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "agents-orchestrator.svg",
+      "color": "#B07ED1",
+      "accessory": "Conductor baton, coordinated agent network and workflow hub",
+      "status": "ready"
     },
     "specialized/lsp-index-engineer.md": {
       "name": "LSP/Index Engineer",
       "category": "Specialized",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "lsp-index-engineer.svg",
+      "color": "#6998AC",
+      "accessory": "Code intelligence editor, symbol index and definition navigation",
+      "status": "ready"
     },
     "specialized/sales-data-extraction-agent.md": {
       "name": "Sales Data Extraction Agent",
       "category": "Specialized",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "sales-data-extraction-agent.svg",
+      "color": "#87B27B",
+      "accessory": "Spreadsheet grid, extracted sales rows and data pipeline arrow",
+      "status": "ready"
     },
     "specialized/data-consolidation-agent.md": {
       "name": "Data Consolidation Agent",

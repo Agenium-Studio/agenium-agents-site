@@ -1,70 +1,10 @@
 {
   "total": 284,
-  "completed": 170,
-  "remaining": 114,
+  "completed": 180,
+  "remaining": 104,
   "style": "Agenium Dots — lightweight vector mascots",
   "batchSize": 10,
   "pending": [
-    {
-      "batch": 18,
-      "id": "support/support-executive-summary-generator.md",
-      "name": "Executive Summary Generator",
-      "category": "Support"
-    },
-    {
-      "batch": 18,
-      "id": "spatial-computing/xr-interface-architect.md",
-      "name": "XR Interface Architect",
-      "category": "Spatial Computing"
-    },
-    {
-      "batch": 18,
-      "id": "spatial-computing/macos-spatial-metal-engineer.md",
-      "name": "macOS Spatial/Metal Engineer",
-      "category": "Spatial Computing"
-    },
-    {
-      "batch": 18,
-      "id": "spatial-computing/xr-immersive-developer.md",
-      "name": "XR Immersive Developer",
-      "category": "Spatial Computing"
-    },
-    {
-      "batch": 18,
-      "id": "spatial-computing/xr-cockpit-interaction-specialist.md",
-      "name": "XR Cockpit Interaction Specialist",
-      "category": "Spatial Computing"
-    },
-    {
-      "batch": 18,
-      "id": "spatial-computing/visionos-spatial-engineer.md",
-      "name": "visionOS Spatial Engineer",
-      "category": "Spatial Computing"
-    },
-    {
-      "batch": 18,
-      "id": "spatial-computing/terminal-integration-specialist.md",
-      "name": "Terminal Integration Specialist",
-      "category": "Spatial Computing"
-    },
-    {
-      "batch": 18,
-      "id": "specialized/agents-orchestrator.md",
-      "name": "Agents Orchestrator",
-      "category": "Specialized"
-    },
-    {
-      "batch": 18,
-      "id": "specialized/lsp-index-engineer.md",
-      "name": "LSP/Index Engineer",
-      "category": "Specialized"
-    },
-    {
-      "batch": 18,
-      "id": "specialized/sales-data-extraction-agent.md",
-      "name": "Sales Data Extraction Agent",
-      "category": "Specialized"
-    },
     {
       "batch": 19,
       "id": "specialized/data-consolidation-agent.md",
