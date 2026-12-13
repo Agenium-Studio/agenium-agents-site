@@ -102,82 +102,82 @@
     "engineering/engineering-solidity-smart-contract-engineer.md": {
       "name": "Solidity Smart Contract Engineer",
       "category": "Engineering",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "solidity-smart-contract-engineer.svg",
+      "color": "#C9A34E",
+      "accessory": "Ethereum diamond, signed smart contract and lock",
+      "status": "ready"
     },
     "engineering/engineering-codebase-onboarding-engineer.md": {
       "name": "Codebase Onboarding Engineer",
       "category": "Engineering",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "codebase-onboarding-engineer.svg",
+      "color": "#65A7D8",
+      "accessory": "Repository folder tree, map and guide compass",
+      "status": "ready"
     },
     "engineering/engineering-technical-writer.md": {
       "name": "Technical Writer",
       "category": "Engineering",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "technical-writer.svg",
+      "color": "#D783A8",
+      "accessory": "Open technical manual, spectacles and fountain pen",
+      "status": "ready"
     },
     "engineering/engineering-wechat-mini-program-developer.md": {
       "name": "WeChat Mini Program Developer",
       "category": "Engineering",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "wechat-mini-program-developer.svg",
+      "color": "#59BF65",
+      "accessory": "Mobile mini-program interface and two WeChat-style speech bubbles",
+      "status": "ready"
     },
     "engineering/engineering-code-reviewer.md": {
       "name": "Code Reviewer",
       "category": "Engineering",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "code-reviewer.svg",
+      "color": "#7862CB",
+      "accessory": "Code review checklist and magnifying glass",
+      "status": "ready"
     },
     "engineering/engineering-database-optimizer.md": {
       "name": "Database Optimizer",
       "category": "Engineering",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "database-optimizer.svg",
+      "color": "#367CB7",
+      "accessory": "Database cylinders, index bars and speed gauge",
+      "status": "ready"
     },
     "engineering/engineering-git-workflow-master.md": {
       "name": "Git Workflow Master",
       "category": "Engineering",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "git-workflow-master.svg",
+      "color": "#E86F50",
+      "accessory": "Git branching and merge graph on a repository board",
+      "status": "ready"
     },
     "engineering/engineering-software-architect.md": {
       "name": "Software Architect",
       "category": "Engineering",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "software-architect.svg",
+      "color": "#607E89",
+      "accessory": "System architecture blueprint and connected service blocks",
+      "status": "ready"
     },
     "engineering/engineering-sre.md": {
       "name": "SRE",
       "category": "Engineering",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "sre.svg",
+      "color": "#33B6AC",
+      "accessory": "Live observability monitor, heartbeat and reliability check",
+      "status": "ready"
     },
     "engineering/engineering-ai-data-remediation-engineer.md": {
       "name": "AI Data Remediation Engineer",
       "category": "Engineering",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "ai-data-remediation-engineer.svg",
+      "color": "#74B67B",
+      "accessory": "Broken data pipeline, repair wrench and restored data check",
+      "status": "ready"
     },
     "engineering/engineering-data-engineer.md": {
       "name": "Data Engineer",

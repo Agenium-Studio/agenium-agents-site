@@ -1,70 +1,10 @@
 {
   "total": 284,
-  "completed": 20,
-  "remaining": 264,
+  "completed": 30,
+  "remaining": 254,
   "style": "Agenium Dots — lightweight vector mascots",
   "batchSize": 10,
   "pending": [
-    {
-      "batch": 3,
-      "id": "engineering/engineering-solidity-smart-contract-engineer.md",
-      "name": "Solidity Smart Contract Engineer",
-      "category": "Engineering"
-    },
-    {
-      "batch": 3,
-      "id": "engineering/engineering-codebase-onboarding-engineer.md",
-      "name": "Codebase Onboarding Engineer",
-      "category": "Engineering"
-    },
-    {
-      "batch": 3,
-      "id": "engineering/engineering-technical-writer.md",
-      "name": "Technical Writer",
-      "category": "Engineering"
-    },
-    {
-      "batch": 3,
-      "id": "engineering/engineering-wechat-mini-program-developer.md",
-      "name": "WeChat Mini Program Developer",
-      "category": "Engineering"
-    },
-    {
-      "batch": 3,
-      "id": "engineering/engineering-code-reviewer.md",
-      "name": "Code Reviewer",
-      "category": "Engineering"
-    },
-    {
-      "batch": 3,
-      "id": "engineering/engineering-database-optimizer.md",
-      "name": "Database Optimizer",
-      "category": "Engineering"
-    },
-    {
-      "batch": 3,
-      "id": "engineering/engineering-git-workflow-master.md",
-      "name": "Git Workflow Master",
-      "category": "Engineering"
-    },
-    {
-      "batch": 3,
-      "id": "engineering/engineering-software-architect.md",
-      "name": "Software Architect",
-      "category": "Engineering"
-    },
-    {
-      "batch": 3,
-      "id": "engineering/engineering-sre.md",
-      "name": "SRE",
-      "category": "Engineering"
-    },
-    {
-      "batch": 3,
-      "id": "engineering/engineering-ai-data-remediation-engineer.md",
-      "name": "AI Data Remediation Engineer",
-      "category": "Engineering"
-    },
     {
       "batch": 4,
       "id": "engineering/engineering-data-engineer.md",
