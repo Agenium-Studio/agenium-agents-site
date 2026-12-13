@@ -1,70 +1,10 @@
 {
   "total": 284,
-  "completed": 30,
-  "remaining": 254,
+  "completed": 40,
+  "remaining": 244,
   "style": "Agenium Dots — lightweight vector mascots",
   "batchSize": 10,
   "pending": [
-    {
-      "batch": 4,
-      "id": "engineering/engineering-data-engineer.md",
-      "name": "Data Engineer",
-      "category": "Engineering"
-    },
-    {
-      "batch": 4,
-      "id": "engineering/engineering-feishu-integration-developer.md",
-      "name": "Feishu Integration Developer",
-      "category": "Engineering"
-    },
-    {
-      "batch": 4,
-      "id": "engineering/engineering-cms-developer.md",
-      "name": "CMS Developer",
-      "category": "Engineering"
-    },
-    {
-      "batch": 4,
-      "id": "engineering/engineering-email-intelligence-engineer.md",
-      "name": "Email Intelligence Engineer",
-      "category": "Engineering"
-    },
-    {
-      "batch": 4,
-      "id": "engineering/engineering-voice-ai-integration-engineer.md",
-      "name": "Voice AI Integration Engineer",
-      "category": "Engineering"
-    },
-    {
-      "batch": 4,
-      "id": "engineering/engineering-it-service-manager.md",
-      "name": "IT Service Manager",
-      "category": "Engineering"
-    },
-    {
-      "batch": 4,
-      "id": "engineering/engineering-minimal-change-engineer.md",
-      "name": "Minimal Change Engineer",
-      "category": "Engineering"
-    },
-    {
-      "batch": 4,
-      "id": "engineering/engineering-orgscript-engineer.md",
-      "name": "OrgScript Engineer",
-      "category": "Engineering"
-    },
-    {
-      "batch": 4,
-      "id": "engineering/engineering-prompt-engineer.md",
-      "name": "Prompt Engineer",
-      "category": "Engineering"
-    },
-    {
-      "batch": 4,
-      "id": "engineering/engineering-multi-agent-systems-architect.md",
-      "name": "Multi-Agent Systems Architect",
-      "category": "Engineering"
-    },
     {
       "batch": 5,
       "id": "engineering/engineering-drupal-shopping-cart.md",

@@ -182,82 +182,82 @@
     "engineering/engineering-data-engineer.md": {
       "name": "Data Engineer",
       "category": "Engineering",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "data-engineer.svg",
+      "color": "#557EC3",
+      "accessory": "Data lake, connected ETL pipes and database cylinders",
+      "status": "ready"
     },
     "engineering/engineering-feishu-integration-developer.md": {
       "name": "Feishu Integration Developer",
       "category": "Engineering",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "feishu-integration-developer.svg",
+      "color": "#4BB5E7",
+      "accessory": "Feishu-style wing and connected collaboration workflow",
+      "status": "ready"
     },
     "engineering/engineering-cms-developer.md": {
       "name": "CMS Developer",
       "category": "Engineering",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "cms-developer.svg",
+      "color": "#A082D1",
+      "accessory": "Content editor, modular web layout and plugin puzzle",
+      "status": "ready"
     },
     "engineering/engineering-email-intelligence-engineer.md": {
       "name": "Email Intelligence Engineer",
       "category": "Engineering",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "email-intelligence-engineer.svg",
+      "color": "#E6A94B",
+      "accessory": "Envelope, extraction funnel and structured data rows",
+      "status": "ready"
     },
     "engineering/engineering-voice-ai-integration-engineer.md": {
       "name": "Voice AI Integration Engineer",
       "category": "Engineering",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "voice-ai-integration-engineer.svg",
+      "color": "#29B8D4",
+      "accessory": "Studio microphone, waveform and transcript panel",
+      "status": "ready"
     },
     "engineering/engineering-it-service-manager.md": {
       "name": "IT Service Manager",
       "category": "Engineering",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "it-service-manager.svg",
+      "color": "#496180",
+      "accessory": "Service manager tie, SLA ticket queue and service status panel",
+      "status": "ready"
     },
     "engineering/engineering-minimal-change-engineer.md": {
       "name": "Minimal Change Engineer",
       "category": "Engineering",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "minimal-change-engineer.svg",
+      "color": "#B4CE59",
+      "accessory": "Precision pencil and small isolated code diff",
+      "status": "ready"
     },
     "engineering/engineering-orgscript-engineer.md": {
       "name": "OrgScript Engineer",
       "category": "Engineering",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "orgscript-engineer.svg",
+      "color": "#C97398",
+      "accessory": "Script document and abstract syntax tree validation",
+      "status": "ready"
     },
     "engineering/engineering-prompt-engineer.md": {
       "name": "Prompt Engineer",
       "category": "Engineering",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "prompt-engineer.svg",
+      "color": "#9871E8",
+      "accessory": "Prompt speech bubble, instruction sliders and sparkle wand",
+      "status": "ready"
     },
     "engineering/engineering-multi-agent-systems-architect.md": {
       "name": "Multi-Agent Systems Architect",
       "category": "Engineering",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "multi-agent-systems-architect.svg",
+      "color": "#459F9C",
+      "accessory": "Orchestrator hub, miniature agent nodes and trust shield",
+      "status": "ready"
     },
     "engineering/engineering-drupal-shopping-cart.md": {
       "name": "Drupal Shopping Cart Engineer",
