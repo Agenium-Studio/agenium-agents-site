@@ -1262,58 +1262,58 @@
     "security/security-threat-intelligence-analyst.md": {
       "name": "Threat Intelligence Analyst",
       "category": "Security",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "threat-intelligence-analyst.svg",
+      "color": "#7A8DA5",
+      "accessory": "Threat intelligence radar, campaign relationship map and observation lens",
+      "status": "ready"
     },
     "security/security-threat-detection-engineer.md": {
       "name": "Threat Detection Engineer",
       "category": "Security",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "threat-detection-engineer.svg",
+      "color": "#5EA9BE",
+      "accessory": "Security event console, signal waveform and alert beacon",
+      "status": "ready"
     },
     "security/security-senior-secops.md": {
       "name": "Senior SecOps Engineer",
       "category": "Security",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "senior-secops.svg",
+      "color": "#829B84",
+      "accessory": "Secure operations control board, shield and maintenance gear",
+      "status": "ready"
     },
     "security/security-compliance-auditor.md": {
       "name": "Compliance Auditor",
       "category": "Security",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "compliance-auditor.svg",
+      "color": "#B89D68",
+      "accessory": "Compliance checklist, standards binder and certification ribbon",
+      "status": "ready"
     },
     "security/security-blockchain-security-auditor.md": {
       "name": "Blockchain Security Auditor",
       "category": "Security",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "blockchain-security-auditor.svg",
+      "color": "#8F83BC",
+      "accessory": "Linked block ledger, smart-contract audit and validation lock",
+      "status": "ready"
     },
     "security/security-ai-generated-code-auditor.md": {
       "name": "AI-Generated Code Security Auditor",
       "category": "Security",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "ai-generated-code-auditor.svg",
+      "color": "#B58BB2",
+      "accessory": "AI code review console, inspection lens and verified sparkle",
+      "status": "ready"
     },
     "security/security-secrets-credential-engineer.md": {
       "name": "Secrets & Credential Hygiene Engineer",
       "category": "Security",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "secrets-credential-engineer.svg",
+      "color": "#6B9AAB",
+      "accessory": "Credential vault, key rotation cycle and protected secret tokens",
+      "status": "ready"
     },
     "support/support-support-responder.md": {
       "name": "Support Responder",
@@ -1326,26 +1326,26 @@
     "support/support-analytics-reporter.md": {
       "name": "Analytics Reporter",
       "category": "Support",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "analytics-reporter.svg",
+      "color": "#77A7CE",
+      "accessory": "Reporting dashboard, trend chart and insight magnifier",
+      "status": "ready"
     },
     "support/support-finance-tracker.md": {
       "name": "Finance Tracker",
       "category": "Support",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "finance-tracker.svg",
+      "color": "#A5AD73",
+      "accessory": "Budget ledger, spending categories and coin stack",
+      "status": "ready"
     },
     "support/support-infrastructure-maintainer.md": {
       "name": "Infrastructure Maintainer",
       "category": "Support",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "infrastructure-maintainer.svg",
+      "color": "#6E879B",
+      "accessory": "Server rack, maintenance wrench and uptime heartbeat",
+      "status": "ready"
     },
     "support/support-legal-compliance-checker.md": {
       "name": "Legal Compliance Checker",

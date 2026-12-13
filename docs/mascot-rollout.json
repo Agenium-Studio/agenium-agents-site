@@ -1,70 +1,10 @@
 {
   "total": 284,
-  "completed": 160,
-  "remaining": 124,
+  "completed": 170,
+  "remaining": 114,
   "style": "Agenium Dots — lightweight vector mascots",
   "batchSize": 10,
   "pending": [
-    {
-      "batch": 17,
-      "id": "security/security-threat-intelligence-analyst.md",
-      "name": "Threat Intelligence Analyst",
-      "category": "Security"
-    },
-    {
-      "batch": 17,
-      "id": "security/security-threat-detection-engineer.md",
-      "name": "Threat Detection Engineer",
-      "category": "Security"
-    },
-    {
-      "batch": 17,
-      "id": "security/security-senior-secops.md",
-      "name": "Senior SecOps Engineer",
-      "category": "Security"
-    },
-    {
-      "batch": 17,
-      "id": "security/security-compliance-auditor.md",
-      "name": "Compliance Auditor",
-      "category": "Security"
-    },
-    {
-      "batch": 17,
-      "id": "security/security-blockchain-security-auditor.md",
-      "name": "Blockchain Security Auditor",
-      "category": "Security"
-    },
-    {
-      "batch": 17,
-      "id": "security/security-ai-generated-code-auditor.md",
-      "name": "AI-Generated Code Security Auditor",
-      "category": "Security"
-    },
-    {
-      "batch": 17,
-      "id": "security/security-secrets-credential-engineer.md",
-      "name": "Secrets & Credential Hygiene Engineer",
-      "category": "Security"
-    },
-    {
-      "batch": 17,
-      "id": "support/support-analytics-reporter.md",
-      "name": "Analytics Reporter",
-      "category": "Support"
-    },
-    {
-      "batch": 17,
-      "id": "support/support-finance-tracker.md",
-      "name": "Finance Tracker",
-      "category": "Support"
-    },
-    {
-      "batch": 17,
-      "id": "support/support-infrastructure-maintainer.md",
-      "name": "Infrastructure Maintainer",
-      "category": "Support"
-    },
     {
       "batch": 18,
       "id": "support/support-executive-summary-generator.md",
