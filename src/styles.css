@@ -1,7 +1,7 @@
-/* Sweet — palette reference: https://dribbble.com/shots/9450523-Sweet */
-:root{color-scheme:light;--bg:#EEEEEF;--paper:#F5F4F7;--surface:#FFFFFF;--ink:#1D2D35;--muted:#53616E;--line:#D0CED8;--soft:#E1EDF6;--accent:#225C92;--violet:#C44DAD;--on:#FFFFFF;--hero:#EEEEEF;--nav:#EEEEEFed;--shadow:0 24px 70px #225C921f;--g1:#F4D8EC;--g2:#D4F3FB;--g3:#FDE2B8;--glow1:#C44DAD40;--glow2:#18C0EE77;--drift1:#18C0EE36;--drift2:#F99D1540;--mark1:#225C92;--mark2:#1D2D35;--bannerInk:#1D2D35;--bannerMuted:#374D5C;--swatch1:#225C92;--swatch2:#18C0EE;--swatch3:#C44DAD;--artshadow:#225C9240}
-:root[data-theme=dark]{color-scheme:dark;--bg:#1D2D35;--paper:#233640;--surface:#293E49;--ink:#EEEEEF;--muted:#B5B3C2;--line:#52646F;--soft:#214452;--accent:#18C0EE;--violet:#E28BCC;--on:#1D2D35;--hero:#263F53;--nav:#1D2D35ed;--shadow:0 24px 70px #101a2066;--g1:#482E48;--g2:#22465D;--g3:#493B29;--glow1:#C44DAD30;--glow2:#18C0EE33;--drift1:#18C0EE20;--drift2:#F99D1526;--mark1:#225C92;--mark2:#1D2D35;--bannerInk:#EEEEEF;--bannerMuted:#E1DFE8;--swatch1:#225C92;--swatch2:#18C0EE;--swatch3:#C44DAD;--artshadow:#101a2080}
-@media(prefers-color-scheme:dark){:root[data-theme=system]{color-scheme:dark;--bg:#1D2D35;--paper:#233640;--surface:#293E49;--ink:#EEEEEF;--muted:#B5B3C2;--line:#52646F;--soft:#214452;--accent:#18C0EE;--violet:#E28BCC;--on:#1D2D35;--hero:#263F53;--nav:#1D2D35ed;--shadow:0 24px 70px #101a2066;--g1:#482E48;--g2:#22465D;--g3:#493B29;--glow1:#C44DAD30;--glow2:#18C0EE33;--drift1:#18C0EE20;--drift2:#F99D1526;--mark1:#225C92;--mark2:#1D2D35;--bannerInk:#EEEEEF;--bannerMuted:#E1DFE8;--swatch1:#225C92;--swatch2:#18C0EE;--swatch3:#C44DAD;--artshadow:#101a2080}}
+/* Sweet — exact RGB swatches from the supplied Sweet.io.aco (7 colors). */
+:root{color-scheme:light;--bg:#FEFDFE;--paper:#F1D6E9;--surface:#FEFDFE;--ink:#281C2B;--muted:#594653;--line:#D5B9CC;--soft:#F1D6E9;--accent:#9A245E;--violet:#7E91E6;--on:#FEFDFE;--hero:#F1D6E9;--nav:#FEFDFEed;--shadow:0 24px 70px #FE61A829;--g1:#F1D6E9;--g2:#F79270;--g3:#54DDF6;--glow1:#FE61A880;--glow2:#54DDF699;--drift1:#7E91E666;--drift2:#A6B17C66;--mark1:#FE61A8;--mark2:#7E91E6;--bannerInk:#281C2B;--bannerMuted:#493442;--swatch1:#FE61A8;--swatch2:#54DDF6;--swatch3:#7E91E6;--artshadow:#7E91E640;--sweet-white:#FEFDFE;--sweet-pink:#FE61A8;--sweet-blush:#F1D6E9;--sweet-peach:#F79270;--sweet-cyan:#54DDF6;--sweet-periwinkle:#7E91E6;--sweet-sage:#A6B17C}
+:root[data-theme=dark]{color-scheme:dark;--bg:#241D2B;--paper:#302637;--surface:#382D40;--ink:#FEFDFE;--muted:#D8C6D5;--line:#675467;--soft:#3A293A;--accent:#FE61A8;--violet:#7E91E6;--on:#281C2B;--hero:#392A43;--nav:#241D2Bed;--shadow:0 24px 70px #160e2066;--g1:#493047;--g2:#47352D;--g3:#233E49;--glow1:#FE61A83D;--glow2:#54DDF633;--drift1:#7E91E644;--drift2:#A6B17C33;--mark1:#FE61A8;--mark2:#7E91E6;--bannerInk:#FEFDFE;--bannerMuted:#F1D6E9;--swatch1:#FE61A8;--swatch2:#54DDF6;--swatch3:#7E91E6;--artshadow:#160e2080}
+@media(prefers-color-scheme:dark){:root[data-theme=system]{color-scheme:dark;--bg:#241D2B;--paper:#302637;--surface:#382D40;--ink:#FEFDFE;--muted:#D8C6D5;--line:#675467;--soft:#3A293A;--accent:#FE61A8;--violet:#7E91E6;--on:#281C2B;--hero:#392A43;--nav:#241D2Bed;--shadow:0 24px 70px #160e2066;--g1:#493047;--g2:#47352D;--g3:#233E49;--glow1:#FE61A83D;--glow2:#54DDF633;--drift1:#7E91E644;--drift2:#A6B17C33;--mark1:#FE61A8;--mark2:#7E91E6;--bannerInk:#FEFDFE;--bannerMuted:#F1D6E9;--swatch1:#FE61A8;--swatch2:#54DDF6;--swatch3:#7E91E6;--artshadow:#160e2080}}
 :root[data-palette=graphite]{color-scheme:light;--bg:#ffffff;--paper:#f5f5f6;--surface:#ffffff;--ink:#18181b;--muted:#595b64;--line:#dedfe3;--soft:#e9eaed;--accent:#41434b;--violet:#747781;--on:#ffffff;--hero:#e4e4e7;--nav:#ffffffde;--shadow:0 24px 70px #20212420;--g1:#f0f0f2;--g2:#d4d5d9;--g3:#989ba5;--glow1:#ffffffb0;--glow2:#73778488;--drift1:#ffffff90;--drift2:#adb0b980;--mark1:#777b87;--mark2:#25262b;--bannerInk:#18181b;--bannerMuted:#35363e;--swatch1:#24252a;--swatch2:#8c8c96;--swatch3:#e4e4e7;--artshadow:#25262b35}
 :root[data-palette=graphite][data-theme=dark]{color-scheme:dark;--bg:#111113;--paper:#19191c;--surface:#222226;--ink:#f5f5f6;--muted:#b5b7bf;--line:#393a40;--soft:#303138;--accent:#d3d5dc;--violet:#9da0ac;--on:#111113;--hero:#25262d;--nav:#111113e8;--shadow:0 24px 70px #0008;--g1:#25262a;--g2:#383a42;--g3:#535763;--glow1:#8f919c44;--glow2:#03040799;--drift1:#a1a4af30;--drift2:#dddde220;--mark1:#777b87;--mark2:#25262b;--bannerInk:#ffffff;--bannerMuted:#e0e0e5;--swatch1:#24252a;--swatch2:#8c8c96;--swatch3:#e4e4e7;--artshadow:#0008}
 @media(prefers-color-scheme:dark){:root[data-palette=graphite][data-theme=system]{color-scheme:dark;--bg:#111113;--paper:#19191c;--surface:#222226;--ink:#f5f5f6;--muted:#b5b7bf;--line:#393a40;--soft:#303138;--accent:#d3d5dc;--violet:#9da0ac;--on:#111113;--hero:#25262d;--nav:#111113e8;--shadow:0 24px 70px #0008;--g1:#25262a;--g2:#383a42;--g3:#535763;--glow1:#8f919c44;--glow2:#03040799;--drift1:#a1a4af30;--drift2:#dddde220;--mark1:#777b87;--mark2:#25262b;--bannerInk:#ffffff;--bannerMuted:#e0e0e5;--swatch1:#24252a;--swatch2:#8c8c96;--swatch3:#e4e4e7;--artshadow:#0008}}
@@ -170,14 +170,15 @@ dialog{max-height:calc(100dvh - 32px);overflow:auto}
 @media(prefers-reduced-motion:reduce){.library-card:hover .agent-mascot-art img{transform:none}.agent-mascot-art img{transition:none}}
 
 
-/* Sweet brand accents: scoped to the default palette; other themes stay unchanged. */
-:root[data-palette=sweet] .primary{background:var(--accent);color:var(--on)}
-:root[data-palette=sweet] .primary:hover{box-shadow:0 8px 24px color-mix(in srgb,var(--accent) 32%,transparent)}
-:root[data-palette=sweet] .theme-picker-dot{background:conic-gradient(#225C92,#18C0EE,#C44DAD,#F99D15,#C84522,#225C92)}
-:root[data-palette=sweet] .winbar i{background:#C84522}
-:root[data-palette=sweet] .winbar i:nth-child(2){background:#F99D15}
-:root[data-palette=sweet] .winbar i:nth-child(3){background:#18C0EE}
-:root[data-palette=sweet] .library-category-dot{background:#C44DAD}
-:root[data-palette=sweet] .eyebrow:before{background:#18C0EE;box-shadow:0 0 12px #18C0EE88}
-:root[data-palette=sweet] dialog::backdrop{background:#1D2D3599}
-:root[data-palette=sweet] .preview-label{color:#1D2D35;background:#EEEEEFed}
+/* Exact Sweet swatches; derived text and dark surfaces maintain readability. */
+:root[data-palette=sweet] .primary{background:var(--sweet-pink);color:#281C2B}
+:root[data-palette=sweet] .primary:hover{box-shadow:0 8px 24px color-mix(in srgb,var(--sweet-pink) 32%,transparent)}
+:root[data-palette=sweet] .mark{color:#281C2B}
+:root[data-palette=sweet] .theme-picker-dot{background:conic-gradient(var(--sweet-pink),var(--sweet-peach),var(--sweet-sage),var(--sweet-cyan),var(--sweet-periwinkle),var(--sweet-blush),var(--sweet-white),var(--sweet-pink))}
+:root[data-palette=sweet] .winbar i{background:var(--sweet-pink)}
+:root[data-palette=sweet] .winbar i:nth-child(2){background:var(--sweet-peach)}
+:root[data-palette=sweet] .winbar i:nth-child(3){background:var(--sweet-sage)}
+:root[data-palette=sweet] .library-category-dot{background:var(--sweet-periwinkle)}
+:root[data-palette=sweet] .eyebrow:before{background:var(--sweet-pink);box-shadow:0 0 12px #FE61A888}
+:root[data-palette=sweet] dialog::backdrop{background:#281C2B99}
+:root[data-palette=sweet] .preview-label{color:#281C2B;background:var(--sweet-white)}
