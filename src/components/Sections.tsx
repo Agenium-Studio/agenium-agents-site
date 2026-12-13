@@ -3,7 +3,7 @@ import type { Theme } from '../hooks/useTheme'
 import type { Palette } from '../data/palettes'
 import { ThemeToggle } from './ThemeToggle'
 
-const navItems=[{id:'platform',label:'Platform'},{id:'agents',label:'Agents'},{id:'workflow',label:'How it works'},{id:'faq',label:'FAQ'}] as const
+const navItems=[{id:'platform',label:'Platform'},{id:'agents',label:'Agents'},{id:'workflow',label:'How it works'},{id:'downloads',label:'Downloads'},{id:'docs',label:'Docs'}] as const
 
 export function Header({theme,onThemeChange,palette,onPaletteChange}:{theme:Theme;onThemeChange:(theme:Theme)=>void;palette:Palette;onPaletteChange:(palette:Palette)=>void}) {
  const [menuOpen,setMenuOpen]=useState(false)
@@ -25,7 +25,7 @@ export function Header({theme,onThemeChange,palette,onPaletteChange}:{theme:Them
     const target=document.getElementById(item.id)
     if(target&&target.getBoundingClientRect().top<=threshold)section=item.id
    }
-   setActive(section)
+   setActive(window.location.hash.startsWith('#docs')?'docs':section)
   }
   const schedule=()=>{if(!frame)frame=requestAnimationFrame(update)}
   update()
