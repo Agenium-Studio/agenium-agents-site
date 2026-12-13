@@ -24,7 +24,7 @@ The first successful build should be followed by committing a generated package-
 
 ## Design and behavior
 
-- System/light/dark settings with persisted preference and live OS theme handling.
+- Independent Aurora, Graphite and Forest palettes with System/light/dark modes (six resolved appearances), persisted preferences, pre-paint restoration and live OS theme handling.
 - Sticky responsive navigation, animated gradients, scroll reveals, and reduced-motion handling.
 - React-powered catalog filters, text search, and illustrative deployment previews. No actual local installations.
 - Original product content; no unverified download links or inherited updater endpoints.

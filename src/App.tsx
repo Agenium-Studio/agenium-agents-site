@@ -7,12 +7,12 @@ import {useTheme} from './hooks/useTheme'
 import {useReveal} from './hooks/useReveal'
 
 export default function App(){
- const {theme,setTheme}=useTheme()
+ const {theme,setTheme,palette,setPalette}=useTheme()
  const [agent,setAgent]=useState<Agent|null>(null)
  useReveal()
  return <>
   <a className="skip" href="#main">Skip to content</a>
-  <Header theme={theme} onThemeChange={setTheme}/>
+  <Header theme={theme} onThemeChange={setTheme} palette={palette} onPaletteChange={setPalette}/>
   <main id="main"><Hero onPreview={()=>setAgent(agents[0])}/><Features/><Catalog onPreview={setAgent}/><Workflow/><Privacy/><FAQ/><Closing/></main>
   <Footer/>
   {agent&&<AgentDialog key={agent.name} agent={agent} onClose={()=>setAgent(null)}/>}

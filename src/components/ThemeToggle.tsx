@@ -1,5 +1,7 @@
 import { useEffect, useId, useRef, useState } from 'react'
 import type { Theme } from '../hooks/useTheme'
+import { palettes, type Palette } from '../data/palettes'
+import type { CSSProperties } from 'react'
 
 const modes = [
   { value: 'light', label: 'Light', icon: 'sun' },
@@ -17,7 +19,7 @@ function ThemeIcon({ name }: { name: IconName }) {
   </svg>
 }
 
-export function ThemeToggle({ theme, onChange }: { theme: Theme; onChange: (value: Theme) => void }) {
+export function ThemeToggle({ theme, onChange, palette, onPaletteChange }: { theme: Theme; onChange: (value: Theme) => void; palette: Palette; onPaletteChange: (value: Palette) => void }) {
   const id = useId()
   const root = useRef<HTMLDivElement>(null)
   const trigger = useRef<HTMLButtonElement>(null)
@@ -26,6 +28,7 @@ export function ThemeToggle({ theme, onChange }: { theme: Theme; onChange: (valu
   const [systemDark, setSystemDark] = useState(() => window.matchMedia('(prefers-color-scheme: dark)').matches)
   const dark = theme === 'dark' || (theme === 'system' && systemDark)
   const current = modes.find(mode => mode.value === theme) ?? modes[2]
+  const currentPalette = palettes.find(item => item.id === palette) ?? palettes[0]
 
   useEffect(() => {
     const media = window.matchMedia('(prefers-color-scheme: dark)')
@@ -59,7 +62,7 @@ export function ThemeToggle({ theme, onChange }: { theme: Theme; onChange: (valu
   return <div className="theme-picker" ref={root} onBlur={event => {
     if (event.relatedTarget instanceof Node && !event.currentTarget.contains(event.relatedTarget)) setOpen(false)
   }}>
-    <button ref={trigger} type="button" className="theme-trigger" aria-label={`Theme settings (${current.label})`} title={`Theme settings (${current.label})`} aria-expanded={open} aria-controls={id} aria-haspopup="dialog" onClick={() => setOpen(value => !value)}>
+    <button ref={trigger} type="button" className="theme-trigger" aria-label={`Theme settings (${currentPalette.name}, ${current.label})`} title={`Theme settings (${currentPalette.name}, ${current.label})`} aria-expanded={open} aria-controls={id} aria-haspopup="dialog" onClick={() => setOpen(value => !value)}>
       <span className="theme-trigger-icon" key={dark ? 'moon' : 'sun'}><ThemeIcon name={dark ? 'moon' : 'sun'}/></span>
       <span className="theme-picker-dot" aria-hidden="true"/>
     </button>
@@ -67,12 +70,21 @@ export function ThemeToggle({ theme, onChange }: { theme: Theme; onChange: (valu
       <div className="theme-panel-heading"><strong>Appearance</strong><span>Make it yours.</span></div>
       <fieldset className="theme-field"><legend>Mode</legend><div className="theme-modes">
         {modes.map(mode => <label key={mode.value} className="theme-mode">
-          <input type="radio" name={id} value={mode.value} checked={theme === mode.value} onChange={() => onChange(mode.value)}/>
+          <input type="radio" name={id + "-mode"} value={mode.value} checked={theme === mode.value} onChange={() => onChange(mode.value)}/>
           <span><ThemeIcon name={mode.icon}/>{mode.label}</span>
         </label>)}
       </div></fieldset>
-      <div className="theme-palette"><span className="theme-palette-swatch" aria-hidden="true"/><span><strong>Agenium</strong><small>Lavender &amp; indigo</small></span><ThemeIcon name="check"/></div>
-      <p className="theme-note">{theme === 'system' ? `Following your device · ${dark ? 'Dark' : 'Light'}` : `${current.label} mode · Saved on this device`}</p>
+      <fieldset className="theme-field theme-palette-field"><legend>Palette</legend><div className="theme-palettes">
+        {palettes.map(item => <label key={item.id} className="theme-palette-option">
+          <input type="radio" name={id + "-palette"} value={item.id} checked={palette === item.id} onChange={() => onPaletteChange(item.id)}/>
+          <span className="theme-palette">
+            <span className="theme-palette-swatch" style={{background: 'conic-gradient(' + [...item.swatches, item.swatches[0]].join(',') + ')'} as CSSProperties} aria-hidden="true"/>
+            <span><strong>{item.name}</strong><small>{item.note}</small></span>
+            <span className="theme-palette-check"><ThemeIcon name="check"/></span>
+          </span>
+        </label>)}
+      </div></fieldset>
+      <p className="theme-note">{theme === 'system' ? `${currentPalette.name} · Following your device (${dark ? 'Dark' : 'Light'})` : `${currentPalette.name} · ${current.label} mode`}</p>
     </div>}
   </div>
 }
