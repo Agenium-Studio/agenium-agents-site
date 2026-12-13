@@ -1,70 +1,10 @@
 {
   "total": 284,
-  "completed": 110,
-  "remaining": 174,
+  "completed": 120,
+  "remaining": 164,
   "style": "Agenium Dots — lightweight vector mascots",
   "batchSize": 10,
   "pending": [
-    {
-      "batch": 12,
-      "id": "marketing/marketing-zhihu-strategist.md",
-      "name": "Zhihu Strategist",
-      "category": "Marketing"
-    },
-    {
-      "batch": 12,
-      "id": "marketing/marketing-baidu-seo-specialist.md",
-      "name": "Baidu SEO Specialist",
-      "category": "Marketing"
-    },
-    {
-      "batch": 12,
-      "id": "marketing/marketing-bilibili-content-strategist.md",
-      "name": "Bilibili Content Strategist",
-      "category": "Marketing"
-    },
-    {
-      "batch": 12,
-      "id": "marketing/marketing-carousel-growth-engine.md",
-      "name": "Carousel Growth Engine",
-      "category": "Marketing"
-    },
-    {
-      "batch": 12,
-      "id": "marketing/marketing-linkedin-content-creator.md",
-      "name": "LinkedIn Content Creator",
-      "category": "Marketing"
-    },
-    {
-      "batch": 12,
-      "id": "marketing/marketing-china-ecommerce-operator.md",
-      "name": "China E-Commerce Operator",
-      "category": "Marketing"
-    },
-    {
-      "batch": 12,
-      "id": "marketing/marketing-kuaishou-strategist.md",
-      "name": "Kuaishou Strategist",
-      "category": "Marketing"
-    },
-    {
-      "batch": 12,
-      "id": "marketing/marketing-seo-specialist.md",
-      "name": "SEO Specialist",
-      "category": "Marketing"
-    },
-    {
-      "batch": 12,
-      "id": "marketing/marketing-book-co-author.md",
-      "name": "Book Co-Author",
-      "category": "Marketing"
-    },
-    {
-      "batch": 12,
-      "id": "marketing/marketing-cross-border-ecommerce.md",
-      "name": "Cross-Border E-Commerce Specialist",
-      "category": "Marketing"
-    },
     {
       "batch": 13,
       "id": "marketing/marketing-douyin-strategist.md",

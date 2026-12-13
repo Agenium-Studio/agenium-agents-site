@@ -846,82 +846,82 @@
     "marketing/marketing-zhihu-strategist.md": {
       "name": "Zhihu Strategist",
       "category": "Marketing",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "zhihu-strategist.svg",
+      "color": "#609FCB",
+      "accessory": "Knowledge Q&A cards, question bubble and open book",
+      "status": "ready"
     },
     "marketing/marketing-baidu-seo-specialist.md": {
       "name": "Baidu SEO Specialist",
       "category": "Marketing",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "baidu-seo-specialist.svg",
+      "color": "#557FC7",
+      "accessory": "Search ranking monitor, indexing checks and paw-inspired search badge",
+      "status": "ready"
     },
     "marketing/marketing-bilibili-content-strategist.md": {
       "name": "Bilibili Content Strategist",
       "category": "Marketing",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "bilibili-content-strategist.svg",
+      "color": "#75BCD9",
+      "accessory": "Video monitor, antennae and flowing audience comments",
+      "status": "ready"
     },
     "marketing/marketing-carousel-growth-engine.md": {
       "name": "Carousel Growth Engine",
       "category": "Marketing",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "carousel-growth-engine.svg",
+      "color": "#E2A16F",
+      "accessory": "Stacked carousel slides, swipe arrow and automated growth chart",
+      "status": "ready"
     },
     "marketing/marketing-linkedin-content-creator.md": {
       "name": "LinkedIn Content Creator",
       "category": "Marketing",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "linkedin-content-creator.svg",
+      "color": "#648EBA",
+      "accessory": "Professional post editor, profile badge and thought-leadership pen",
+      "status": "ready"
     },
     "marketing/marketing-china-ecommerce-operator.md": {
       "name": "China E-Commerce Operator",
       "category": "Marketing",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "china-ecommerce-operator.svg",
+      "color": "#D78B64",
+      "accessory": "Live-commerce storefront, shopping bag and order dashboard",
+      "status": "ready"
     },
     "marketing/marketing-kuaishou-strategist.md": {
       "name": "Kuaishou Strategist",
       "category": "Marketing",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "kuaishou-strategist.svg",
+      "color": "#E5A05C",
+      "accessory": "Short-video camera, creator audience and engagement sparks",
+      "status": "ready"
     },
     "marketing/marketing-seo-specialist.md": {
       "name": "SEO Specialist",
       "category": "Marketing",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "seo-specialist.svg",
+      "color": "#82B5A1",
+      "accessory": "Technical search audit, magnifier and upward ranking indicator",
+      "status": "ready"
     },
     "marketing/marketing-book-co-author.md": {
       "name": "Book Co-Author",
       "category": "Marketing",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "book-co-author.svg",
+      "color": "#AA86A0",
+      "accessory": "Open manuscript, writing quill and publishing bookmark",
+      "status": "ready"
     },
     "marketing/marketing-cross-border-ecommerce.md": {
       "name": "Cross-Border E-Commerce Specialist",
       "category": "Marketing",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "cross-border-ecommerce.svg",
+      "color": "#70A9B2",
+      "accessory": "Global shipping globe, fulfillment parcel and international route",
+      "status": "ready"
     },
     "marketing/marketing-douyin-strategist.md": {
       "name": "Douyin Strategist",
