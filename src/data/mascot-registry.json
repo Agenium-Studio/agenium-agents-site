@@ -342,82 +342,82 @@
     "engineering/engineering-realtime-collaboration-engineer.md": {
       "name": "Realtime Collaboration Engineer",
       "category": "Engineering",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "realtime-collaboration-engineer.svg",
+      "color": "#56B8A3",
+      "accessory": "Shared editor, live cursors and presence",
+      "status": "ready"
     },
     "engineering/engineering-desktop-app-engineer.md": {
       "name": "Desktop App Engineer",
       "category": "Engineering",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "desktop-app-engineer.svg",
+      "color": "#7187C9",
+      "accessory": "Desktop monitor and overlapping application windows",
+      "status": "ready"
     },
     "engineering/engineering-mobile-release-engineer.md": {
       "name": "Mobile Release Engineer",
       "category": "Engineering",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "mobile-release-engineer.svg",
+      "color": "#F28E69",
+      "accessory": "Release smartphone, rocket and deployment check",
+      "status": "ready"
     },
     "engineering/engineering-video-streaming-engineer.md": {
       "name": "Video Streaming Engineer",
       "category": "Engineering",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "video-streaming-engineer.svg",
+      "color": "#C46FBD",
+      "accessory": "Video player, play button and transcoding streams",
+      "status": "ready"
     },
     "engineering/engineering-finops-engineer.md": {
       "name": "FinOps Engineer",
       "category": "Engineering",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "finops-engineer.svg",
+      "color": "#A9B952",
+      "accessory": "Cloud budget, falling cost bars and coin",
+      "status": "ready"
     },
     "engineering/engineering-webassembly-engineer.md": {
       "name": "WebAssembly Engineer",
       "category": "Engineering",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "webassembly-engineer.svg",
+      "color": "#8C70DC",
+      "accessory": "Wasm module, sandbox boundary and execution lightning",
+      "status": "ready"
     },
     "engineering/engineering-api-platform-engineer.md": {
       "name": "API Platform Engineer",
       "category": "Engineering",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "api-platform-engineer.svg",
+      "color": "#3CA5B0",
+      "accessory": "API gateway, routes and request-response arrows",
+      "status": "ready"
     },
     "engineering/engineering-database-reliability-engineer.md": {
       "name": "Database Reliability Engineer",
       "category": "Engineering",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "database-reliability-engineer.svg",
+      "color": "#5277A1",
+      "accessory": "Replicated databases, failover links and health shield",
+      "status": "ready"
     },
     "engineering/engineering-developer-tooling-engineer.md": {
       "name": "Developer Tooling Engineer",
       "category": "Engineering",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "developer-tooling-engineer.svg",
+      "color": "#D48B58",
+      "accessory": "Terminal CLI, toolbox and wrench",
+      "status": "ready"
     },
     "engineering/engineering-iot-fleet-engineer.md": {
       "name": "IoT Fleet Engineer",
       "category": "Engineering",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "iot-fleet-engineer.svg",
+      "color": "#629B76",
+      "accessory": "Connected edge devices, sensor antenna and telemetry",
+      "status": "ready"
     },
     "engineering/engineering-rag-pipeline-engineer.md": {
       "name": "RAG Pipeline Engineer",

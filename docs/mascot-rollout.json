@@ -1,70 +1,10 @@
 {
   "total": 284,
-  "completed": 50,
-  "remaining": 234,
+  "completed": 60,
+  "remaining": 224,
   "style": "Agenium Dots — lightweight vector mascots",
   "batchSize": 10,
   "pending": [
-    {
-      "batch": 6,
-      "id": "engineering/engineering-realtime-collaboration-engineer.md",
-      "name": "Realtime Collaboration Engineer",
-      "category": "Engineering"
-    },
-    {
-      "batch": 6,
-      "id": "engineering/engineering-desktop-app-engineer.md",
-      "name": "Desktop App Engineer",
-      "category": "Engineering"
-    },
-    {
-      "batch": 6,
-      "id": "engineering/engineering-mobile-release-engineer.md",
-      "name": "Mobile Release Engineer",
-      "category": "Engineering"
-    },
-    {
-      "batch": 6,
-      "id": "engineering/engineering-video-streaming-engineer.md",
-      "name": "Video Streaming Engineer",
-      "category": "Engineering"
-    },
-    {
-      "batch": 6,
-      "id": "engineering/engineering-finops-engineer.md",
-      "name": "FinOps Engineer",
-      "category": "Engineering"
-    },
-    {
-      "batch": 6,
-      "id": "engineering/engineering-webassembly-engineer.md",
-      "name": "WebAssembly Engineer",
-      "category": "Engineering"
-    },
-    {
-      "batch": 6,
-      "id": "engineering/engineering-api-platform-engineer.md",
-      "name": "API Platform Engineer",
-      "category": "Engineering"
-    },
-    {
-      "batch": 6,
-      "id": "engineering/engineering-database-reliability-engineer.md",
-      "name": "Database Reliability Engineer",
-      "category": "Engineering"
-    },
-    {
-      "batch": 6,
-      "id": "engineering/engineering-developer-tooling-engineer.md",
-      "name": "Developer Tooling Engineer",
-      "category": "Engineering"
-    },
-    {
-      "batch": 6,
-      "id": "engineering/engineering-iot-fleet-engineer.md",
-      "name": "IoT Fleet Engineer",
-      "category": "Engineering"
-    },
     {
       "batch": 7,
       "id": "engineering/engineering-rag-pipeline-engineer.md",
