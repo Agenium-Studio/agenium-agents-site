@@ -48,8 +48,13 @@ export function Catalog({ onPreview }: { onPreview: (agent: Agent) => void }) {
    </aside>
    <div className="library-results">
     <div className="library-results-head"><div><h3>{activeDivision?.name??'All agents'}</h3><p role="status">{filtered.length?('Showing '+(offset+1)+'–'+(offset+visible.length)+' of '+filtered.length+' agents'):'No matching agents'}</p></div><span className="chip">Full catalog</span></div>
-    {visible.length>0?<div className="agents library-grid" aria-label="Agent profiles">{visible.map(agent=><button key={agent.id} className="agent-card library-card" onClick={()=>onPreview(agent)}>
-     <AgentMascot agentId={agent.id}/><div className="library-card-top"><span className="avatar" aria-hidden="true">{agent.icon}</span><span className="chip">{agent.category}</span></div><h3>{agent.name}</h3><p>{agent.summary}</p>{agent.subgroup&&<small className="library-subgroup">{agent.subgroup}</small>}<span className="library-card-link">View profile <span aria-hidden="true">↗</span></span>
+    {visible.length>0?<div className="agents library-grid" aria-label="Agent profiles">{visible.map(agent=><button type="button" key={agent.id} className="agent-card library-card" onClick={()=>onPreview(agent)}>
+     <AgentMascot agentId={agent.id} fallbackIcon={agent.icon} category={agent.category}/>
+     <div className="library-card-body">
+       <div className="library-card-top"><span className="library-category"><span className="library-category-dot" aria-hidden="true"/>{agent.category}</span>{mascotFor(agent.id)&&<span className="library-art-label" aria-hidden="true">✦ Mascot</span>}</div>
+       <h3>{agent.name}</h3><p>{agent.summary}</p>{agent.subgroup&&<small className="library-subgroup">{agent.subgroup}</small>}
+     </div>
+     <div className="library-card-link"><span>View profile</span><span className="library-card-arrow" aria-hidden="true">↗</span></div>
     </button>)}</div>:<div className="library-empty"><h3>No matching profiles</h3><p>Try a different specialty or select another division.</p><button className="button secondary" onClick={reset}>Clear filters</button></div>}
     {pageCount>1&&<nav className="library-pagination" aria-label="Catalog pages"><button className="button secondary small" disabled={currentPage===1} onClick={()=>setPage(currentPage-1)}>← Previous</button><span>Page {currentPage} of {pageCount}</span><button className="button secondary small" disabled={currentPage===pageCount} onClick={()=>setPage(currentPage+1)}>Next →</button></nav>}
    </div>

@@ -124,3 +124,40 @@ dialog{max-height:calc(100dvh - 32px);overflow:auto}
 .library-mascot-count{font-size:11px;font-variant-numeric:tabular-nums}
 @media(max-width:720px){.library-toolbar{flex-wrap:wrap}.library-search{flex-basis:100%}.library-mascot-filter{height:40px}.library-sort select{height:40px}.agent-mascot{height:155px}.agent-mascot-large{height:200px}}
 @media(prefers-reduced-motion:reduce){.library-card:hover .agent-mascot img{transform:none}}
+
+/* Specialist gallery v2 — full-frame artwork, consistent media stage, and layered depth.
+   Explicitly position the replaced image inside its box so grid intrinsic sizing
+   cannot make the image taller than its media track. No cover crop or hover zoom. */
+.library-grid{gap:18px;align-items:stretch}
+.library-grid .library-card{position:relative;display:flex;flex-direction:column;align-items:stretch;isolation:isolate;min-height:0;padding:10px;gap:0;border-radius:22px;border:1px solid color-mix(in srgb,var(--line) 88%,var(--accent) 12%);background:var(--surface);box-shadow:0 1px 2px color-mix(in srgb,var(--ink) 5%,transparent),0 8px 22px -15px color-mix(in srgb,var(--accent) 35%,transparent);transition:transform .28s cubic-bezier(.2,.8,.2,1),box-shadow .28s,border-color .25s,background-color .25s}
+.library-grid .library-card:is(:hover,:focus-visible){transform:translateY(-5px);border-color:color-mix(in srgb,var(--accent) 55%,var(--line));box-shadow:0 4px 10px -5px color-mix(in srgb,var(--ink) 15%,transparent),0 20px 34px -16px color-mix(in srgb,var(--accent) 40%,transparent)}
+.library-grid .library-card:active{transform:translateY(-1px)}
+.agent-mascot{position:relative;display:block;isolation:isolate;flex:none;width:100%;height:auto;aspect-ratio:16/13;min-width:0;min-height:0;overflow:hidden;margin:0;border:1px solid var(--line);border-radius:15px;background:var(--paper)}
+.agent-mascot-art{background:#f9f9fa}
+.agent-mascot img{position:absolute;inset:0;display:block;box-sizing:border-box;width:100%;height:100%;min-width:0;min-height:0;max-width:100%;max-height:100%;padding:6px;object-fit:contain;object-position:center;transform:none;transition:filter .3s ease}
+.library-card:hover .agent-mascot img{transform:none;filter:brightness(1.025)}
+.agent-mascot-large{width:100%;height:auto;aspect-ratio:16/13;max-height: min(320px,42dvh);margin:14px 0 16px}
+.agent-mascot-large img{padding:8px}
+.agent-mascot-placeholder{background:radial-gradient(ellipse at 50% 44%,var(--soft),transparent 70%),linear-gradient(140deg,var(--surface),var(--paper))}
+.agent-mascot-placeholder::before{content:"";position:absolute;inset:0;z-index:-1;background-image:radial-gradient(color-mix(in srgb,var(--accent) 20%,transparent) .8px,transparent .8px);background-size:15px 15px;mask-image:radial-gradient(ellipse,transparent 20%,black 100%);opacity:.65}
+.mascot-placeholder-content{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:7px;padding:12px;color:var(--muted);text-align:center}
+.mascot-orbit{width:clamp(58px,34%,86px);aspect-ratio:1;position:relative;display:grid;place-items:center;border-radius:25%;background:var(--surface);border:1px solid var(--line);box-shadow:0 8px 22px -12px color-mix(in srgb,var(--accent) 55%,transparent);transform:rotate(-5deg);transition:transform .3s cubic-bezier(.2,.8,.2,1)}
+.mascot-orbit::before,.mascot-orbit::after{content:"";position:absolute;inset:-8px;border:1px solid color-mix(in srgb,var(--accent) 20%,transparent);border-radius:30%;pointer-events:none}
+.mascot-orbit::after{inset:-15px;border-style:dashed;opacity:.5}
+.mascot-placeholder-icon{font-size:clamp(26px,3vw,38px);transform:rotate(5deg);line-height:1}
+.library-card:hover .mascot-orbit{transform:rotate(0) translateY(-3px)}
+.mascot-placeholder-label{font-size:11px;font-weight:650;letter-spacing:.025em;color:var(--accent);margin-top:8px}
+.mascot-placeholder-note{font-size:10px;line-height:1.2}
+.library-card-body{display:flex;flex-direction:column;align-items:flex-start;flex:1;gap:0;padding:15px 7px 12px}
+.library-card-top{gap:6px;min-width:0;justify-content:space-between;align-items:center;flex-wrap:wrap}
+.library-category{display:inline-flex;align-items:center;gap:5px;min-width:0;color:var(--accent);font-size:10px;line-height:1.3;font-weight:650;letter-spacing:.035em;text-transform:uppercase}
+.library-category-dot{width:6px;height:6px;flex:none;border-radius:50%;background:var(--accent)}
+.library-art-label{font-size:10px;color:var(--muted);white-space:nowrap}
+.library-grid .library-card h3{font-size:19px;letter-spacing:-.04em;line-height:1.22;margin:10px 0 6px;color:var(--ink)}
+.library-grid .library-card p{font-size:13px;line-height:1.5;overflow-wrap:anywhere;color:var(--muted)}
+.library-grid .library-card .library-subgroup{display:block;margin-top:8px}
+.library-card-link{width:calc(100% - 14px);align-self:center;margin:0 7px 2px;padding:10px 0 0;min-height:42px;border-top:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:10px;color:var(--accent);font-size:12px;font-weight:650}
+.library-card-arrow{display:grid;place-items:center;border-radius:50%;width:30px;height:30px;background:var(--soft);font-size:16px;transition:background .25s,color .25s,transform .25s}
+.library-card:is(:hover,:focus-visible) .library-card-arrow{background:var(--accent);color:var(--on);transform:rotate(10deg)}
+@media(max-width:720px){.library-grid{gap:12px}.library-grid .library-card{border-radius:18px;padding:8px}.agent-mascot,.agent-mascot-large{height:auto}.library-card-body{padding:12px 6px 10px}.library-grid .library-card h3{font-size:18px}}
+@media(prefers-reduced-motion:reduce){.library-grid .library-card,.library-grid .library-card:is(:hover,:focus-visible),.library-card:hover .mascot-orbit,.library-card:is(:hover,:focus-visible) .library-card-arrow{transform:none}.agent-mascot img,.mascot-orbit,.library-card-arrow{transition:none!important}}
