@@ -1,33 +1,8 @@
 {
   "total": 284,
-  "completed": 280,
-  "remaining": 4,
+  "completed": 284,
+  "remaining": 0,
   "style": "Agenium Dots — lightweight vector mascots",
   "batchSize": 10,
-  "pending": [
-    {
-      "batch": 29,
-      "id": "healthcare/healthcare-clinical-evidence-agent.md",
-      "name": "Clinical Evidence Agent",
-      "category": "Healthcare"
-    },
-    {
-      "batch": 29,
-      "id": "healthcare/healthcare-sovereign-health-systems-agent.md",
-      "name": "Sovereign Health Systems Agent",
-      "category": "Healthcare"
-    },
-    {
-      "batch": 29,
-      "id": "healthcare/healthcare-innovation-strategist.md",
-      "name": "Healthcare Innovation Strategist",
-      "category": "Healthcare"
-    },
-    {
-      "batch": 29,
-      "id": "research/research-synthesist.md",
-      "name": "Research Synthesist",
-      "category": "Research"
-    }
-  ]
+  "pending": []
 }

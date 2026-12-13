@@ -2246,34 +2246,34 @@
     "healthcare/healthcare-clinical-evidence-agent.md": {
       "name": "Clinical Evidence Agent",
       "category": "Healthcare",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "clinical-evidence-agent.svg",
+      "color": "#78B9A6",
+      "accessory": "Clinical evidence checklist, verified claims and medical research magnifier",
+      "status": "ready"
     },
     "healthcare/healthcare-sovereign-health-systems-agent.md": {
       "name": "Sovereign Health Systems Agent",
       "category": "Healthcare",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "sovereign-health-systems-agent.svg",
+      "color": "#8DA8D0",
+      "accessory": "Public health network, government health mandate and globe with medical cross",
+      "status": "ready"
     },
     "healthcare/healthcare-innovation-strategist.md": {
       "name": "Healthcare Innovation Strategist",
       "category": "Healthcare",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "healthcare-innovation-strategist.svg",
+      "color": "#D6A0B1",
+      "accessory": "Healthcare innovation roadmap, stakeholder narrative and medical lightbulb",
+      "status": "ready"
     },
     "research/research-synthesist.md": {
       "name": "Research Synthesist",
       "category": "Research",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "research-synthesist.svg",
+      "color": "#A79AC7",
+      "accessory": "Source library, citation network and evidence synthesis book",
+      "status": "ready"
     }
   }
 }
