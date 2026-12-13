@@ -2086,82 +2086,82 @@
     "game-development/roblox-studio/roblox-avatar-creator.md": {
       "name": "Roblox Avatar Creator",
       "category": "Game Development",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "roblox-avatar-creator.svg",
+      "color": "#DC9B92",
+      "accessory": "Block avatar, accessory rigging and customization palette",
+      "status": "ready"
     },
     "academic/academic-anthropologist.md": {
       "name": "Anthropologist",
       "category": "Academic",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "anthropologist.svg",
+      "color": "#BA9679",
+      "accessory": "Field notebook, cultural artifact and kinship diagram",
+      "status": "ready"
     },
     "academic/academic-geographer.md": {
       "name": "Geographer",
       "category": "Academic",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "geographer.svg",
+      "color": "#81B49C",
+      "accessory": "Topographic map, globe and cartographic compass",
+      "status": "ready"
     },
     "academic/academic-historian.md": {
       "name": "Historian",
       "category": "Academic",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "historian.svg",
+      "color": "#C7A38F",
+      "accessory": "Historical timeline, archive scroll and period marker",
+      "status": "ready"
     },
     "academic/academic-narratologist.md": {
       "name": "Narratologist",
       "category": "Academic",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "narratologist.svg",
+      "color": "#AD92C8",
+      "accessory": "Narrative arc, character paths and open storybook",
+      "status": "ready"
     },
     "academic/academic-psychologist.md": {
       "name": "Psychologist",
       "category": "Academic",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "psychologist.svg",
+      "color": "#C99EBE",
+      "accessory": "Cognition map, behavioral patterns and thought bubble",
+      "status": "ready"
     },
     "academic/academic-statistician.md": {
       "name": "Statistician",
       "category": "Academic",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "statistician.svg",
+      "color": "#789BC6",
+      "accessory": "Probability distribution, scatter plot and statistical sampling",
+      "status": "ready"
     },
     "gis/gis-technical-consultant.md": {
       "name": "Technical Consultant",
       "category": "GIS",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "gis-technical-consultant.svg",
+      "color": "#89ABAD",
+      "accessory": "GIS technology roadmap, map layers and consulting compass",
+      "status": "ready"
     },
     "gis/gis-solution-engineer.md": {
       "name": "Solution Engineer",
       "category": "GIS",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "gis-solution-engineer.svg",
+      "color": "#80A6BC",
+      "accessory": "GIS prototype console, layered map and integration connector",
+      "status": "ready"
     },
     "gis/gis-analyst.md": {
       "name": "GIS Analyst",
       "category": "GIS",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "gis-analyst.svg",
+      "color": "#A0B483",
+      "accessory": "Spatial query map, location markers and geographic inspection lens",
+      "status": "ready"
     },
     "gis/gis-spatial-data-engineer.md": {
       "name": "Spatial Data Engineer",

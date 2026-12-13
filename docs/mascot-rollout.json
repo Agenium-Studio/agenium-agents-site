@@ -1,70 +1,10 @@
 {
   "total": 284,
-  "completed": 260,
-  "remaining": 24,
+  "completed": 270,
+  "remaining": 14,
   "style": "Agenium Dots — lightweight vector mascots",
   "batchSize": 10,
   "pending": [
-    {
-      "batch": 27,
-      "id": "game-development/roblox-studio/roblox-avatar-creator.md",
-      "name": "Roblox Avatar Creator",
-      "category": "Game Development"
-    },
-    {
-      "batch": 27,
-      "id": "academic/academic-anthropologist.md",
-      "name": "Anthropologist",
-      "category": "Academic"
-    },
-    {
-      "batch": 27,
-      "id": "academic/academic-geographer.md",
-      "name": "Geographer",
-      "category": "Academic"
-    },
-    {
-      "batch": 27,
-      "id": "academic/academic-historian.md",
-      "name": "Historian",
-      "category": "Academic"
-    },
-    {
-      "batch": 27,
-      "id": "academic/academic-narratologist.md",
-      "name": "Narratologist",
-      "category": "Academic"
-    },
-    {
-      "batch": 27,
-      "id": "academic/academic-psychologist.md",
-      "name": "Psychologist",
-      "category": "Academic"
-    },
-    {
-      "batch": 27,
-      "id": "academic/academic-statistician.md",
-      "name": "Statistician",
-      "category": "Academic"
-    },
-    {
-      "batch": 27,
-      "id": "gis/gis-technical-consultant.md",
-      "name": "Technical Consultant",
-      "category": "GIS"
-    },
-    {
-      "batch": 27,
-      "id": "gis/gis-solution-engineer.md",
-      "name": "Solution Engineer",
-      "category": "GIS"
-    },
-    {
-      "batch": 27,
-      "id": "gis/gis-analyst.md",
-      "name": "GIS Analyst",
-      "category": "GIS"
-    },
     {
       "batch": 28,
       "id": "gis/gis-spatial-data-engineer.md",
