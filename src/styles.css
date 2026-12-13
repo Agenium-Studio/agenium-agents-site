@@ -113,3 +113,14 @@ dialog{max-height:calc(100dvh - 32px);overflow:auto}
 @media(max-width:1050px){.library-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:720px){.library-layout{grid-template-columns:minmax(0,1fr);gap:15px}.library-divisions{display:flex;overflow-x:auto;padding-bottom:6px}.library-division{display:flex;flex:none;width:auto;gap:7px;white-space:nowrap}.library-sidebar{padding:9px}.library-stats>div{padding:12px;flex-direction:column;gap:5px}.library-stats strong{font-size:24px}.library-stats span{font-size:10px}}
 @media(max-width:460px){.library-grid{grid-template-columns:minmax(0,1fr)}.library-toolbar{flex-wrap:wrap}.library-search{flex-basis:100%}.library-sort select{height:38px}.library-card{min-height:156px}}
+
+/* Batch 01 mascots — local optimized WebP artwork, shared by cards and dialogs. */
+.agent-mascot{width:100%;height:168px;display:grid;place-items:center;overflow:hidden;background:#f9f9fa;border:1px solid var(--line);border-radius:12px;margin-bottom:13px;flex:none}
+.agent-mascot img{display:block;width:100%;height:100%;object-fit:contain;transition:transform .35s cubic-bezier(.2,.8,.2,1)}
+.library-card:hover .agent-mascot img{transform:scale(1.045)}
+.agent-mascot-large{height:220px;margin:14px 0 16px}
+.library-mascot-filter{display:flex;align-items:center;justify-content:center;gap:6px;flex:none;white-space:nowrap;background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:12px;padding:0 12px;font-size:13px;transition:color .2s,background .2s,border-color .2s}
+.library-mascot-filter:hover,.library-mascot-filter[aria-pressed=true]{color:var(--accent);border-color:var(--accent);background:var(--soft)}
+.library-mascot-count{font-size:11px;font-variant-numeric:tabular-nums}
+@media(max-width:720px){.library-toolbar{flex-wrap:wrap}.library-search{flex-basis:100%}.library-mascot-filter{height:40px}.library-sort select{height:40px}.agent-mascot{height:155px}.agent-mascot-large{height:200px}}
+@media(prefers-reduced-motion:reduce){.library-card:hover .agent-mascot img{transform:none}}
