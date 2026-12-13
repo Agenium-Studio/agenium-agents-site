@@ -1,4 +1,4 @@
-// Batches 01–02 — approved rounded robot artwork, keyed by canonical source path.
+// Batches 01–03 — approved rounded robot artwork, keyed by canonical source path.
 // Keep this separate from the generated catalog so imports cannot erase artwork assignments.
 export const mascots: Readonly<Record<string,string>> = Object.freeze({
   "support/support-legal-compliance-checker.md": "legal-compliance-checker.webp",
@@ -20,6 +20,16 @@ export const mascots: Readonly<Record<string,string>> = Object.freeze({
   "engineering/engineering-database-optimizer.md": "database-optimizer.webp",
   "engineering/engineering-software-architect.md": "software-architect.webp",
   "engineering/engineering-sre.md": "sre.webp",
-  "engineering/engineering-api-platform-engineer.md": "api-platform-engineer.webp"
+  "engineering/engineering-api-platform-engineer.md": "api-platform-engineer.webp",
+  "engineering/engineering-rapid-prototyper.md": "rapid-prototyper.webp",
+  "engineering/engineering-senior-developer.md": "senior-developer.webp",
+  "engineering/engineering-filament-optimization-specialist.md": "filament-optimization-specialist.webp",
+  "engineering/engineering-autonomous-optimization-architect.md": "autonomous-optimization-architect.webp",
+  "engineering/engineering-embedded-firmware-engineer.md": "embedded-firmware-engineer.webp",
+  "engineering/engineering-incident-response-commander.md": "incident-response-commander.webp",
+  "engineering/engineering-solidity-smart-contract-engineer.md": "solidity-smart-contract-engineer.webp",
+  "engineering/engineering-codebase-onboarding-engineer.md": "codebase-onboarding-engineer.webp",
+  "engineering/engineering-technical-writer.md": "technical-writer.webp",
+  "engineering/engineering-wechat-mini-program-developer.md": "wechat-mini-program-developer.webp"
 })
 export function mascotFor(agentId:string){return mascots[agentId]}

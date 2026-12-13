@@ -1,70 +1,10 @@
 {
   "total": 284,
-  "completed": 20,
-  "remaining": 264,
+  "completed": 30,
+  "remaining": 254,
   "style": "Variant 2 — playful rounded robots; role-specific accessories, distinct accents, no text embedded in the web asset",
   "batchSize": 10,
   "pending": [
-    {
-      "batch": 3,
-      "id": "engineering/engineering-rapid-prototyper.md",
-      "name": "Rapid Prototyper",
-      "category": "Engineering"
-    },
-    {
-      "batch": 3,
-      "id": "engineering/engineering-senior-developer.md",
-      "name": "Senior Developer",
-      "category": "Engineering"
-    },
-    {
-      "batch": 3,
-      "id": "engineering/engineering-filament-optimization-specialist.md",
-      "name": "Filament Optimization Specialist",
-      "category": "Engineering"
-    },
-    {
-      "batch": 3,
-      "id": "engineering/engineering-autonomous-optimization-architect.md",
-      "name": "Autonomous Optimization Architect",
-      "category": "Engineering"
-    },
-    {
-      "batch": 3,
-      "id": "engineering/engineering-embedded-firmware-engineer.md",
-      "name": "Embedded Firmware Engineer",
-      "category": "Engineering"
-    },
-    {
-      "batch": 3,
-      "id": "engineering/engineering-incident-response-commander.md",
-      "name": "Incident Response Commander",
-      "category": "Engineering"
-    },
-    {
-      "batch": 3,
-      "id": "engineering/engineering-solidity-smart-contract-engineer.md",
-      "name": "Solidity Smart Contract Engineer",
-      "category": "Engineering"
-    },
-    {
-      "batch": 3,
-      "id": "engineering/engineering-codebase-onboarding-engineer.md",
-      "name": "Codebase Onboarding Engineer",
-      "category": "Engineering"
-    },
-    {
-      "batch": 3,
-      "id": "engineering/engineering-technical-writer.md",
-      "name": "Technical Writer",
-      "category": "Engineering"
-    },
-    {
-      "batch": 3,
-      "id": "engineering/engineering-wechat-mini-program-developer.md",
-      "name": "WeChat Mini Program Developer",
-      "category": "Engineering"
-    },
     {
       "batch": 4,
       "id": "engineering/engineering-code-reviewer.md",
