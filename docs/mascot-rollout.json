@@ -1,70 +1,10 @@
 {
   "total": 284,
-  "completed": 30,
-  "remaining": 254,
+  "completed": 40,
+  "remaining": 244,
   "style": "Variant 2 — playful rounded robots; role-specific accessories, distinct accents, no text embedded in the web asset",
   "batchSize": 10,
   "pending": [
-    {
-      "batch": 4,
-      "id": "engineering/engineering-code-reviewer.md",
-      "name": "Code Reviewer",
-      "category": "Engineering"
-    },
-    {
-      "batch": 4,
-      "id": "engineering/engineering-git-workflow-master.md",
-      "name": "Git Workflow Master",
-      "category": "Engineering"
-    },
-    {
-      "batch": 4,
-      "id": "engineering/engineering-ai-data-remediation-engineer.md",
-      "name": "AI Data Remediation Engineer",
-      "category": "Engineering"
-    },
-    {
-      "batch": 4,
-      "id": "engineering/engineering-feishu-integration-developer.md",
-      "name": "Feishu Integration Developer",
-      "category": "Engineering"
-    },
-    {
-      "batch": 4,
-      "id": "engineering/engineering-cms-developer.md",
-      "name": "CMS Developer",
-      "category": "Engineering"
-    },
-    {
-      "batch": 4,
-      "id": "engineering/engineering-email-intelligence-engineer.md",
-      "name": "Email Intelligence Engineer",
-      "category": "Engineering"
-    },
-    {
-      "batch": 4,
-      "id": "engineering/engineering-voice-ai-integration-engineer.md",
-      "name": "Voice AI Integration Engineer",
-      "category": "Engineering"
-    },
-    {
-      "batch": 4,
-      "id": "engineering/engineering-it-service-manager.md",
-      "name": "IT Service Manager",
-      "category": "Engineering"
-    },
-    {
-      "batch": 4,
-      "id": "engineering/engineering-minimal-change-engineer.md",
-      "name": "Minimal Change Engineer",
-      "category": "Engineering"
-    },
-    {
-      "batch": 4,
-      "id": "engineering/engineering-orgscript-engineer.md",
-      "name": "OrgScript Engineer",
-      "category": "Engineering"
-    },
     {
       "batch": 5,
       "id": "engineering/engineering-prompt-engineer.md",

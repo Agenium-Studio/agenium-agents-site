@@ -46,3 +46,10 @@ Batch 01 uses ten original, approved Variant 2-style illustrations cropped from 
 Batch 02 adds ten Engineering mascots, bringing coverage to 20/284. See `docs/mascot-rollout.json` for the remaining queue. Each new batch should validate unique canonical IDs, add 320×300 WebP assets, update the mapping and regenerate the queue, run the build and verify deployment. Do not substitute unrelated role artwork or create duplicate profiles.
 
 Batch 03 adds ten unique Engineering mascots (Rapid Prototyper through WeChat Mini Program Developer), bringing coverage to 30/284. The complete text-free artwork uses full silhouettes and optimized WebP assets. The rollout tracker lists the remaining 254 profiles.
+
+
+## Mascot rollout progress
+
+- Completed: 40 / 284 specialists (batches 01–04).
+- Remaining: 244 specialists.
+- Tracking: [mascot rollout](docs/mascot-rollout.json).
