@@ -2006,82 +2006,82 @@
     "game-development/unreal-engine/unreal-systems-engineer.md": {
       "name": "Unreal Systems Engineer",
       "category": "Game Development",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "unreal-systems-engineer.svg",
+      "color": "#7887AD",
+      "accessory": "C++ console, Blueprint graph and engine gear",
+      "status": "ready"
     },
     "game-development/unreal-engine/unreal-technical-artist.md": {
       "name": "Unreal Technical Artist",
       "category": "Game Development",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "unreal-technical-artist.svg",
+      "color": "#B783C5",
+      "accessory": "Niagara particle effects, material graph and faceted crystal",
+      "status": "ready"
     },
     "game-development/unreal-engine/unreal-multiplayer-architect.md": {
       "name": "Unreal Multiplayer Architect",
       "category": "Game Development",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "unreal-multiplayer-architect.svg",
+      "color": "#67A6B7",
+      "accessory": "Replicated actors, dedicated server rack and network connections",
+      "status": "ready"
     },
     "game-development/unreal-engine/unreal-world-builder.md": {
       "name": "Unreal World Builder",
       "category": "Game Development",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "unreal-world-builder.svg",
+      "color": "#93B28C",
+      "accessory": "Partitioned world map, terrain tiles and mountain landscape",
+      "status": "ready"
     },
     "game-development/godot/godot-gameplay-scripter.md": {
       "name": "Godot Gameplay Scripter",
       "category": "Game Development",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "godot-gameplay-scripter.svg",
+      "color": "#7EAED4",
+      "accessory": "GDScript editor, signal connections and robot gameplay companion",
+      "status": "ready"
     },
     "game-development/godot/godot-multiplayer-engineer.md": {
       "name": "Godot Multiplayer Engineer",
       "category": "Game Development",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "godot-multiplayer-engineer.svg",
+      "color": "#86B7A3",
+      "accessory": "Peer network, synchronized game state and connected controllers",
+      "status": "ready"
     },
     "game-development/godot/godot-shader-developer.md": {
       "name": "Godot Shader Developer",
       "category": "Game Development",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "godot-shader-developer.svg",
+      "color": "#AA9BD3",
+      "accessory": "VisualShader nodes, gradient material and rendering pipeline",
+      "status": "ready"
     },
     "game-development/blender/blender-addon-engineer.md": {
       "name": "Blender Addon Engineer",
       "category": "Game Development",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "blender-addon-engineer.svg",
+      "color": "#E4A36C",
+      "accessory": "Blender-style 3D viewport, Python addon panel and mesh tools",
+      "status": "ready"
     },
     "game-development/roblox-studio/roblox-systems-scripter.md": {
       "name": "Roblox Systems Scripter",
       "category": "Game Development",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "roblox-systems-scripter.svg",
+      "color": "#9BA7BF",
+      "accessory": "Luau scripting window, block modules and datastore connections",
+      "status": "ready"
     },
     "game-development/roblox-studio/roblox-experience-designer.md": {
       "name": "Roblox Experience Designer",
       "category": "Game Development",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "roblox-experience-designer.svg",
+      "color": "#D0A1A0",
+      "accessory": "Blocky game world, player journey and experience star",
+      "status": "ready"
     },
     "game-development/roblox-studio/roblox-avatar-creator.md": {
       "name": "Roblox Avatar Creator",

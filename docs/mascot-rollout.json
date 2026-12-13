@@ -1,70 +1,10 @@
 {
   "total": 284,
-  "completed": 250,
-  "remaining": 34,
+  "completed": 260,
+  "remaining": 24,
   "style": "Agenium Dots — lightweight vector mascots",
   "batchSize": 10,
   "pending": [
-    {
-      "batch": 26,
-      "id": "game-development/unreal-engine/unreal-systems-engineer.md",
-      "name": "Unreal Systems Engineer",
-      "category": "Game Development"
-    },
-    {
-      "batch": 26,
-      "id": "game-development/unreal-engine/unreal-technical-artist.md",
-      "name": "Unreal Technical Artist",
-      "category": "Game Development"
-    },
-    {
-      "batch": 26,
-      "id": "game-development/unreal-engine/unreal-multiplayer-architect.md",
-      "name": "Unreal Multiplayer Architect",
-      "category": "Game Development"
-    },
-    {
-      "batch": 26,
-      "id": "game-development/unreal-engine/unreal-world-builder.md",
-      "name": "Unreal World Builder",
-      "category": "Game Development"
-    },
-    {
-      "batch": 26,
-      "id": "game-development/godot/godot-gameplay-scripter.md",
-      "name": "Godot Gameplay Scripter",
-      "category": "Game Development"
-    },
-    {
-      "batch": 26,
-      "id": "game-development/godot/godot-multiplayer-engineer.md",
-      "name": "Godot Multiplayer Engineer",
-      "category": "Game Development"
-    },
-    {
-      "batch": 26,
-      "id": "game-development/godot/godot-shader-developer.md",
-      "name": "Godot Shader Developer",
-      "category": "Game Development"
-    },
-    {
-      "batch": 26,
-      "id": "game-development/blender/blender-addon-engineer.md",
-      "name": "Blender Addon Engineer",
-      "category": "Game Development"
-    },
-    {
-      "batch": 26,
-      "id": "game-development/roblox-studio/roblox-systems-scripter.md",
-      "name": "Roblox Systems Scripter",
-      "category": "Game Development"
-    },
-    {
-      "batch": 26,
-      "id": "game-development/roblox-studio/roblox-experience-designer.md",
-      "name": "Roblox Experience Designer",
-      "category": "Game Development"
-    },
     {
       "batch": 27,
       "id": "game-development/roblox-studio/roblox-avatar-creator.md",
