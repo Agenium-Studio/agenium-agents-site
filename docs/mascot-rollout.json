@@ -1,70 +1,10 @@
 {
   "total": 284,
-  "completed": 10,
-  "remaining": 274,
+  "completed": 20,
+  "remaining": 264,
   "style": "Agenium Dots — lightweight vector mascots",
   "batchSize": 10,
   "pending": [
-    {
-      "batch": 2,
-      "id": "engineering/engineering-backend-architect.md",
-      "name": "Backend Architect",
-      "category": "Engineering"
-    },
-    {
-      "batch": 2,
-      "id": "engineering/engineering-mobile-app-builder.md",
-      "name": "Mobile App Builder",
-      "category": "Engineering"
-    },
-    {
-      "batch": 2,
-      "id": "engineering/engineering-devops-automator.md",
-      "name": "DevOps Automator",
-      "category": "Engineering"
-    },
-    {
-      "batch": 2,
-      "id": "engineering/engineering-network-engineer.md",
-      "name": "Network Engineer",
-      "category": "Engineering"
-    },
-    {
-      "batch": 2,
-      "id": "engineering/engineering-rapid-prototyper.md",
-      "name": "Rapid Prototyper",
-      "category": "Engineering"
-    },
-    {
-      "batch": 2,
-      "id": "engineering/engineering-senior-developer.md",
-      "name": "Senior Developer",
-      "category": "Engineering"
-    },
-    {
-      "batch": 2,
-      "id": "engineering/engineering-filament-optimization-specialist.md",
-      "name": "Filament Optimization Specialist",
-      "category": "Engineering"
-    },
-    {
-      "batch": 2,
-      "id": "engineering/engineering-autonomous-optimization-architect.md",
-      "name": "Autonomous Optimization Architect",
-      "category": "Engineering"
-    },
-    {
-      "batch": 2,
-      "id": "engineering/engineering-embedded-firmware-engineer.md",
-      "name": "Embedded Firmware Engineer",
-      "category": "Engineering"
-    },
-    {
-      "batch": 2,
-      "id": "engineering/engineering-incident-response-commander.md",
-      "name": "Incident Response Commander",
-      "category": "Engineering"
-    },
     {
       "batch": 3,
       "id": "engineering/engineering-solidity-smart-contract-engineer.md",

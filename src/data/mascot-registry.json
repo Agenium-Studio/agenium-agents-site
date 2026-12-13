@@ -14,18 +14,18 @@
     "engineering/engineering-backend-architect.md": {
       "name": "Backend Architect",
       "category": "Engineering",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "backend-architect.svg",
+      "color": "#5477DA",
+      "accessory": "Server rack and linked API nodes",
+      "status": "ready"
     },
     "engineering/engineering-mobile-app-builder.md": {
       "name": "Mobile App Builder",
       "category": "Engineering",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "mobile-app-builder.svg",
+      "color": "#FF9354",
+      "accessory": "Smartphone with colorful app tiles",
+      "status": "ready"
     },
     "engineering/engineering-ai-engineer.md": {
       "name": "AI Engineer",
@@ -38,66 +38,66 @@
     "engineering/engineering-devops-automator.md": {
       "name": "DevOps Automator",
       "category": "Engineering",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "devops-automator.svg",
+      "color": "#42B977",
+      "accessory": "CI/CD infinity loop and deployment cloud",
+      "status": "ready"
     },
     "engineering/engineering-network-engineer.md": {
       "name": "Network Engineer",
       "category": "Engineering",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "network-engineer.svg",
+      "color": "#419DCA",
+      "accessory": "Router and network globe",
+      "status": "ready"
     },
     "engineering/engineering-rapid-prototyper.md": {
       "name": "Rapid Prototyper",
       "category": "Engineering",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "rapid-prototyper.svg",
+      "color": "#ED763F",
+      "accessory": "Prototype blocks and stopwatch",
+      "status": "ready"
     },
     "engineering/engineering-senior-developer.md": {
       "name": "Senior Developer",
       "category": "Engineering",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "senior-developer.svg",
+      "color": "#526493",
+      "accessory": "Spectacles and coding laptop",
+      "status": "ready"
     },
     "engineering/engineering-filament-optimization-specialist.md": {
       "name": "Filament Optimization Specialist",
       "category": "Engineering",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "filament-optimization-specialist.svg",
+      "color": "#C1B944",
+      "accessory": "Admin form and optimization gauge",
+      "status": "ready"
     },
     "engineering/engineering-autonomous-optimization-architect.md": {
       "name": "Autonomous Optimization Architect",
       "category": "Engineering",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "autonomous-optimization-architect.svg",
+      "color": "#9466C7",
+      "accessory": "AI routing graph and optimization dial",
+      "status": "ready"
     },
     "engineering/engineering-embedded-firmware-engineer.md": {
       "name": "Embedded Firmware Engineer",
       "category": "Engineering",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "embedded-firmware-engineer.svg",
+      "color": "#289D83",
+      "accessory": "Circuit board and soldering tool",
+      "status": "ready"
     },
     "engineering/engineering-incident-response-commander.md": {
       "name": "Incident Response Commander",
       "category": "Engineering",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "incident-response-commander.svg",
+      "color": "#E95356",
+      "accessory": "Emergency helmet, radio and beacon",
+      "status": "ready"
     },
     "engineering/engineering-solidity-smart-contract-engineer.md": {
       "name": "Solidity Smart Contract Engineer",

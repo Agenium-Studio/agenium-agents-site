@@ -14,9 +14,9 @@ for (const agent of agents) {
  const item = entries[agent.id]
  if (!item || item.name !== agent.name || item.category !== agent.category) throw Error('Missing or mismatched specialist: ' + agent.id)
  if (item.status === 'pending' && item.asset === null) continue
- if (item.status !== 'ready' || !/^[a-z0-9-]+\\.svg$/.test(item.asset) || seen.has(item.asset) || !/^#[0-9a-f]{6}$/i.test(item.color) || colors.has(item.color.toLowerCase()) || !item.accessory) throw Error('Invalid or duplicate mascot: ' + agent.id)
+ if (item.status !== 'ready' || !/^[a-z0-9-]+\.svg$/.test(item.asset) || seen.has(item.asset) || !/^#[0-9a-f]{6}$/i.test(item.color) || colors.has(item.color.toLowerCase()) || !item.accessory) throw Error('Invalid or duplicate mascot: ' + agent.id)
  const svg = read('public/mascots/' + item.asset)
- if (!svg.startsWith('<svg ') || !svg.includes('viewBox="0 0 240 240"') || /<(image|script|foreignObject)\\b|(?:href|src)\\s*=|\\son\\w+\\s*=/i.test(svg) || Buffer.byteLength(svg) > 12000) throw Error('Invalid SVG: ' + item.asset)
+ if (!svg.startsWith('<svg ') || !svg.includes('viewBox="0 0 240 240"') || /<(image|script|foreignObject)\b|(?:href|src)\s*=|\son\w+\s*=/i.test(svg) || Buffer.byteLength(svg) > 12000) throw Error('Invalid SVG: ' + item.asset)
  const hash = createHash('sha256').update(svg).digest('hex')
  if (hashes.has(hash)) throw Error('Duplicate SVG content: ' + item.asset)
  seen.add(item.asset); hashes.add(hash); colors.add(item.color.toLowerCase())
