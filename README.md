@@ -24,7 +24,7 @@ The first successful build should be followed by committing a generated package-
 
 ## Design and behavior
 
-- Independent Sweet (default), Graphite and Forest palettes with System/light/dark modes (six resolved appearances), persisted preferences, pre-paint restoration and live OS theme handling. Legacy Aurora preferences fall back to Sweet; Graphite and Forest selections are preserved. Sweet uses the eight published colors from [Unfold’s Sweet Dribbble shot](https://dribbble.com/shots/9450523-Sweet), with contrast-aware derived surface and text tokens.
+- Independent Sweet (default), Graphite and Forest palettes with System/light/dark modes (six resolved appearances), persisted preferences, pre-paint restoration and live OS theme handling. Legacy Aurora preferences fall back to Sweet; Graphite and Forest selections are preserved. Sweet uses the seven exact RGB swatches supplied in `Sweet.io.aco`: `#FEFDFE`, `#FE61A8`, `#F1D6E9`, `#F79270`, `#54DDF6`, `#7E91E6`, `#A6B17C`. Dark surfaces and foreground colors are derived for readable contrast.
 - Sticky responsive navigation, animated gradients, scroll reveals, and reduced-motion handling.
 - React-powered catalog filters, text search, and illustrative deployment previews. No actual local installations.
 - Original product content; no unverified download links or inherited updater endpoints.
