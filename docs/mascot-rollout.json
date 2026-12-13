@@ -1,70 +1,10 @@
 {
   "total": 284,
-  "completed": 100,
-  "remaining": 184,
+  "completed": 110,
+  "remaining": 174,
   "style": "Agenium Dots — lightweight vector mascots",
   "batchSize": 10,
   "pending": [
-    {
-      "batch": 11,
-      "id": "marketing/marketing-twitter-engager.md",
-      "name": "Twitter Engager",
-      "category": "Marketing"
-    },
-    {
-      "batch": 11,
-      "id": "marketing/marketing-x-twitter-intelligence-analyst.md",
-      "name": "X/Twitter Intelligence Analyst",
-      "category": "Marketing"
-    },
-    {
-      "batch": 11,
-      "id": "marketing/marketing-tiktok-strategist.md",
-      "name": "TikTok Strategist",
-      "category": "Marketing"
-    },
-    {
-      "batch": 11,
-      "id": "marketing/marketing-instagram-curator.md",
-      "name": "Instagram Curator",
-      "category": "Marketing"
-    },
-    {
-      "batch": 11,
-      "id": "marketing/marketing-reddit-community-builder.md",
-      "name": "Reddit Community Builder",
-      "category": "Marketing"
-    },
-    {
-      "batch": 11,
-      "id": "marketing/marketing-developer-community-builder.md",
-      "name": "Developer Community Builder",
-      "category": "Marketing"
-    },
-    {
-      "batch": 11,
-      "id": "marketing/marketing-app-store-optimizer.md",
-      "name": "App Store Optimizer",
-      "category": "Marketing"
-    },
-    {
-      "batch": 11,
-      "id": "marketing/marketing-social-media-strategist.md",
-      "name": "Social Media Strategist",
-      "category": "Marketing"
-    },
-    {
-      "batch": 11,
-      "id": "marketing/marketing-xiaohongshu-specialist.md",
-      "name": "Xiaohongshu Specialist",
-      "category": "Marketing"
-    },
-    {
-      "batch": 11,
-      "id": "marketing/marketing-wechat-official-account.md",
-      "name": "WeChat Official Account Manager",
-      "category": "Marketing"
-    },
     {
       "batch": 12,
       "id": "marketing/marketing-zhihu-strategist.md",

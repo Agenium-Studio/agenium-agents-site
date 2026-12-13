@@ -766,82 +766,82 @@
     "marketing/marketing-twitter-engager.md": {
       "name": "Twitter Engager",
       "category": "Marketing",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "twitter-engager.svg",
+      "color": "#55A9DB",
+      "accessory": "Real-time conversation bubbles, bluebird and engagement pulse",
+      "status": "ready"
     },
     "marketing/marketing-x-twitter-intelligence-analyst.md": {
       "name": "X/Twitter Intelligence Analyst",
       "category": "Marketing",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "x-twitter-intelligence-analyst.svg",
+      "color": "#778799",
+      "accessory": "Social listening radar, trend chart and signal magnifier",
+      "status": "ready"
     },
     "marketing/marketing-tiktok-strategist.md": {
       "name": "TikTok Strategist",
       "category": "Marketing",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "tiktok-strategist.svg",
+      "color": "#A66F9E",
+      "accessory": "Short-video phone, music note and viral growth sparks",
+      "status": "ready"
     },
     "marketing/marketing-instagram-curator.md": {
       "name": "Instagram Curator",
       "category": "Marketing",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "instagram-curator.svg",
+      "color": "#DD8DA0",
+      "accessory": "Photo gallery, camera lens and visual storytelling frame",
+      "status": "ready"
     },
     "marketing/marketing-reddit-community-builder.md": {
       "name": "Reddit Community Builder",
       "category": "Marketing",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "reddit-community-builder.svg",
+      "color": "#E58C58",
+      "accessory": "Community discussion board, friendly antenna and voting arrows",
+      "status": "ready"
     },
     "marketing/marketing-developer-community-builder.md": {
       "name": "Developer Community Builder",
       "category": "Marketing",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "developer-community-builder.svg",
+      "color": "#7799C6",
+      "accessory": "Developer forum, contributor nodes and code conversation",
+      "status": "ready"
     },
     "marketing/marketing-app-store-optimizer.md": {
       "name": "App Store Optimizer",
       "category": "Marketing",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "app-store-optimizer.svg",
+      "color": "#88B388",
+      "accessory": "App listing smartphone, ranking stars and conversion growth arrow",
+      "status": "ready"
     },
     "marketing/marketing-social-media-strategist.md": {
       "name": "Social Media Strategist",
       "category": "Marketing",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "social-media-strategist.svg",
+      "color": "#BA93CD",
+      "accessory": "Cross-channel campaign grid, scheduling clock and connected channels",
+      "status": "ready"
     },
     "marketing/marketing-xiaohongshu-specialist.md": {
       "name": "Xiaohongshu Specialist",
       "category": "Marketing",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "xiaohongshu-specialist.svg",
+      "color": "#DB777C",
+      "accessory": "Little red lifestyle notebook, trend cards and shopping bookmark",
+      "status": "ready"
     },
     "marketing/marketing-wechat-official-account.md": {
       "name": "WeChat Official Account Manager",
       "category": "Marketing",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "wechat-official-account.svg",
+      "color": "#63B69B",
+      "accessory": "Official account article, subscriber messages and publishing badge",
+      "status": "ready"
     },
     "marketing/marketing-zhihu-strategist.md": {
       "name": "Zhihu Strategist",
