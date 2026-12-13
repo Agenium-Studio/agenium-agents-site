@@ -1,5 +1,6 @@
 import {useState} from 'react'
 import {Header,Hero,Features,Workflow,Privacy,FAQ,Closing,Footer} from './components/Sections'
+import {SweetHero,SweetFeatures,SweetWorkflow,SweetPrivacy,SweetFAQ,SweetClosing,SweetFooter} from './components/SweetSections'
 import {Catalog} from './components/Catalog'
 import {AgentDialog} from './components/AgentDialog'
 import {agents,type Agent} from './data/agents'
@@ -13,8 +14,8 @@ export default function App(){
  return <>
   <a className="skip" href="#main">Skip to content</a>
   <Header theme={theme} onThemeChange={setTheme} palette={palette} onPaletteChange={setPalette}/>
-  <main id="main"><Hero onPreview={()=>setAgent(agents.find(agent=>agent.id==='engineering/engineering-frontend-developer.md')??agents[0])}/><Features/><Catalog onPreview={setAgent}/><Workflow/><Privacy/><FAQ/><Closing/></main>
-  <Footer/>
+  <main id="main">{palette==='sweet'?<><SweetHero onPreview={()=>setAgent(agents.find(agent=>agent.id==='engineering/engineering-frontend-developer.md')??agents[0])}/><SweetFeatures/></>:<><Hero onPreview={()=>setAgent(agents.find(agent=>agent.id==='engineering/engineering-frontend-developer.md')??agents[0])}/><Features/></>}<Catalog onPreview={setAgent}/>{palette==='sweet'?<><SweetWorkflow/><SweetPrivacy/><SweetFAQ/><SweetClosing/></>:<><Workflow/><Privacy/><FAQ/><Closing/></>}</main>
+  {palette==='sweet'?<SweetFooter/>:<Footer/>}
   {agent&&<AgentDialog key={agent.id} agent={agent} onClose={()=>setAgent(null)}/>}
  </>
 }
