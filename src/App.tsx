@@ -14,8 +14,8 @@ export default function App(){
  const [hash,setHash]=useState(window.location.hash)
  const docs=hash==='#docs'||hash.startsWith('#docs/')
  useEffect(()=>{const change=()=>setHash(window.location.hash);window.addEventListener('hashchange',change);return()=>window.removeEventListener('hashchange',change)},[])
- useEffect(()=>{if(docs){window.scrollTo(0,0);return}if(hash){const id=hash.slice(1);requestAnimationFrame(()=>document.getElementById(id)?.scrollIntoView())}},[hash,docs])
- useReveal()
+ useEffect(()=>{if(docs){window.scrollTo(0,0);return}if(hash==='#top'||!hash){window.scrollTo(0,0);return}if(hash){const id=hash.slice(1);const frame=requestAnimationFrame(()=>document.getElementById(id)?.scrollIntoView());return()=>cancelAnimationFrame(frame)}},[hash,docs])
+ useReveal(docs)
  return <>
   <a className="skip" href="#main">Skip to content</a>
   <Header theme={theme} onThemeChange={setTheme} palette={palette} onPaletteChange={setPalette}/>
