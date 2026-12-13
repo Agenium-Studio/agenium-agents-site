@@ -4,28 +4,50 @@ on:
     branches: [main]
   push:
     branches: [main]
+  release:
+    types: [published, unpublished, deleted, edited]
+  repository_dispatch:
+    types: [agenium-metadata-updated]
   workflow_dispatch:
 permissions:
   contents: read
 concurrency:
-  group: pages-${{ github.ref }}
+  group: pages-${{ github.event_name == 'pull_request' && github.ref || 'main' }}
   cancel-in-progress: true
 jobs:
   build:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event_name == 'release' && 'main' || github.ref }}
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
       - run: npm install --no-audit --no-fund
+      - run: npm run test:release
+      - name: Synchronize private-source public integration metadata (optional)
+        if: github.event_name != 'pull_request' && (github.ref == 'refs/heads/main' || github.event_name == 'release')
+        env:
+          AGENIUM_METADATA_READ_TOKEN: ${{ secrets.AGENIUM_METADATA_READ_TOKEN }}
+        run: |
+          if [ -z "$AGENIUM_METADATA_READ_TOKEN" ]; then
+            echo "::notice::No private metadata credential configured; using reviewed integration snapshot."
+          else
+            npm run sync:integrations
+          fi
+      - name: Synchronize public release assets
+        if: github.event_name != 'pull_request'
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: npm run sync:releases
       - run: npm run build
       - uses: actions/upload-pages-artifact@v3
-        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+        if: github.event_name != 'pull_request' && (github.ref == 'refs/heads/main' || github.event_name == 'release')
         with:
           path: dist
   deploy:
-    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    if: github.event_name != 'pull_request' && (github.ref == 'refs/heads/main' || github.event_name == 'release')
     needs: build
     runs-on: ubuntu-latest
     permissions:

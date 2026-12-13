@@ -6,9 +6,13 @@
   "scripts": {
     "dev": "vite",
     "check": "tsc --noEmit",
-    "build": "npm run check:mascots && tsc --noEmit && vite build",
+    "build": "npm run check:mascots && npm run check:ecosystem && tsc --noEmit && vite build",
     "preview": "vite preview",
-    "check:mascots": "node scripts/check-mascots.mjs"
+    "check:mascots": "node scripts/check-mascots.mjs",
+    "test:release": "node --test scripts/release-contract.test.mjs",
+    "sync:releases": "node scripts/sync-public-releases.mjs",
+    "sync:integrations": "node scripts/sync-integrations.mjs",
+    "check:ecosystem": "node scripts/check-ecosystem.mjs"
   },
   "dependencies": {
     "react": "19.1.1",
