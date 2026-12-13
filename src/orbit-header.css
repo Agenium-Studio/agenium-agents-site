@@ -47,3 +47,14 @@ html{scroll-padding-top:108px}
 }
 @keyframes orbit-menu-in{from{opacity:0;transform:translateY(-5px)}to{opacity:1;transform:translateY(0)}}
 @media(prefers-reduced-motion:reduce){.orbit-header,.orbit-header *,.orbit-header *:before,.orbit-header *:after{animation:none!important;transition:none!important}.orbit-header .navlinks a:hover,.orbit-header .brand:hover .mark,.orbit-nav-cta:hover span{transform:none}}
+
+/* Shared Studio identity: local assets honor the resolved website theme. */
+.studio-brand-lockup{display:block;width:172px;flex:none;transition:transform .24s ease}
+.studio-brand-lockup img{display:block;width:100%;height:auto}
+.studio-brand-lockup .studio-brand-dark{display:none}
+:root[data-theme=dark] .studio-brand-lockup .studio-brand-light{display:none}
+:root[data-theme=dark] .studio-brand-lockup .studio-brand-dark{display:block}
+@media(prefers-color-scheme:dark){:root[data-theme=system] .studio-brand-lockup .studio-brand-light{display:none}:root[data-theme=system] .studio-brand-lockup .studio-brand-dark{display:block}}
+.orbit-header .brand:hover .studio-brand-lockup{transform:scale(1.035)}
+@media(max-width:650px){.studio-brand-lockup{width:clamp(124px,38vw,166px)}}
+@media(prefers-reduced-motion:reduce){.studio-brand-lockup{transition:none}.orbit-header .brand:hover .studio-brand-lockup{transform:none}}
