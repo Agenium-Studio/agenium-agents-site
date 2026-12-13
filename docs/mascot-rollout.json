@@ -1,70 +1,10 @@
 {
   "total": 284,
-  "completed": 150,
-  "remaining": 134,
+  "completed": 160,
+  "remaining": 124,
   "style": "Agenium Dots — lightweight vector mascots",
   "batchSize": 10,
   "pending": [
-    {
-      "batch": 16,
-      "id": "testing/testing-performance-benchmarker.md",
-      "name": "Performance Benchmarker",
-      "category": "Testing"
-    },
-    {
-      "batch": 16,
-      "id": "testing/testing-api-tester.md",
-      "name": "API Tester",
-      "category": "Testing"
-    },
-    {
-      "batch": 16,
-      "id": "testing/testing-tool-evaluator.md",
-      "name": "Tool Evaluator",
-      "category": "Testing"
-    },
-    {
-      "batch": 16,
-      "id": "testing/testing-workflow-optimizer.md",
-      "name": "Workflow Optimizer",
-      "category": "Testing"
-    },
-    {
-      "batch": 16,
-      "id": "testing/testing-accessibility-auditor.md",
-      "name": "Accessibility Auditor",
-      "category": "Testing"
-    },
-    {
-      "batch": 16,
-      "id": "testing/testing-test-automation-engineer.md",
-      "name": "Test Automation Engineer",
-      "category": "Testing"
-    },
-    {
-      "batch": 16,
-      "id": "security/security-appsec-engineer.md",
-      "name": "Application Security Engineer",
-      "category": "Security"
-    },
-    {
-      "batch": 16,
-      "id": "security/security-penetration-tester.md",
-      "name": "Penetration Tester",
-      "category": "Security"
-    },
-    {
-      "batch": 16,
-      "id": "security/security-cloud-security-architect.md",
-      "name": "Cloud Security Architect",
-      "category": "Security"
-    },
-    {
-      "batch": 16,
-      "id": "security/security-incident-responder.md",
-      "name": "Incident Responder",
-      "category": "Security"
-    },
     {
       "batch": 17,
       "id": "security/security-threat-intelligence-analyst.md",
