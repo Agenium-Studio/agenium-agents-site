@@ -1,70 +1,10 @@
 {
   "total": 284,
-  "completed": 240,
-  "remaining": 44,
+  "completed": 250,
+  "remaining": 34,
   "style": "Agenium Dots — lightweight vector mascots",
   "batchSize": 10,
   "pending": [
-    {
-      "batch": 25,
-      "id": "game-development/game-designer.md",
-      "name": "Game Designer",
-      "category": "Game Development"
-    },
-    {
-      "batch": 25,
-      "id": "game-development/level-designer.md",
-      "name": "Level Designer",
-      "category": "Game Development"
-    },
-    {
-      "batch": 25,
-      "id": "game-development/technical-artist.md",
-      "name": "Technical Artist",
-      "category": "Game Development"
-    },
-    {
-      "batch": 25,
-      "id": "game-development/game-audio-engineer.md",
-      "name": "Game Audio Engineer",
-      "category": "Game Development"
-    },
-    {
-      "batch": 25,
-      "id": "game-development/narrative-designer.md",
-      "name": "Narrative Designer",
-      "category": "Game Development"
-    },
-    {
-      "batch": 25,
-      "id": "game-development/economy-designer.md",
-      "name": "Economy Designer",
-      "category": "Game Development"
-    },
-    {
-      "batch": 25,
-      "id": "game-development/unity/unity-architect.md",
-      "name": "Unity Architect",
-      "category": "Game Development"
-    },
-    {
-      "batch": 25,
-      "id": "game-development/unity/unity-shader-graph-artist.md",
-      "name": "Unity Shader Graph Artist",
-      "category": "Game Development"
-    },
-    {
-      "batch": 25,
-      "id": "game-development/unity/unity-multiplayer-engineer.md",
-      "name": "Unity Multiplayer Engineer",
-      "category": "Game Development"
-    },
-    {
-      "batch": 25,
-      "id": "game-development/unity/unity-editor-tool-developer.md",
-      "name": "Unity Editor Tool Developer",
-      "category": "Game Development"
-    },
     {
       "batch": 26,
       "id": "game-development/unreal-engine/unreal-systems-engineer.md",

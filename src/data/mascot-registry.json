@@ -1926,82 +1926,82 @@
     "game-development/game-designer.md": {
       "name": "Game Designer",
       "category": "Game Development",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "game-designer.svg",
+      "color": "#A886D7",
+      "accessory": "Game controller, gameplay loop and mechanic cards",
+      "status": "ready"
     },
     "game-development/level-designer.md": {
       "name": "Level Designer",
       "category": "Game Development",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "level-designer.svg",
+      "color": "#81AA83",
+      "accessory": "Tile-map blueprint, encounter route and level flag",
+      "status": "ready"
     },
     "game-development/technical-artist.md": {
       "name": "Technical Artist",
       "category": "Game Development",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "technical-artist.svg",
+      "color": "#D497BB",
+      "accessory": "Shader material sphere, VFX sparkles and art-to-engine palette",
+      "status": "ready"
     },
     "game-development/game-audio-engineer.md": {
       "name": "Game Audio Engineer",
       "category": "Game Development",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "game-audio-engineer.svg",
+      "color": "#6F9FBE",
+      "accessory": "Spatial audio headphones, sound mixer and waveforms",
+      "status": "ready"
     },
     "game-development/narrative-designer.md": {
       "name": "Narrative Designer",
       "category": "Game Development",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "narrative-designer.svg",
+      "color": "#C3A3CD",
+      "accessory": "Storybook, branching dialogue tree and quill",
+      "status": "ready"
     },
     "game-development/economy-designer.md": {
       "name": "Economy Designer",
       "category": "Game Development",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "economy-designer.svg",
+      "color": "#C8AE6E",
+      "accessory": "Virtual currency tokens, source-sink flows and balance scales",
+      "status": "ready"
     },
     "game-development/unity/unity-architect.md": {
       "name": "Unity Architect",
       "category": "Game Development",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "unity-architect.svg",
+      "color": "#8C9DB7",
+      "accessory": "Modular Unity architecture, component graph and three-dimensional cube",
+      "status": "ready"
     },
     "game-development/unity/unity-shader-graph-artist.md": {
       "name": "Unity Shader Graph Artist",
       "category": "Game Development",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "unity-shader-graph-artist.svg",
+      "color": "#9F91CF",
+      "accessory": "Shader node graph, material preview sphere and gradient palette",
+      "status": "ready"
     },
     "game-development/unity/unity-multiplayer-engineer.md": {
       "name": "Unity Multiplayer Engineer",
       "category": "Game Development",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "unity-multiplayer-engineer.svg",
+      "color": "#83B7B1",
+      "accessory": "Connected players, authoritative server and synchronized network",
+      "status": "ready"
     },
     "game-development/unity/unity-editor-tool-developer.md": {
       "name": "Unity Editor Tool Developer",
       "category": "Game Development",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "unity-editor-tool-developer.svg",
+      "color": "#C7A18A",
+      "accessory": "Unity editor window, property controls and developer wrench",
+      "status": "ready"
     },
     "game-development/unreal-engine/unreal-systems-engineer.md": {
       "name": "Unreal Systems Engineer",
