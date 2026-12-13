@@ -1,70 +1,10 @@
 {
   "total": 284,
-  "completed": 190,
-  "remaining": 94,
+  "completed": 200,
+  "remaining": 84,
   "style": "Agenium Dots — lightweight vector mascots",
   "batchSize": 10,
   "pending": [
-    {
-      "batch": 20,
-      "id": "specialized/specialized-document-generator.md",
-      "name": "Document Generator",
-      "category": "Specialized"
-    },
-    {
-      "batch": 20,
-      "id": "specialized/automation-governance-architect.md",
-      "name": "Automation Governance Architect",
-      "category": "Specialized"
-    },
-    {
-      "batch": 20,
-      "id": "specialized/corporate-training-designer.md",
-      "name": "Corporate Training Designer",
-      "category": "Specialized"
-    },
-    {
-      "batch": 20,
-      "id": "specialized/personal-growth-mentor.md",
-      "name": "Personal Growth Mentor",
-      "category": "Specialized"
-    },
-    {
-      "batch": 20,
-      "id": "specialized/government-digital-presales-consultant.md",
-      "name": "Government Digital Presales Consultant",
-      "category": "Specialized"
-    },
-    {
-      "batch": 20,
-      "id": "specialized/healthcare-marketing-compliance.md",
-      "name": "Healthcare Marketing Compliance",
-      "category": "Specialized"
-    },
-    {
-      "batch": 20,
-      "id": "specialized/recruitment-specialist.md",
-      "name": "Recruitment Specialist",
-      "category": "Specialized"
-    },
-    {
-      "batch": 20,
-      "id": "specialized/study-abroad-advisor.md",
-      "name": "Study Abroad Advisor",
-      "category": "Specialized"
-    },
-    {
-      "batch": 20,
-      "id": "specialized/supply-chain-strategist.md",
-      "name": "Supply Chain Strategist",
-      "category": "Specialized"
-    },
-    {
-      "batch": 20,
-      "id": "specialized/specialized-workflow-architect.md",
-      "name": "Workflow Architect",
-      "category": "Specialized"
-    },
     {
       "batch": 21,
       "id": "specialized/specialized-salesforce-architect.md",

@@ -1518,82 +1518,82 @@
     "specialized/specialized-document-generator.md": {
       "name": "Document Generator",
       "category": "Specialized",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "document-generator.svg",
+      "color": "#7097CE",
+      "accessory": "Four document formats, generation spark and export tray",
+      "status": "ready"
     },
     "specialized/automation-governance-architect.md": {
       "name": "Automation Governance Architect",
       "category": "Specialized",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "automation-governance-architect.svg",
+      "color": "#829EAD",
+      "accessory": "Governed automation graph, approval gate and audit trail shield",
+      "status": "ready"
     },
     "specialized/corporate-training-designer.md": {
       "name": "Corporate Training Designer",
       "category": "Specialized",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "corporate-training-designer.svg",
+      "color": "#BE9BCF",
+      "accessory": "Training module cards, lesson board and graduation cap",
+      "status": "ready"
     },
     "specialized/personal-growth-mentor.md": {
       "name": "Personal Growth Mentor",
       "category": "Specialized",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "personal-growth-mentor.svg",
+      "color": "#94BA87",
+      "accessory": "Habit tracker, goal ladder and growing seedling",
+      "status": "ready"
     },
     "specialized/government-digital-presales-consultant.md": {
       "name": "Government Digital Presales Consultant",
       "category": "Specialized",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "government-digital-presales-consultant.svg",
+      "color": "#C5A17E",
+      "accessory": "Public-sector institution, digital transformation dashboard and proposal plan",
+      "status": "ready"
     },
     "specialized/healthcare-marketing-compliance.md": {
       "name": "Healthcare Marketing Compliance",
       "category": "Specialized",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "healthcare-marketing-compliance.svg",
+      "color": "#D88F91",
+      "accessory": "Healthcare communications review, medical cross shield and compliance checks",
+      "status": "ready"
     },
     "specialized/recruitment-specialist.md": {
       "name": "Recruitment Specialist",
       "category": "Specialized",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "recruitment-specialist.svg",
+      "color": "#75B3B6",
+      "accessory": "Candidate profiles, hiring funnel and selection magnifier",
+      "status": "ready"
     },
     "specialized/study-abroad-advisor.md": {
       "name": "Study Abroad Advisor",
       "category": "Specialized",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "study-abroad-advisor.svg",
+      "color": "#7D9CCE",
+      "accessory": "International education globe, application folder and travel route",
+      "status": "ready"
     },
     "specialized/supply-chain-strategist.md": {
       "name": "Supply Chain Strategist",
       "category": "Specialized",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "supply-chain-strategist.svg",
+      "color": "#C6AE75",
+      "accessory": "Supply network map, warehouse parcel and logistics truck",
+      "status": "ready"
     },
     "specialized/specialized-workflow-architect.md": {
       "name": "Workflow Architect",
       "category": "Specialized",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "workflow-architect.svg",
+      "color": "#9B8CC1",
+      "accessory": "Workflow blueprint, branching process map and architecture compass",
+      "status": "ready"
     },
     "specialized/specialized-salesforce-architect.md": {
       "name": "Salesforce Architect",
