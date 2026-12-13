@@ -590,98 +590,98 @@
     "design/design-inclusive-visuals-specialist.md": {
       "name": "Inclusive Visuals Specialist",
       "category": "Design",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "inclusive-visuals-specialist.svg",
+      "color": "#BD8D63",
+      "accessory": "Diverse portrait cards, representation heart and inclusive visual frame",
+      "status": "ready"
     },
     "design/design-persona-walkthrough.md": {
       "name": "Persona Walkthrough Specialist",
       "category": "Design",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "persona-walkthrough.svg",
+      "color": "#729BB8",
+      "accessory": "Persona ID card, journey checkpoints and cognitive walkthrough footprints",
+      "status": "ready"
     },
     "design/design-ui-finish-gate-reviewer.md": {
       "name": "UI Finish-Gate Reviewer",
       "category": "Design",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "ui-finish-gate-reviewer.svg",
+      "color": "#A777B7",
+      "accessory": "Polished interface inspection, alignment ruler and approval seal",
+      "status": "ready"
     },
     "paid-media/paid-media-ppc-strategist.md": {
       "name": "PPC Campaign Strategist",
       "category": "Paid Media",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "ppc-strategist.svg",
+      "color": "#E6A25B",
+      "accessory": "Campaign bidding console, target and click pointer",
+      "status": "ready"
     },
     "paid-media/paid-media-search-query-analyst.md": {
       "name": "Search Query Analyst",
       "category": "Paid Media",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "search-query-analyst.svg",
+      "color": "#629CB0",
+      "accessory": "Search term list, intent filter and negative keyword markers",
+      "status": "ready"
     },
     "paid-media/paid-media-auditor.md": {
       "name": "Paid Media Auditor",
       "category": "Paid Media",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "paid-media-auditor.svg",
+      "color": "#859B66",
+      "accessory": "Account audit clipboard, magnifier and scorecard",
+      "status": "ready"
     },
     "paid-media/paid-media-tracking-specialist.md": {
       "name": "Tracking & Measurement Specialist",
       "category": "Paid Media",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "tracking-specialist.svg",
+      "color": "#53AFA7",
+      "accessory": "Conversion event tag, measurement dashboard and tracking path",
+      "status": "ready"
     },
     "paid-media/paid-media-creative-strategist.md": {
       "name": "Ad Creative Strategist",
       "category": "Paid Media",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "creative-strategist.svg",
+      "color": "#D77E9A",
+      "accessory": "Ad creative layout, headline card, image and idea bulb",
+      "status": "ready"
     },
     "paid-media/paid-media-programmatic-buyer.md": {
       "name": "Programmatic & Display Buyer",
       "category": "Paid Media",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "programmatic-buyer.svg",
+      "color": "#777FB7",
+      "accessory": "Ad exchange network, audience segments and display inventory",
+      "status": "ready"
     },
     "paid-media/paid-media-paid-social-strategist.md": {
       "name": "Paid Social Strategist",
       "category": "Paid Media",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "paid-social-strategist.svg",
+      "color": "#6CB899",
+      "accessory": "Social feed smartphone, cross-channel bubbles and engagement heart",
+      "status": "ready"
     },
     "sales/sales-outbound-strategist.md": {
       "name": "Outbound Strategist",
       "category": "Sales",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "outbound-strategist.svg",
+      "color": "#D79C62",
+      "accessory": "Prospecting radar, targeted outreach sequence and paper plane",
+      "status": "ready"
     },
     "sales/sales-discovery-coach.md": {
       "name": "Discovery Coach",
       "category": "Sales",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "discovery-coach.svg",
+      "color": "#7198A8",
+      "accessory": "Question prompts, discovery notebook and listening headset",
+      "status": "ready"
     },
     "sales/sales-deal-strategist.md": {
       "name": "Deal Strategist",
@@ -694,58 +694,58 @@
     "sales/sales-engineer.md": {
       "name": "Sales Engineer",
       "category": "Sales",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "sales-engineer.svg",
+      "color": "#6789AE",
+      "accessory": "Technical demo screen, prototype cube and solution connection",
+      "status": "ready"
     },
     "sales/sales-proposal-strategist.md": {
       "name": "Proposal Strategist",
       "category": "Sales",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "proposal-strategist.svg",
+      "color": "#AF86B9",
+      "accessory": "RFP proposal, fountain pen and win-theme ribbon",
+      "status": "ready"
     },
     "sales/sales-pipeline-analyst.md": {
       "name": "Pipeline Analyst",
       "category": "Sales",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "pipeline-analyst.svg",
+      "color": "#65A98D",
+      "accessory": "Sales funnel, forecast trend and deal velocity gauge",
+      "status": "ready"
     },
     "sales/sales-account-strategist.md": {
       "name": "Account Strategist",
       "category": "Sales",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "account-strategist.svg",
+      "color": "#8E9D5F",
+      "accessory": "Stakeholder map, account expansion arrows and relationship hub",
+      "status": "ready"
     },
     "sales/sales-coach.md": {
       "name": "Sales Coach",
       "category": "Sales",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "sales-coach.svg",
+      "color": "#C68079",
+      "accessory": "Coach whistle, conversation feedback and improvement scoreboard",
+      "status": "ready"
     },
     "specialized/sales-outreach.md": {
       "name": "Sales Outreach",
       "category": "Sales",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "sales-outreach.svg",
+      "color": "#6596CD",
+      "accessory": "Outbound envelope, contact phone and follow-up cadence",
+      "status": "ready"
     },
     "sales/sales-offer-lead-gen-strategist.md": {
       "name": "Offer & Lead Gen Strategist",
       "category": "Sales",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "offer-lead-gen-strategist.svg",
+      "color": "#C5A364",
+      "accessory": "Lead magnet, offer gift box and captured prospect contacts",
+      "status": "ready"
     },
     "marketing/marketing-growth-hacker.md": {
       "name": "Growth Hacker",
@@ -758,10 +758,10 @@
     "marketing/marketing-content-creator.md": {
       "name": "Content Creator",
       "category": "Marketing",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "content-creator.svg",
+      "color": "#D38BAF",
+      "accessory": "Editorial calendar, multimedia content cards and creator pencil",
+      "status": "ready"
     },
     "marketing/marketing-twitter-engager.md": {
       "name": "Twitter Engager",
