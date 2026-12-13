@@ -1,5 +1,19 @@
 # Agenium Studio website
 
+
+## Agenium Studio ecosystem
+
+| Project | Purpose |
+| --- | --- |
+| [Agenium Agent Library](https://github.com/Agenium-Studio/agenium-agents) | Canonical profiles, CLI converter and installer (repository access required) |
+| [Agenium Agents Desktop](https://github.com/Agenium-Studio/agenium-agents-app) | Local-first desktop deployment and reconciliation (repository access required) |
+| [Agenium Studio website](https://github.com/Agenium-Studio/agenium-agents-site) | Public website and documentation source |
+
+[Visit the website](https://agenium-studio.github.io/agenium-agents-site/) · [Documentation](https://agenium-studio.github.io/agenium-agents-site/#docs) · [Installation and downloads](https://agenium-studio.github.io/agenium-agents-site/#downloads)
+
+The product repositories are currently private. Public installers have not been published; authorized collaborators can review [desktop candidate builds](https://github.com/Agenium-Studio/agenium-agents-app/actions/workflows/desktop-candidates.yml). Candidates are unsigned/unnotarized as applicable, temporary, and not production releases.
+
+
 React 19 + TypeScript + Vite product landing page, with the original Codex-inspired visual direction. Componentized sections, typed agent data, theme and motion hooks, accessible deployment-preview dialog, and the complete searchable agent discovery catalog.
 
 ## Development
