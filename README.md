@@ -1,6 +1,6 @@
 # Agenium Studio website
 
-React 19 + TypeScript + Vite product landing page, with the original Codex-inspired visual direction. Componentized sections, typed agent data, theme and motion hooks, accessible deployment-preview dialog, and searchable catalog samples.
+React 19 + TypeScript + Vite product landing page, with the original Codex-inspired visual direction. Componentized sections, typed agent data, theme and motion hooks, accessible deployment-preview dialog, and the complete searchable agent discovery catalog.
 
 ## Development
 
@@ -32,3 +32,9 @@ The first successful build should be followed by committing a generated package-
 ## Verification
 
 Run npm run build and check themes, filter/search, keyboard focus in the dialog, mobile navigation, FAQ, and reduced motion in a browser. Deployment must be confirmed separately.
+
+## Catalog provenance and updates
+
+The website includes the complete **284-profile, 18-division** discovery index from the canonical repository's `README.md` → Browse the library at commit `2d50bd9f2d23e130eeadbde83deb63a674c8686c`. All 284 distinct links were checked against the actual Markdown paths under the canonical `divisions.json` directories. Names, specialties, use cases, display divisions and game-engine subgroups are taken from the source table. The full private Markdown instructions are not copied to the public website. The source links require repository access. The upstream MIT notice is included in `public/catalog-license.txt`.
+
+To update the snapshot, run `node scripts/sync-catalog.mjs /path/to/authorized/agenium-agents-checkout` from the website root. Review the resulting metadata and license changes before committing: this is an explicit export of the Browse the library table only. No private tokens or instruction file bodies are read by the browser or bundled with the site.

@@ -13,8 +13,8 @@ export default function App(){
  return <>
   <a className="skip" href="#main">Skip to content</a>
   <Header theme={theme} onThemeChange={setTheme} palette={palette} onPaletteChange={setPalette}/>
-  <main id="main"><Hero onPreview={()=>setAgent(agents[0])}/><Features/><Catalog onPreview={setAgent}/><Workflow/><Privacy/><FAQ/><Closing/></main>
+  <main id="main"><Hero onPreview={()=>setAgent(agents.find(agent=>agent.id==='engineering/engineering-frontend-developer.md')??agents[0])}/><Features/><Catalog onPreview={setAgent}/><Workflow/><Privacy/><FAQ/><Closing/></main>
   <Footer/>
-  {agent&&<AgentDialog key={agent.name} agent={agent} onClose={()=>setAgent(null)}/>}
+  {agent&&<AgentDialog key={agent.id} agent={agent} onClose={()=>setAgent(null)}/>}
  </>
 }
