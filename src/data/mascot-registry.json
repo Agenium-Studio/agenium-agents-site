@@ -1758,82 +1758,82 @@
     "specialized/medical-billing-coding-specialist.md": {
       "name": "Medical Billing & Coding Specialist",
       "category": "Specialized",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "medical-billing-coding-specialist.svg",
+      "color": "#D99EAE",
+      "accessory": "Medical claim sheet, code classification and healthcare calculator",
+      "status": "ready"
     },
     "specialized/specialized-pricing-analyst.md": {
       "name": "Pricing Analyst",
       "category": "Specialized",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "pricing-analyst.svg",
+      "color": "#78AC94",
+      "accessory": "Price tag, margin comparison and elasticity curve",
+      "status": "ready"
     },
     "specialized/chief-financial-officer.md": {
       "name": "Chief Financial Officer",
       "category": "Specialized",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "chief-financial-officer.svg",
+      "color": "#8396B5",
+      "accessory": "Capital allocation dashboard, formal tie and financial briefcase",
+      "status": "ready"
     },
     "specialized/esg-sustainability-officer.md": {
       "name": "ESG & Sustainability Officer",
       "category": "Specialized",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "esg-sustainability-officer.svg",
+      "color": "#91B779",
+      "accessory": "ESG reporting indicators, earth and leaf emblem",
+      "status": "ready"
     },
     "specialized/data-privacy-officer.md": {
       "name": "Data Privacy Officer",
       "category": "Specialized",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "data-privacy-officer.svg",
+      "color": "#8E9DBD",
+      "accessory": "Privacy policy, consent choices and personal-data lock",
+      "status": "ready"
     },
     "specialized/operations-manager.md": {
       "name": "Operations Manager",
       "category": "Specialized",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "operations-manager.svg",
+      "color": "#CBA78B",
+      "accessory": "Lean operations board, process improvement gear and task indicators",
+      "status": "ready"
     },
     "specialized/ma-integration-manager.md": {
       "name": "M&A Integration Manager",
       "category": "Specialized",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "ma-integration-manager.svg",
+      "color": "#B3A0C3",
+      "accessory": "Merger integration roadmap, joined puzzle pieces and unified milestone",
+      "status": "ready"
     },
     "specialized/organizational-psychologist.md": {
       "name": "Organizational Psychologist",
       "category": "Specialized",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "organizational-psychologist.svg",
+      "color": "#CB9BB7",
+      "accessory": "Team culture map, dialogue and wellbeing heart",
+      "status": "ready"
     },
     "specialized/specialized-strategy-duel-agent.md": {
       "name": "Strategy Duel Agent",
       "category": "Specialized",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "strategy-duel-agent.svg",
+      "color": "#7C91AD",
+      "accessory": "Game-theory payoff matrix, opposing chess pieces and strategic moves",
+      "status": "ready"
     },
     "specialized/specialized-fedramp-rmf-compliance.md": {
       "name": "FedRAMP & RMF Compliance Engineer",
       "category": "Specialized",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "fedramp-rmf-compliance-engineer.svg",
+      "color": "#789EB9",
+      "accessory": "Federal cloud authorization, risk-control register and certified shield",
+      "status": "ready"
     },
     "specialized/specialized-codebase-archaeologist.md": {
       "name": "Codebase Archaeologist",

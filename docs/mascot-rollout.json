@@ -1,70 +1,10 @@
 {
   "total": 284,
-  "completed": 220,
-  "remaining": 64,
+  "completed": 230,
+  "remaining": 54,
   "style": "Agenium Dots — lightweight vector mascots",
   "batchSize": 10,
   "pending": [
-    {
-      "batch": 23,
-      "id": "specialized/medical-billing-coding-specialist.md",
-      "name": "Medical Billing & Coding Specialist",
-      "category": "Specialized"
-    },
-    {
-      "batch": 23,
-      "id": "specialized/specialized-pricing-analyst.md",
-      "name": "Pricing Analyst",
-      "category": "Specialized"
-    },
-    {
-      "batch": 23,
-      "id": "specialized/chief-financial-officer.md",
-      "name": "Chief Financial Officer",
-      "category": "Specialized"
-    },
-    {
-      "batch": 23,
-      "id": "specialized/esg-sustainability-officer.md",
-      "name": "ESG & Sustainability Officer",
-      "category": "Specialized"
-    },
-    {
-      "batch": 23,
-      "id": "specialized/data-privacy-officer.md",
-      "name": "Data Privacy Officer",
-      "category": "Specialized"
-    },
-    {
-      "batch": 23,
-      "id": "specialized/operations-manager.md",
-      "name": "Operations Manager",
-      "category": "Specialized"
-    },
-    {
-      "batch": 23,
-      "id": "specialized/ma-integration-manager.md",
-      "name": "M&A Integration Manager",
-      "category": "Specialized"
-    },
-    {
-      "batch": 23,
-      "id": "specialized/organizational-psychologist.md",
-      "name": "Organizational Psychologist",
-      "category": "Specialized"
-    },
-    {
-      "batch": 23,
-      "id": "specialized/specialized-strategy-duel-agent.md",
-      "name": "Strategy Duel Agent",
-      "category": "Specialized"
-    },
-    {
-      "batch": 23,
-      "id": "specialized/specialized-fedramp-rmf-compliance.md",
-      "name": "FedRAMP & RMF Compliance Engineer",
-      "category": "Specialized"
-    },
     {
       "batch": 24,
       "id": "specialized/specialized-codebase-archaeologist.md",
