@@ -1,26 +1,34 @@
 # Agenium Studio website
 
-Original static product landing page inspired by the visual direction of the Codex product site. No third-party assets, frameworks, external fonts, analytics, or build dependencies are required.
+React 19 + TypeScript + Vite product landing page, with the original Codex-inspired visual direction. Componentized sections, typed agent data, theme and motion hooks, accessible deployment-preview dialog, and searchable catalog samples.
 
-## Local preview
+## Development
 
 ```sh
-python3 -m http.server 8000
+npm install
+npm run dev
+npm run check
+npm run build
+npm run preview
 ```
 
-Open http://localhost:8000/.
+Node.js 22 recommended. The site is built under the GitHub Pages project base /agenium-agents-site/.
 
-## GitHub Pages
+## Publish on GitHub Pages
 
-In Settings → Pages, select **Deploy from a branch**, `main`, `/ (root)`, then Save. The intended project URL is https://agenium-studio.github.io/agenium-agents-site/. Private repository hosting requires an eligible GitHub organization plan. Do not change repository visibility without maintainer approval.
+Open Settings → Pages → Build and deployment → Source → GitHub Actions. The included workflow checks TypeScript, builds Vite, uploads dist, and deploys on main pushes or manual dispatch. Pull requests build only. After enabling Pages, run the workflow from Actions if needed.
 
-## Features
+Expected URL: https://agenium-studio.github.io/agenium-agents-site/
 
-- System/light/dark themes with stored preferences and live system color-scheme support.
-- Responsive sticky navigation, reduced-motion support, keyboard-accessible dialogs, and semantic sections.
-- Interactive sample agent filters and deployment illustration. The preview performs no actual installations.
-- Original copy based on the catalog and desktop app's documented architecture. No unverified download links, customer claims, or inherited updater endpoints.
+The first successful build should be followed by committing a generated package-lock.json and changing CI to npm ci for fully locked transitive dependencies.
 
-## Verification checklist
+## Design and behavior
 
-Check all three theme modes, mobile navigation, agent filters, dialog keyboard/focus behavior, FAQ, anchor links, and reduced motion in a browser before public launch. Verify GitHub Pages deployment separately.
+- System/light/dark settings with persisted preference and live OS theme handling.
+- Sticky responsive navigation, animated gradients, scroll reveals, and reduced-motion handling.
+- React-powered catalog filters, text search, and illustrative deployment previews. No actual local installations.
+- Original product content; no unverified download links or inherited updater endpoints.
+
+## Verification
+
+Run npm run build and check themes, filter/search, keyboard focus in the dialog, mobile navigation, FAQ, and reduced motion in a browser. Deployment must be confirmed separately.
