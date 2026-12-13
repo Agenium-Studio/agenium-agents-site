@@ -1,15 +1,59 @@
-import { useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import type { Theme } from '../hooks/useTheme'
 import type { Palette } from '../data/palettes'
 import { ThemeToggle } from './ThemeToggle'
 
+const navItems=[{id:'platform',label:'Platform'},{id:'agents',label:'Agents'},{id:'workflow',label:'How it works'},{id:'faq',label:'FAQ'}] as const
+
 export function Header({theme,onThemeChange,palette,onPaletteChange}:{theme:Theme;onThemeChange:(theme:Theme)=>void;palette:Palette;onPaletteChange:(palette:Palette)=>void}) {
-  const [menuOpen,setMenuOpen]=useState(false)
-  return (<header className="header"><div className="wrap nav">
-<a className="brand" href="#top" aria-label="Agenium Studio home"><span className="mark"><svg viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="M5 25 16 5 27 25M10 17h12" stroke="currentColor" strokeWidth="2.8" strokeLinecap="round" strokeLinejoin="round"/></svg></span>Agenium Studio</a>
-<nav className={menuOpen ? "navlinks open" : "navlinks"} id="navlinks" aria-label="Main navigation" onClick={() => setMenuOpen(false)}><a href="#platform">Platform</a><a href="#agents">Agents</a><a href="#workflow">How it works</a><a href="#faq">FAQ</a></nav>
-<div className="navright"><ThemeToggle theme={theme} onChange={onThemeChange} palette={palette} onPaletteChange={onPaletteChange}/><a className="button primary small" href="#agents">Explore agents ↗</a><button type="button" className="menu" id="menu" onClick={() => setMenuOpen(open => !open)} aria-label="Toggle navigation" aria-expanded={menuOpen} aria-controls="navlinks">☰</button></div>
-</div></header>)
+ const [menuOpen,setMenuOpen]=useState(false)
+ const [scrolled,setScrolled]=useState(false)
+ const [active,setActive]=useState('')
+ const root=useRef<HTMLElement>(null)
+ const menuButton=useRef<HTMLButtonElement>(null)
+ useEffect(()=>{
+  let frame=0
+  const update=()=>{
+   frame=0
+   const y=Math.max(0,window.scrollY)
+   const max=Math.max(0,document.documentElement.scrollHeight-window.innerHeight)
+   root.current?.style.setProperty('--read-progress',String(max?Math.min(1,y/max):0))
+   setScrolled(prev=>prev?y>16:y>32)
+   const threshold=(root.current?.getBoundingClientRect().bottom??88)+44
+   let section=''
+   for(const item of navItems){
+    const target=document.getElementById(item.id)
+    if(target&&target.getBoundingClientRect().top<=threshold)section=item.id
+   }
+   setActive(section)
+  }
+  const schedule=()=>{if(!frame)frame=requestAnimationFrame(update)}
+  update()
+  window.addEventListener('scroll',schedule,{passive:true})
+  window.addEventListener('resize',schedule)
+  window.addEventListener('hashchange',schedule)
+  const observer=typeof ResizeObserver!=='undefined'?new ResizeObserver(schedule):null
+  const main=document.getElementById('main')
+  if(main)observer?.observe(main)
+  return()=>{window.removeEventListener('scroll',schedule);window.removeEventListener('resize',schedule);window.removeEventListener('hashchange',schedule);observer?.disconnect();if(frame)cancelAnimationFrame(frame)}
+ },[])
+ useEffect(()=>{
+  if(!menuOpen)return
+  const outside=(e:PointerEvent)=>{if(e.target instanceof Node&&!root.current?.contains(e.target))setMenuOpen(false)}
+  const escape=(e:KeyboardEvent)=>{if(e.key==='Escape'&&!e.defaultPrevented){setMenuOpen(false);menuButton.current?.focus()}}
+  const media=window.matchMedia('(min-width: 761px)')
+  const resize=()=>{if(media.matches)setMenuOpen(false)}
+  document.addEventListener('pointerdown',outside)
+  document.addEventListener('keydown',escape)
+  media.addEventListener('change',resize)
+  return()=>{document.removeEventListener('pointerdown',outside);document.removeEventListener('keydown',escape);media.removeEventListener('change',resize)}
+ },[menuOpen])
+ return <header ref={root} className={'header orbit-header'+(scrolled?' is-scrolled':'')+(menuOpen?' is-menu-open':'')}><div className="wrap nav">
+  <a className="brand" href="#top" aria-label="Agenium Studio home" onClick={()=>setMenuOpen(false)}><span className="mark"><svg viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="M5 25 16 5 27 25M10 17h12" stroke="currentColor" strokeWidth="2.8" strokeLinecap="round" strokeLinejoin="round"/></svg></span>Agenium Studio</a>
+  <nav className={menuOpen?'navlinks open':'navlinks'} id="navlinks" aria-label="Main navigation">{navItems.map(item=><a key={item.id} href={'#'+item.id} aria-current={active===item.id?'location':undefined} onClick={()=>setMenuOpen(false)}>{item.label}</a>)}</nav>
+  <div className="navright"><ThemeToggle theme={theme} onChange={onThemeChange} palette={palette} onPaletteChange={onPaletteChange}/><a className="button primary small orbit-nav-cta" href="#agents" onClick={()=>setMenuOpen(false)}>Explore agents <span aria-hidden="true">↗</span></a><button ref={menuButton} type="button" className="menu" id="menu" onClick={()=>setMenuOpen(open=>!open)} aria-label={menuOpen?'Close navigation':'Open navigation'} aria-expanded={menuOpen} aria-controls="navlinks"><span className="orbit-menu-glyph" aria-hidden="true"><i/><i/></span></button></div>
+  <span className="orbit-reading-track" aria-hidden="true"><i/></span>
+ </div></header>
 }
 
 export function Hero({onPreview}:{onPreview:()=>void}) {

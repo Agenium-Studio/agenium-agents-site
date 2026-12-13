@@ -1,0 +1,49 @@
+/* Orbit Glass navigation. The solid theme canvas deliberately sits behind the text:
+   blur alone cannot guarantee contrast against moving content. */
+html{scroll-padding-top:108px}
+:root[data-palette] .orbit-header{position:sticky;top:0;z-index:30;height:88px;padding:8px 0;isolation:isolate;background:var(--bg);border:0;backdrop-filter:none;transition:background-color .24s}
+:root[data-palette] .orbit-header.is-scrolled{background:transparent}
+.orbit-header .nav{position:relative;isolation:isolate;width:calc(100% - 32px);max-width:1216px;height:72px;margin:0 auto;padding:0 25px;gap:24px;background:var(--bg);color:var(--ink);border:1px solid transparent;border-radius:20px;box-shadow:none;transition:width .36s cubic-bezier(.2,.8,.2,1),max-width .36s cubic-bezier(.2,.8,.2,1),height .36s cubic-bezier(.2,.8,.2,1),border-radius .36s,border-color .24s,box-shadow .3s,background-color .24s}
+.orbit-header.is-scrolled .nav{width:calc(100% - 48px);max-width:1160px;height:62px;border-radius:24px;border-color:var(--line);box-shadow:0 8px 32px color-mix(in srgb,var(--ink) 12%,transparent),0 2px 8px color-mix(in srgb,var(--ink) 6%,transparent)}
+.orbit-header .brand{color:var(--ink);flex:none;gap:9px;transition:transform .24s;white-space:nowrap}
+.orbit-header .brand:hover .mark{transform:rotate(-8deg) scale(1.09)}
+.orbit-header .mark{transition:transform .28s cubic-bezier(.2,.8,.2,1)}
+.orbit-header .navlinks{gap:5px}
+:root[data-palette] .orbit-header .navlinks a{display:flex;align-items:center;justify-content:center;color:var(--ink);font-size:14px;font-weight:550;padding:10px 13px;border-radius:12px;white-space:nowrap;transition:color .2s,background-color .2s,transform .2s}
+:root[data-palette] .orbit-header .navlinks a:hover{background:var(--soft);color:var(--accent);transform:translateY(-1px)}
+:root[data-palette] .orbit-header .navlinks a[aria-current=location]{background:var(--soft);color:var(--accent);font-weight:650}
+:root[data-palette] .orbit-header .navlinks a:after{left:13px;bottom:4px;width:0;max-width:calc(100% - 26px);height:2px;border-radius:2px}
+:root[data-palette] .orbit-header .navlinks a:is(:hover,[aria-current=location]):after{width:calc(100% - 26px)}
+.orbit-header .navright{flex:none;gap:9px}
+.orbit-header .orbit-nav-cta{gap:7px;padding:10px 16px}
+.orbit-nav-cta span{display:inline-block;transition:transform .24s}
+.orbit-nav-cta:hover span{transform:translate(2px,-2px)}
+.orbit-header .theme-trigger{color:var(--ink)}
+.orbit-reading-track{position:absolute;pointer-events:none;bottom:0;left:18px;right:18px;height:2px;overflow:hidden;border-radius:3px;opacity:0;transition:opacity .25s}
+.orbit-header.is-scrolled .orbit-reading-track{opacity:1}
+.orbit-reading-track i{display:block;width:100%;height:100%;background:linear-gradient(90deg,var(--ui-role-1),var(--ui-pop-4),var(--ui-pop-2));transform-origin:left center;transform:scaleX(var(--read-progress,0))}
+.orbit-header .menu{width:42px;height:42px;padding:0;color:var(--ink);border:1px solid var(--line);background:var(--surface);border-radius:13px}
+.orbit-menu-glyph{width:18px;height:14px;position:relative;display:block;margin:auto}
+.orbit-menu-glyph i{position:absolute;top:3px;left:0;width:18px;height:2px;background:currentColor;border-radius:3px;transition:transform .25s,top .25s}
+.orbit-menu-glyph i+ i{top:10px}
+.orbit-header .menu[aria-expanded=true] .orbit-menu-glyph i{top:7px;transform:rotate(45deg)}
+.orbit-header .menu[aria-expanded=true] .orbit-menu-glyph i+i{transform:rotate(-45deg)}
+@media(max-width:1020px){.orbit-header .nav{gap:12px;padding:0 15px}.orbit-header .navlinks{gap:2px}:root[data-palette] .orbit-header .navlinks a{padding:9px 9px;font-size:13px}.orbit-header .orbit-nav-cta{padding:9px 12px}}
+@media(max-width:900px){.orbit-header .orbit-nav-cta{display:none}}
+@media(max-width:760px){
+ html{scroll-padding-top:92px}
+ :root[data-palette] .orbit-header{height:76px;padding:6px 0}
+ .orbit-header .nav{width:calc(100% - 16px);height:64px;padding:0 12px;gap:8px}
+ .orbit-header.is-scrolled .nav{width:calc(100% - 20px);height:58px;border-radius:19px}
+ .orbit-header .brand{font-size:clamp(14px,4vw,19px);gap:5px}
+ .orbit-header .mark{width:30px;height:30px}
+ .orbit-header .menu{display:grid;place-items:center}
+ .orbit-header .navright{gap:6px}
+ :root[data-palette] .orbit-header .navlinks{display:none;position:absolute;top:calc(100% + 8px);left:0;right:0;flex-direction:column;align-items:stretch;padding:9px;gap:4px;background:var(--bg);border:1px solid var(--line);border-radius:17px;box-shadow:var(--shadow)}
+ :root[data-palette] .orbit-header .navlinks.open{display:flex;animation:orbit-menu-in .22s ease-out both}
+ :root[data-palette] .orbit-header .navlinks a{justify-content:flex-start;padding:13px 14px;min-height:44px;font-size:14px}
+ :root[data-palette] .orbit-header .navlinks a:after{display:none}
+ .orbit-header .theme-panel{right:-43px;max-width:calc(100vw - 34px);max-height:calc(100dvh - 92px)}
+}
+@keyframes orbit-menu-in{from{opacity:0;transform:translateY(-5px)}to{opacity:1;transform:translateY(0)}}
+@media(prefers-reduced-motion:reduce){.orbit-header,.orbit-header *,.orbit-header *:before,.orbit-header *:after{animation:none!important;transition:none!important}.orbit-header .navlinks a:hover,.orbit-header .brand:hover .mark,.orbit-nav-cta:hover span{transform:none}}
