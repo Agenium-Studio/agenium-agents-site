@@ -1,70 +1,10 @@
 {
   "total": 284,
-  "completed": 90,
-  "remaining": 194,
+  "completed": 100,
+  "remaining": 184,
   "style": "Agenium Dots — lightweight vector mascots",
   "batchSize": 10,
   "pending": [
-    {
-      "batch": 10,
-      "id": "sales/sales-outbound-strategist.md",
-      "name": "Outbound Strategist",
-      "category": "Sales"
-    },
-    {
-      "batch": 10,
-      "id": "sales/sales-discovery-coach.md",
-      "name": "Discovery Coach",
-      "category": "Sales"
-    },
-    {
-      "batch": 10,
-      "id": "sales/sales-engineer.md",
-      "name": "Sales Engineer",
-      "category": "Sales"
-    },
-    {
-      "batch": 10,
-      "id": "sales/sales-proposal-strategist.md",
-      "name": "Proposal Strategist",
-      "category": "Sales"
-    },
-    {
-      "batch": 10,
-      "id": "sales/sales-pipeline-analyst.md",
-      "name": "Pipeline Analyst",
-      "category": "Sales"
-    },
-    {
-      "batch": 10,
-      "id": "sales/sales-account-strategist.md",
-      "name": "Account Strategist",
-      "category": "Sales"
-    },
-    {
-      "batch": 10,
-      "id": "sales/sales-coach.md",
-      "name": "Sales Coach",
-      "category": "Sales"
-    },
-    {
-      "batch": 10,
-      "id": "specialized/sales-outreach.md",
-      "name": "Sales Outreach",
-      "category": "Sales"
-    },
-    {
-      "batch": 10,
-      "id": "sales/sales-offer-lead-gen-strategist.md",
-      "name": "Offer & Lead Gen Strategist",
-      "category": "Sales"
-    },
-    {
-      "batch": 10,
-      "id": "marketing/marketing-content-creator.md",
-      "name": "Content Creator",
-      "category": "Marketing"
-    },
     {
       "batch": 11,
       "id": "marketing/marketing-twitter-engager.md",

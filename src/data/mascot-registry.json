@@ -670,18 +670,18 @@
     "sales/sales-outbound-strategist.md": {
       "name": "Outbound Strategist",
       "category": "Sales",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "outbound-strategist.svg",
+      "color": "#D79C62",
+      "accessory": "Prospecting radar, targeted outreach sequence and paper plane",
+      "status": "ready"
     },
     "sales/sales-discovery-coach.md": {
       "name": "Discovery Coach",
       "category": "Sales",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "discovery-coach.svg",
+      "color": "#7198A8",
+      "accessory": "Question prompts, discovery notebook and listening headset",
+      "status": "ready"
     },
     "sales/sales-deal-strategist.md": {
       "name": "Deal Strategist",
@@ -694,58 +694,58 @@
     "sales/sales-engineer.md": {
       "name": "Sales Engineer",
       "category": "Sales",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "sales-engineer.svg",
+      "color": "#6789AE",
+      "accessory": "Technical demo screen, prototype cube and solution connection",
+      "status": "ready"
     },
     "sales/sales-proposal-strategist.md": {
       "name": "Proposal Strategist",
       "category": "Sales",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "proposal-strategist.svg",
+      "color": "#AF86B9",
+      "accessory": "RFP proposal, fountain pen and win-theme ribbon",
+      "status": "ready"
     },
     "sales/sales-pipeline-analyst.md": {
       "name": "Pipeline Analyst",
       "category": "Sales",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "pipeline-analyst.svg",
+      "color": "#65A98D",
+      "accessory": "Sales funnel, forecast trend and deal velocity gauge",
+      "status": "ready"
     },
     "sales/sales-account-strategist.md": {
       "name": "Account Strategist",
       "category": "Sales",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "account-strategist.svg",
+      "color": "#8E9D5F",
+      "accessory": "Stakeholder map, account expansion arrows and relationship hub",
+      "status": "ready"
     },
     "sales/sales-coach.md": {
       "name": "Sales Coach",
       "category": "Sales",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "sales-coach.svg",
+      "color": "#C68079",
+      "accessory": "Coach whistle, conversation feedback and improvement scoreboard",
+      "status": "ready"
     },
     "specialized/sales-outreach.md": {
       "name": "Sales Outreach",
       "category": "Sales",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "sales-outreach.svg",
+      "color": "#6596CD",
+      "accessory": "Outbound envelope, contact phone and follow-up cadence",
+      "status": "ready"
     },
     "sales/sales-offer-lead-gen-strategist.md": {
       "name": "Offer & Lead Gen Strategist",
       "category": "Sales",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "offer-lead-gen-strategist.svg",
+      "color": "#C5A364",
+      "accessory": "Lead magnet, offer gift box and captured prospect contacts",
+      "status": "ready"
     },
     "marketing/marketing-growth-hacker.md": {
       "name": "Growth Hacker",
@@ -758,10 +758,10 @@
     "marketing/marketing-content-creator.md": {
       "name": "Content Creator",
       "category": "Marketing",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "content-creator.svg",
+      "color": "#D38BAF",
+      "accessory": "Editorial calendar, multimedia content cards and creator pencil",
+      "status": "ready"
     },
     "marketing/marketing-twitter-engager.md": {
       "name": "Twitter Engager",
