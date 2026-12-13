@@ -422,82 +422,82 @@
     "engineering/engineering-rag-pipeline-engineer.md": {
       "name": "RAG Pipeline Engineer",
       "category": "Engineering",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "rag-pipeline-engineer.svg",
+      "color": "#678BC8",
+      "accessory": "Retrieved document stack, vector search lens and grounded answer pipeline",
+      "status": "ready"
     },
     "engineering/engineering-gaussdb-expert.md": {
       "name": "GaussDB Expert Engineer",
       "category": "Engineering",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "gaussdb-expert.svg",
+      "color": "#CC625F",
+      "accessory": "Transactional database cylinders, commit check and indexed table",
+      "status": "ready"
     },
     "engineering/engineering-privacy-engineer.md": {
       "name": "Privacy Engineer",
       "category": "Engineering",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "privacy-engineer.svg",
+      "color": "#78AAA1",
+      "accessory": "Consent toggle, anonymized identity card and privacy lock",
+      "status": "ready"
     },
     "engineering/engineering-rust-refactoring-specialist.md": {
       "name": "Rust Refactoring Specialist",
       "category": "Engineering",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "rust-refactoring-specialist.svg",
+      "color": "#BA7852",
+      "accessory": "Rust-inspired cog, refactoring arrows and before-after code blocks",
+      "status": "ready"
     },
     "engineering/engineering-llm-post-training-engineer.md": {
       "name": "LLM Post-Training Engineer",
       "category": "Engineering",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "llm-post-training-engineer.svg",
+      "color": "#A66CCD",
+      "accessory": "Reward signal, model tuning sliders and training loss curve",
+      "status": "ready"
     },
     "engineering/engineering-data-visualization-engineer.md": {
       "name": "Data Visualization Engineer",
       "category": "Engineering",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "data-visualization-engineer.svg",
+      "color": "#ECA46C",
+      "accessory": "Accurate chart axes, bars, scatter plot and palette",
+      "status": "ready"
     },
     "engineering/engineering-knowledge-graph-engineer.md": {
       "name": "Knowledge Graph Engineer",
       "category": "Engineering",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "knowledge-graph-engineer.svg",
+      "color": "#549AC3",
+      "accessory": "Connected entity graph, relationship edges and extracted fact cards",
+      "status": "ready"
     },
     "engineering/engineering-china-network-engineer.md": {
       "name": "China Network Engineer",
       "category": "Engineering",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "china-network-engineer.svg",
+      "color": "#D96C75",
+      "accessory": "Multi-vendor network switches, topology map and China location marker",
+      "status": "ready"
     },
     "engineering/engineering-platform-engineer.md": {
       "name": "Platform Engineer",
       "category": "Engineering",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "platform-engineer.svg",
+      "color": "#719F69",
+      "accessory": "Self-service developer portal, golden path and infrastructure blocks",
+      "status": "ready"
     },
     "engineering/engineering-pdf-engine-architect.md": {
       "name": "PDF Engine Architect",
       "category": "Engineering",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "pdf-engine-architect.svg",
+      "color": "#BF6C80",
+      "accessory": "PDF document, page layout guides and tagged structure tree",
+      "status": "ready"
     },
     "engineering/engineering-ats-validator-architect.md": {
       "name": "ATS Validator Architect",
