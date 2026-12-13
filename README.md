@@ -1,5 +1,19 @@
 # Agenium Studio website
 
+
+## Agenium Studio ecosystem
+
+| Project | Purpose |
+| --- | --- |
+| [Agenium Agent Library](https://github.com/Agenium-Studio/agenium-agents) | Canonical profiles, CLI converter and installer (repository access required) |
+| [Agenium Agents Desktop](https://github.com/Agenium-Studio/agenium-agents-app) | Local-first desktop deployment and reconciliation (repository access required) |
+| [Agenium Studio website](https://github.com/Agenium-Studio/agenium-agents-site) | Public website and documentation source |
+
+[Visit the website](https://agenium-studio.github.io/agenium-agents-site/) · [Documentation](https://agenium-studio.github.io/agenium-agents-site/#docs) · [Installation and downloads](https://agenium-studio.github.io/agenium-agents-site/#downloads)
+
+The product repositories are currently private. Public installers have not been published; authorized collaborators can review [desktop candidate builds](https://github.com/Agenium-Studio/agenium-agents-app/actions/workflows/desktop-candidates.yml). Candidates are unsigned/unnotarized as applicable, temporary, and not production releases.
+
+
 React 19 + TypeScript + Vite product landing page, with the original Codex-inspired visual direction. Componentized sections, typed agent data, theme and motion hooks, accessible deployment-preview dialog, and the complete searchable agent discovery catalog.
 
 ## Development
@@ -48,3 +62,7 @@ The old 3D WebP artwork has been removed from the current branch. The new system
 Create up to ten distinct 240×240 viewBox SVGs using the existing artwork as the design reference. Use paths and shapes only; do not embed raster data, scripts, external assets or fonts. Set a unique color and role-specific accessory for each ready registry entry. Update `docs/mascot-rollout.json` in canonical catalog order. Run `npm run check:mascots` and `npm run build` before publishing. CI includes the registry validation in the production build.
 
 Progress: **284 / 284 SVG mascots**, 0 pending. Old raster assets remain recoverable in Git history; no history rewrite is required.
+
+## Agenium Learn and distribution
+
+The public website provides dedicated hash-routed docs (`#docs`, `#docs/cli`, `#docs/integrations`, `#docs/desktop`, etc.) and a homepage download section (`#downloads`). Hash routing works on GitHub Pages without a server rewrite. The public integration snapshot in `src/data/ecosystem.ts` records the source blob SHAs and exports only approved tool metadata, not private instructions. Update from authorized library `tools.json`, app `src-tauri/data/tools.json`, and `src-tauri/src/registry.rs`; verify CLI and desktop support independently. Reconcile the app source version against its package manifest and candidate IDs/expiration against authenticated GitHub Actions. Never embed private credentials or describe expiring candidates as public releases. Review the full route/theme/mobile matrix before deployment.

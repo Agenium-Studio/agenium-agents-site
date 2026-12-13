@@ -3,7 +3,7 @@ import type { Theme } from '../hooks/useTheme'
 import type { Palette } from '../data/palettes'
 import { ThemeToggle } from './ThemeToggle'
 
-const navItems=[{id:'platform',label:'Platform'},{id:'agents',label:'Agents'},{id:'workflow',label:'How it works'},{id:'faq',label:'FAQ'}] as const
+const navItems=[{id:'platform',label:'Platform'},{id:'agents',label:'Agents'},{id:'workflow',label:'How it works'},{id:'downloads',label:'Downloads'},{id:'faq',label:'FAQ'},{id:'docs',label:'Docs'}] as const
 
 export function Header({theme,onThemeChange,palette,onPaletteChange}:{theme:Theme;onThemeChange:(theme:Theme)=>void;palette:Palette;onPaletteChange:(palette:Palette)=>void}) {
  const [menuOpen,setMenuOpen]=useState(false)
@@ -25,7 +25,7 @@ export function Header({theme,onThemeChange,palette,onPaletteChange}:{theme:Them
     const target=document.getElementById(item.id)
     if(target&&target.getBoundingClientRect().top<=threshold)section=item.id
    }
-   setActive(section)
+   setActive(window.location.hash.startsWith('#docs')?'docs':section)
   }
   const schedule=()=>{if(!frame)frame=requestAnimationFrame(update)}
   update()
@@ -41,7 +41,7 @@ export function Header({theme,onThemeChange,palette,onPaletteChange}:{theme:Them
   if(!menuOpen)return
   const outside=(e:PointerEvent)=>{if(e.target instanceof Node&&!root.current?.contains(e.target))setMenuOpen(false)}
   const escape=(e:KeyboardEvent)=>{if(e.key==='Escape'&&!e.defaultPrevented){setMenuOpen(false);menuButton.current?.focus()}}
-  const media=window.matchMedia('(min-width: 761px)')
+  const media=window.matchMedia('(min-width: 961px)')
   const resize=()=>{if(media.matches)setMenuOpen(false)}
   document.addEventListener('pointerdown',outside)
   document.addEventListener('keydown',escape)
