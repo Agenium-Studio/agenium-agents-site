@@ -50,6 +50,6 @@ Batch 03 adds ten unique Engineering mascots (Rapid Prototyper through WeChat Mi
 
 ## Mascot rollout progress
 
-- Completed: 40 / 284 specialists (batches 01–04).
-- Remaining: 244 specialists.
+- Completed: 50 / 284 specialists (batches 01–05).
+- Remaining: 234 specialists.
 - Tracking: [mascot rollout](docs/mascot-rollout.json).

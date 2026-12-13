@@ -1,4 +1,4 @@
-// Batches 01–04 — approved rounded robot artwork, keyed by canonical source path.
+// Batches 01–05 — approved rounded robot artwork, keyed by canonical source path.
 // Keep this separate from the generated catalog so imports cannot erase artwork assignments.
 export const mascots: Readonly<Record<string,string>> = Object.freeze({
   "support/support-legal-compliance-checker.md": "legal-compliance-checker.webp",
@@ -40,6 +40,16 @@ export const mascots: Readonly<Record<string,string>> = Object.freeze({
   "engineering/engineering-voice-ai-integration-engineer.md": "voice-ai-integration-engineer.webp",
   "engineering/engineering-it-service-manager.md": "it-service-manager.webp",
   "engineering/engineering-minimal-change-engineer.md": "minimal-change-engineer.webp",
-  "engineering/engineering-orgscript-engineer.md": "orgscript-engineer.webp"
+  "engineering/engineering-orgscript-engineer.md": "orgscript-engineer.webp",
+  "engineering/engineering-prompt-engineer.md": "prompt-engineer.webp",
+  "engineering/engineering-multi-agent-systems-architect.md": "multi-agent-systems-architect.webp",
+  "engineering/engineering-drupal-shopping-cart.md": "drupal-shopping-cart.webp",
+  "engineering/engineering-wordpress-shopping-cart.md": "wordpress-shopping-cart.webp",
+  "engineering/engineering-payments-billing-engineer.md": "payments-billing-engineer.webp",
+  "engineering/engineering-i18n-engineer.md": "i18n-engineer.webp",
+  "engineering/engineering-drupal-performance.md": "drupal-performance.webp",
+  "engineering/engineering-wordpress-performance.md": "wordpress-performance.webp",
+  "engineering/engineering-section-508-specialist.md": "section-508-specialist.webp",
+  "engineering/engineering-uswds-developer.md": "uswds-developer.webp"
 })
 export function mascotFor(agentId:string){return mascots[agentId]}
