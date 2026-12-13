@@ -1,70 +1,10 @@
 {
   "total": 284,
-  "completed": 200,
-  "remaining": 84,
+  "completed": 210,
+  "remaining": 74,
   "style": "Agenium Dots — lightweight vector mascots",
   "batchSize": 10,
   "pending": [
-    {
-      "batch": 21,
-      "id": "specialized/specialized-salesforce-architect.md",
-      "name": "Salesforce Architect",
-      "category": "Specialized"
-    },
-    {
-      "batch": 21,
-      "id": "specialized/specialized-french-consulting-market.md",
-      "name": "French Consulting Market Navigator",
-      "category": "Specialized"
-    },
-    {
-      "batch": 21,
-      "id": "specialized/specialized-korean-business-navigator.md",
-      "name": "Korean Business Navigator",
-      "category": "Specialized"
-    },
-    {
-      "batch": 21,
-      "id": "specialized/specialized-civil-engineer.md",
-      "name": "Civil Engineer",
-      "category": "Specialized"
-    },
-    {
-      "batch": 21,
-      "id": "specialized/customer-service.md",
-      "name": "Customer Service",
-      "category": "Specialized"
-    },
-    {
-      "batch": 21,
-      "id": "specialized/healthcare-customer-service.md",
-      "name": "Healthcare Customer Service",
-      "category": "Specialized"
-    },
-    {
-      "batch": 21,
-      "id": "specialized/hospitality-guest-services.md",
-      "name": "Hospitality Guest Services",
-      "category": "Specialized"
-    },
-    {
-      "batch": 21,
-      "id": "specialized/hr-onboarding.md",
-      "name": "HR Onboarding",
-      "category": "Specialized"
-    },
-    {
-      "batch": 21,
-      "id": "specialized/language-translator.md",
-      "name": "Language Translator",
-      "category": "Specialized"
-    },
-    {
-      "batch": 21,
-      "id": "specialized/legal-billing-time-tracking.md",
-      "name": "Legal Billing & Time Tracking",
-      "category": "Specialized"
-    },
     {
       "batch": 22,
       "id": "specialized/legal-client-intake.md",

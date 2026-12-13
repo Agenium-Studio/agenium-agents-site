@@ -1598,82 +1598,82 @@
     "specialized/specialized-salesforce-architect.md": {
       "name": "Salesforce Architect",
       "category": "Specialized",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "salesforce-architect.svg",
+      "color": "#54ACDF",
+      "accessory": "Multi-cloud architecture, cloud integration and CRM records",
+      "status": "ready"
     },
     "specialized/specialized-french-consulting-market.md": {
       "name": "French Consulting Market Navigator",
       "category": "Specialized",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "french-consulting-market-navigator.svg",
+      "color": "#9A8DB7",
+      "accessory": "Consulting market map, rate comparison and tricolor compass",
+      "status": "ready"
     },
     "specialized/specialized-korean-business-navigator.md": {
       "name": "Korean Business Navigator",
       "category": "Specialized",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "korean-business-navigator.svg",
+      "color": "#C18A9A",
+      "accessory": "Business approval document, relationship handshake and Korean color medallion",
+      "status": "ready"
     },
     "specialized/specialized-civil-engineer.md": {
       "name": "Civil Engineer",
       "category": "Specialized",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "civil-engineer.svg",
+      "color": "#D2B56C",
+      "accessory": "Hard hat, structural bridge blueprint and engineering ruler",
+      "status": "ready"
     },
     "specialized/customer-service.md": {
       "name": "Customer Service",
       "category": "Specialized",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "customer-service.svg",
+      "color": "#73BFAE",
+      "accessory": "Support headset, omnichannel inbox and helpful chat bubble",
+      "status": "ready"
     },
     "specialized/healthcare-customer-service.md": {
       "name": "Healthcare Customer Service",
       "category": "Specialized",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "healthcare-customer-service.svg",
+      "color": "#D797AB",
+      "accessory": "Patient support headset, appointment cards and medical heart",
+      "status": "ready"
     },
     "specialized/hospitality-guest-services.md": {
       "name": "Hospitality Guest Services",
       "category": "Specialized",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "hospitality-guest-services.svg",
+      "color": "#C9A473",
+      "accessory": "Concierge service bell, room key and reservations ledger",
+      "status": "ready"
     },
     "specialized/hr-onboarding.md": {
       "name": "HR Onboarding",
       "category": "Specialized",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "hr-onboarding.svg",
+      "color": "#9DAE87",
+      "accessory": "Welcome kit, employee ID and staged onboarding checklist",
+      "status": "ready"
     },
     "specialized/language-translator.md": {
       "name": "Language Translator",
       "category": "Specialized",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "language-translator.svg",
+      "color": "#B5A0D6",
+      "accessory": "Bilingual speech bubbles, translation arrows and parallel text",
+      "status": "ready"
     },
     "specialized/legal-billing-time-tracking.md": {
       "name": "Legal Billing & Time Tracking",
       "category": "Specialized",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "legal-billing-time-tracking.svg",
+      "color": "#98A0B6",
+      "accessory": "Legal timesheet, billing ledger and clock with scales",
+      "status": "ready"
     },
     "specialized/legal-client-intake.md": {
       "name": "Legal Client Intake",
