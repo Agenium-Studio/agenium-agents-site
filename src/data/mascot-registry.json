@@ -262,82 +262,82 @@
     "engineering/engineering-drupal-shopping-cart.md": {
       "name": "Drupal Shopping Cart Engineer",
       "category": "Engineering",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "drupal-shopping-cart.svg",
+      "color": "#258BD0",
+      "accessory": "Drupal droplet and commerce shopping cart",
+      "status": "ready"
     },
     "engineering/engineering-wordpress-shopping-cart.md": {
       "name": "WordPress Shopping Cart Engineer",
       "category": "Engineering",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "wordpress-shopping-cart.svg",
+      "color": "#9B75C4",
+      "accessory": "WordPress emblem and WooCommerce shopping basket",
+      "status": "ready"
     },
     "engineering/engineering-payments-billing-engineer.md": {
       "name": "Payments & Billing Engineer",
       "category": "Engineering",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "payments-billing-engineer.svg",
+      "color": "#DDB052",
+      "accessory": "Payment terminal, contactless card and invoice",
+      "status": "ready"
     },
     "engineering/engineering-i18n-engineer.md": {
       "name": "Internationalization Engineer",
       "category": "Engineering",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "i18n-engineer.svg",
+      "color": "#E58A81",
+      "accessory": "Multilingual globe, locale cards and bidirectional arrows",
+      "status": "ready"
     },
     "engineering/engineering-drupal-performance.md": {
       "name": "Drupal Performance Engineer",
       "category": "Engineering",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "drupal-performance.svg",
+      "color": "#306DAA",
+      "accessory": "Drupal droplet, web-vitals speed gauge and cache stack",
+      "status": "ready"
     },
     "engineering/engineering-wordpress-performance.md": {
       "name": "WordPress Performance Engineer",
       "category": "Engineering",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "wordpress-performance.svg",
+      "color": "#9DBF61",
+      "accessory": "WordPress emblem, lightning bolt and Core Web Vitals chart",
+      "status": "ready"
     },
     "engineering/engineering-section-508-specialist.md": {
       "name": "Section 508 Accessibility Specialist",
       "category": "Engineering",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "section-508-specialist.svg",
+      "color": "#E18CB9",
+      "accessory": "Universal accessibility symbol, headphones and WCAG checklist",
+      "status": "ready"
     },
     "engineering/engineering-uswds-developer.md": {
       "name": "USWDS Developer",
       "category": "Engineering",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "uswds-developer.svg",
+      "color": "#657CBB",
+      "accessory": "Civic building, stars and accessible government UI component kit",
+      "status": "ready"
     },
     "engineering/engineering-search-relevance-engineer.md": {
       "name": "Search Relevance Engineer",
       "category": "Engineering",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "search-relevance-engineer.svg",
+      "color": "#B58AD0",
+      "accessory": "Search magnifier, ranked results and relevance stars",
+      "status": "ready"
     },
     "engineering/engineering-identity-access-engineer.md": {
       "name": "Identity & Access Engineer",
       "category": "Engineering",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "identity-access-engineer.svg",
+      "color": "#308B92",
+      "accessory": "Identity badge, access key and authorization check",
+      "status": "ready"
     },
     "engineering/engineering-realtime-collaboration-engineer.md": {
       "name": "Realtime Collaboration Engineer",

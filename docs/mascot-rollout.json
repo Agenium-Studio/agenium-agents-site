@@ -1,70 +1,10 @@
 {
   "total": 284,
-  "completed": 40,
-  "remaining": 244,
+  "completed": 50,
+  "remaining": 234,
   "style": "Agenium Dots — lightweight vector mascots",
   "batchSize": 10,
   "pending": [
-    {
-      "batch": 5,
-      "id": "engineering/engineering-drupal-shopping-cart.md",
-      "name": "Drupal Shopping Cart Engineer",
-      "category": "Engineering"
-    },
-    {
-      "batch": 5,
-      "id": "engineering/engineering-wordpress-shopping-cart.md",
-      "name": "WordPress Shopping Cart Engineer",
-      "category": "Engineering"
-    },
-    {
-      "batch": 5,
-      "id": "engineering/engineering-payments-billing-engineer.md",
-      "name": "Payments & Billing Engineer",
-      "category": "Engineering"
-    },
-    {
-      "batch": 5,
-      "id": "engineering/engineering-i18n-engineer.md",
-      "name": "Internationalization Engineer",
-      "category": "Engineering"
-    },
-    {
-      "batch": 5,
-      "id": "engineering/engineering-drupal-performance.md",
-      "name": "Drupal Performance Engineer",
-      "category": "Engineering"
-    },
-    {
-      "batch": 5,
-      "id": "engineering/engineering-wordpress-performance.md",
-      "name": "WordPress Performance Engineer",
-      "category": "Engineering"
-    },
-    {
-      "batch": 5,
-      "id": "engineering/engineering-section-508-specialist.md",
-      "name": "Section 508 Accessibility Specialist",
-      "category": "Engineering"
-    },
-    {
-      "batch": 5,
-      "id": "engineering/engineering-uswds-developer.md",
-      "name": "USWDS Developer",
-      "category": "Engineering"
-    },
-    {
-      "batch": 5,
-      "id": "engineering/engineering-search-relevance-engineer.md",
-      "name": "Search Relevance Engineer",
-      "category": "Engineering"
-    },
-    {
-      "batch": 5,
-      "id": "engineering/engineering-identity-access-engineer.md",
-      "name": "Identity & Access Engineer",
-      "category": "Engineering"
-    },
     {
       "batch": 6,
       "id": "engineering/engineering-realtime-collaboration-engineer.md",
