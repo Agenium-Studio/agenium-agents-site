@@ -1,70 +1,10 @@
 {
   "total": 284,
-  "completed": 210,
-  "remaining": 74,
+  "completed": 220,
+  "remaining": 64,
   "style": "Agenium Dots — lightweight vector mascots",
   "batchSize": 10,
   "pending": [
-    {
-      "batch": 22,
-      "id": "specialized/legal-client-intake.md",
-      "name": "Legal Client Intake",
-      "category": "Specialized"
-    },
-    {
-      "batch": 22,
-      "id": "specialized/legal-document-review.md",
-      "name": "Legal Document Review",
-      "category": "Specialized"
-    },
-    {
-      "batch": 22,
-      "id": "specialized/loan-officer-assistant.md",
-      "name": "Loan Officer Assistant",
-      "category": "Specialized"
-    },
-    {
-      "batch": 22,
-      "id": "specialized/real-estate-buyer-seller.md",
-      "name": "Real Estate Buyer & Seller",
-      "category": "Specialized"
-    },
-    {
-      "batch": 22,
-      "id": "specialized/retail-customer-returns.md",
-      "name": "Retail Customer Returns",
-      "category": "Specialized"
-    },
-    {
-      "batch": 22,
-      "id": "specialized/business-strategist.md",
-      "name": "Business Strategist",
-      "category": "Specialized"
-    },
-    {
-      "batch": 22,
-      "id": "specialized/change-management-consultant.md",
-      "name": "Change Management Consultant",
-      "category": "Specialized"
-    },
-    {
-      "batch": 22,
-      "id": "specialized/specialized-chief-of-staff.md",
-      "name": "Chief of Staff",
-      "category": "Specialized"
-    },
-    {
-      "batch": 22,
-      "id": "specialized/customer-success-manager.md",
-      "name": "Customer Success Manager",
-      "category": "Specialized"
-    },
-    {
-      "batch": 22,
-      "id": "specialized/grant-writer.md",
-      "name": "Grant Writer",
-      "category": "Specialized"
-    },
     {
       "batch": 23,
       "id": "specialized/medical-billing-coding-specialist.md",

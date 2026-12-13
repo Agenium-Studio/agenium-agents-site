@@ -1678,82 +1678,82 @@
     "specialized/legal-client-intake.md": {
       "name": "Legal Client Intake",
       "category": "Specialized",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "legal-client-intake.svg",
+      "color": "#8B9CB3",
+      "accessory": "Client intake form, appointment calendar and legal scales",
+      "status": "ready"
     },
     "specialized/legal-document-review.md": {
       "name": "Legal Document Review",
       "category": "Specialized",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "legal-document-review.svg",
+      "color": "#BC9AA0",
+      "accessory": "Contract comparison, highlighted clauses and risk inspection lens",
+      "status": "ready"
     },
     "specialized/loan-officer-assistant.md": {
       "name": "Loan Officer Assistant",
       "category": "Specialized",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "loan-officer-assistant.svg",
+      "color": "#91B28E",
+      "accessory": "Borrower application, loan progress and financing calculator",
+      "status": "ready"
     },
     "specialized/real-estate-buyer-seller.md": {
       "name": "Real Estate Buyer & Seller",
       "category": "Specialized",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "real-estate-buyer-seller.svg",
+      "color": "#D4AE88",
+      "accessory": "Property house, transaction checklist and house key",
+      "status": "ready"
     },
     "specialized/retail-customer-returns.md": {
       "name": "Retail Customer Returns",
       "category": "Specialized",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "retail-customer-returns.svg",
+      "color": "#82B6BB",
+      "accessory": "Return parcel, exchange arrows and receipt verification",
+      "status": "ready"
     },
     "specialized/business-strategist.md": {
       "name": "Business Strategist",
       "category": "Specialized",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "business-strategist.svg",
+      "color": "#AA91C2",
+      "accessory": "Strategy matrix, growth chart and chess knight",
+      "status": "ready"
     },
     "specialized/change-management-consultant.md": {
       "name": "Change Management Consultant",
       "category": "Specialized",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "change-management-consultant.svg",
+      "color": "#D1A68E",
+      "accessory": "Adoption roadmap, transformation arrows and change milestones",
+      "status": "ready"
     },
     "specialized/specialized-chief-of-staff.md": {
       "name": "Chief of Staff",
       "category": "Specialized",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "chief-of-staff.svg",
+      "color": "#7A86A3",
+      "accessory": "Executive calendar, coordination portfolio and briefcase",
+      "status": "ready"
     },
     "specialized/customer-success-manager.md": {
       "name": "Customer Success Manager",
       "category": "Specialized",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "customer-success-manager.svg",
+      "color": "#7CB49B",
+      "accessory": "Customer health dashboard, retention trend and success heart",
+      "status": "ready"
     },
     "specialized/grant-writer.md": {
       "name": "Grant Writer",
       "category": "Specialized",
-      "asset": null,
-      "color": null,
-      "accessory": null,
-      "status": "pending"
+      "asset": "grant-writer.svg",
+      "color": "#BEA06B",
+      "accessory": "Funding proposal, writing pen and grant award seal",
+      "status": "ready"
     },
     "specialized/medical-billing-coding-specialist.md": {
       "name": "Medical Billing & Coding Specialist",
