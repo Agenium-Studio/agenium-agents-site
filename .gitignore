@@ -2,3 +2,13 @@ node_modules/
 dist/
 *.local
 .DS_Store
+
+# Keep local credentials and analysis output out of the public repository.
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.p12
+*.pfx
+/graphify-out/
