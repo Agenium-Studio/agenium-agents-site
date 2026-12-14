@@ -1,0 +1,4 @@
+# Historical generic-api-key false-positive proposal; see security review PR.
+# Historical public metadata comment contains three 40-hex Git blob identifiers; each resolves to an existing Git blob. No private profile content is added.
+# Exact matched substring not independently reproduced; maintainer must review before merge.
+84d8a86dbe566c27d4c2be81dba8702623565ca6:src/data/ecosystem.ts:generic-api-key:1
