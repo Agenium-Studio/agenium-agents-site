@@ -6,6 +6,9 @@ if(!sourcePath)throw Error('Usage: node scripts/sync-catalog.mjs /path/to/ageniu
 const root=resolve(sourcePath)
 const git=(...args)=>execFileSync('git',['-C',root,...args],{encoding:'utf8'}).trim()
 const revision=git('rev-parse','HEAD')
+// Publication HOLD: no source revision is currently approved for a new export.
+// Do not read private profile metadata or write public artifacts until reviewed.
+throw new Error('Catalog export HOLD: explicit reviewed publication scope required')
 const readme=git('show',revision+':README.md')
 const manifest=JSON.parse(git('show',revision+':divisions.json')).divisions
 const parse=(readme,divisions)=>{
